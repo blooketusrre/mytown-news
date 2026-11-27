@@ -1,0 +1,761 @@
+{
+  "clusterSlug": "presidio-richmond",
+  "clusterName": "Presidio & Richmond",
+  "weekOf": "2026-11-27",
+  "topStories": [
+    {
+      "headline": "California Bets the Presidio on a Space Academy Bid — and the Trust Is On Board",
+      "dek": "State officials submitted a formal proposal to NASA this week pitching the Presidio as the flagship campus for Trump's proposed U.S. Space Academy, with a first class targeted for fall 2028.",
+      "body": "California is competing with 24 other states to host the federal government's proposed United States Space Academy, and it has placed the Presidio of San Francisco at the center of its pitch. The Governor's Office of Business and Economic Development submitted the state's proposal to NASA on November 19, 2026, envisioning the Presidio as the academy's main campus where students would spend their first three years of training before dispersing to University of California campuses for a final year of advanced specialization.\n\nThe plan pairs the Presidio with NASA's Ames Research Center in Mountain View as a Silicon Valley research hub, and targets an inaugural class in fall 2028, growing to roughly 1,200 students by 2031. Presidio Trust CEO Jean Fraser confirmed the Trust's backing, saying the academy could put long-vacant historic buildings at the former military post back into active use and help the park remain financially self-sustaining without annual federal appropriations.\n\nPresident Trump announced plans for the Space Academy in August and tasked a presidential commission led by NASA to design it. The academy, as envisioned, would be a civilian federal institution separate from the military Space Force. Any final decision still requires presidential approval, legislation, and funding.\n\nThe proposal lands just two weeks after Interior Secretary Doug Burgum attended the Presidio Trust's first board meeting under its newly appointed membership — itself a flashpoint for community concerns about the park's future. Whether the Space Academy bid resolves those anxieties or deepens them may depend on what Washington ultimately decides.",
+      "sourceUrl": "https://sfist.com/2026/11/22/california-proposes-presidio-become-flagship-campus-for-trumps-new-space-academy/",
+      "sourceName": "SFist",
+      "tags": [
+        "Presidio",
+        "Space Academy",
+        "federal land",
+        "Presidio Trust",
+        "development"
+      ]
+    },
+    {
+      "headline": "Driver Surrenders and Is Charged in Deadly Richmond Crosswalk Crash That Killed 80-Year-Old",
+      "dek": "Nearly two months after a tow truck struck and killed a pedestrian near Angelo J. Rossi Playground, a Burlingame man turned himself in to SFPD and was booked on vehicular manslaughter charges.",
+      "body": "San Francisco police announced on November 20, 2026, that a suspect has been arrested in connection with the September death of an 80-year-old pedestrian in the Inner Richmond. Hamzahh Khudhur, 34, of Burlingame turned himself in to authorities and was booked into San Francisco County Jail on suspicion of vehicular manslaughter and failure to yield to a pedestrian in a marked or unmarked crosswalk.\n\nThe fatal collision occurred on September 28 at approximately 2 p.m. at the intersection of Anza Street and Arguello Boulevard, steps from Angelo J. Rossi Playground. The victim, struck by a tow truck while crossing the street, was transported to a hospital with life-threatening injuries and died despite lifesaving efforts. The death was San Francisco's 13th pedestrian fatality of 2026, according to city data.\n\nInvestigators with SFPD's Traffic Collision Investigations Unit developed probable cause for an arrest warrant after weeks of investigation. The case remains open and active. Anyone with additional information is asked to contact SFPD at 1-415-575-4444.",
+      "sourceUrl": "https://www.sfchronicle.com/bayarea/article/fatal-crash-arrest-richmond-district-22542388.php",
+      "sourceName": "San Francisco Chronicle",
+      "tags": [
+        "pedestrian safety",
+        "traffic",
+        "Inner Richmond",
+        "SFPD",
+        "Richmond Station"
+      ]
+    },
+    {
+      "headline": "SFPD Arson Task Force Collars Richmond Suspect Tied to Car Vandalism and Brush Fire",
+      "dek": "A 28-year-old man was arrested November 18 on felony arson charges after investigators linked him to a string of incidents in the Richmond District the week prior.",
+      "body": "San Francisco police announced on November 20, 2026, that the SFPD Arson Task Force had arrested Gaspar Chablechan, 28, on felony arson and related charges following a series of incidents in the Richmond District. Investigators say the case began on November 12, when a suspect vandalized a car and set nearby bushes on fire; Richmond Station officers documented additional vandalism to a home the same day.\n\nThe task force determined there was sufficient evidence to seek an arrest, and Chablechan was taken into custody on November 18. He was booked on charges including a felony count of willfully and maliciously setting a fire, vandalism, and outstanding warrants. The investigation remains open and active.",
+      "sourceUrl": "https://www.kron4.com/news/sfpd-arrest-man-for-alleged-arson-in-richmond-district/",
+      "sourceName": "KRON4",
+      "tags": [
+        "public safety",
+        "arson",
+        "Richmond District",
+        "SFPD"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Clement St Comedy Monthly Showcase",
+      "startDate": "2026-11-26",
+      "date": "Thursday, November 26",
+      "time": "7:00 PM",
+      "location": "Neck of the Woods, 406 Clement St, Inner Richmond",
+      "description": "The monthly stand-up showcase at Neck of the Woods runs every last Thursday of the month. Doors open at 6:45 p.m.; show runs until 8:30 p.m. Tickets are $10 in advance or $15 at the door. 21+.",
+      "sourceUrl": "https://ma.to/event/clement-st-comedy-showcase-26-nov-2026",
+      "sourceName": "ma.to / Neck of the Woods"
+    },
+    {
+      "title": "Richmond District Neighborhood Cleanup",
+      "startDate": "2026-11-28",
+      "date": "Saturday, November 28",
+      "time": "10:00 AM",
+      "location": "Internet Archive, 300 Funston Ave, Inner Richmond",
+      "description": "Volunteers meet in front of the Internet Archive to collect supplies, then fan out to clean Richmond District streets from 10 a.m. to noon. No experience needed; supplies provided.",
+      "sourceUrl": "https://www.sfstation.com/richmond-district-cleanup-volunteer-community-service-e2479348",
+      "sourceName": "SF Station"
+    },
+    {
+      "title": "Presidio Planting Day 2026",
+      "startDate": "2026-12-05",
+      "date": "Saturday, December 5",
+      "time": "9:00 AM",
+      "location": "Presidio (Sunset Scrub restoration site — location confirmed upon registration)",
+      "description": "The Presidio's annual volunteer planting day returns to the Sunset Scrub site, where more than 2,800 native plants — including paintbrush, coast goldenrod, and Raven's Manzanita — need to go in the ground. Free; registration required at presidio.gov.",
+      "sourceUrl": "https://presidio.gov/explore/events/presidio-planting-day-2026",
+      "sourceName": "Presidio of San Francisco / presidio.gov"
+    },
+    {
+      "title": "Legion of Honor Free First Tuesday",
+      "startDate": "2026-12-01",
+      "date": "Tuesday, December 1",
+      "time": "9:30 AM",
+      "location": "Legion of Honor, 100 34th Ave, Sea Cliff",
+      "description": "General admission to the Legion of Honor is free for all visitors on the first Tuesday of every month, from 9:30 a.m. to 5:15 p.m. Special exhibition tickets still apply; advance timed-entry tickets are recommended.",
+      "sourceUrl": "https://sf.funcheap.com/2026/12/01/",
+      "sourceName": "Funcheap SF"
+    },
+    {
+      "title": "One Richmond Neighborhood Cleanup",
+      "startDate": "2026-12-03",
+      "date": "Thursday, December 3",
+      "time": "3:30 PM",
+      "location": "One Richmond, 802 Clement St, Inner Richmond",
+      "description": "One Richmond's regular Thursday afternoon cleanup invites volunteers to meet at 802 Clement Street and help beautify neighborhood streets. The session runs from 3:30 to 4:30 p.m.",
+      "sourceUrl": "https://richmondsf.org/events/",
+      "sourceName": "The Richmond Neighborhood Center"
+    },
+    {
+      "title": "Krampus Trail Fun Run at the Presidio",
+      "startDate": "2026-12-06",
+      "date": "Sunday, December 6",
+      "time": "6:00 AM",
+      "location": "Presidio trails, San Francisco",
+      "description": "The annual Krampus-themed trail run winds through Presidio trails from 6 to 11 a.m., with up to 550 participants expected. Minor road impacts are anticipated during the event window.",
+      "sourceUrl": "https://wp.presidio.gov/wp-content/uploads/2026/03/2026-Presidio-Special-Events-Schedule_Final_Accessible.pdf",
+      "sourceName": "Presidio Trust Special Events Schedule 2026"
+    },
+    {
+      "title": "Sports Basement Holiday Fun Run",
+      "startDate": "2026-12-13",
+      "date": "Sunday, December 13",
+      "time": "9:00 AM",
+      "location": "Sports Basement Presidio, 610 Old Mason St, Presidio",
+      "description": "Runners gather at Sports Basement Presidio for a free, costume-encouraged holiday run through the park. The group sets off at 9:15 a.m.; post-run socializing follows. Free and open to all.",
+      "sourceUrl": "https://presidio.gov/explore/events/sports-basement-holiday-fun-run",
+      "sourceName": "Presidio of San Francisco / presidio.gov"
+    },
+    {
+      "title": "Holiday Card Making at Presidio Field Station",
+      "startDate": "2026-12-18",
+      "date": "Friday, December 18",
+      "time": "1:00 PM",
+      "location": "Presidio Field Station, Presidio",
+      "description": "Park guides lead a free, all-ages card-making workshop using nature-inspired art supplies drawn from the Presidio's native plants. Tea is provided; no experience necessary. Runs 1–4 p.m.",
+      "sourceUrl": "https://presidio.gov/explore/events/holiday-card-making-at-presidio-field-station/2026-12-18",
+      "sourceName": "Presidio of San Francisco / presidio.gov"
+    }
+  ],
+  "moreNews": [
+    {
+      "headline": "Presidio Trust Board Meeting Surfaces Rent-Hike Anger From Park Residents",
+      "body": "At the Presidio Trust's November 12 board meeting — the first held by the Trump administration's newly appointed board — residents living on federal land inside the park used public comment to protest rent increases they described as pushing them toward market rate. Because San Francisco's tenant-protection laws do not apply to the more than 1,000 residents in Presidio housing, those residents have no local rent-control backstop. Interior Secretary Doug Burgum, who attended the session, pledged that no portion of the Presidio would be sold or mass-developed, but did not address the housing concerns directly. A follow-up meeting between the Trust and the neighborhood association is being scheduled for December.",
+      "sourceUrl": "https://sfstandard.com/2026/11/13/presidio-trust-trump-burgum-interior-secretary/",
+      "sourceName": "SF Standard",
+      "tags": [
+        "Presidio",
+        "housing",
+        "Presidio Trust",
+        "rent",
+        "federal land"
+      ]
+    },
+    {
+      "headline": "Free Comedy Night Returns to Bazaar Cafe in Outer Richmond on December 11",
+      "body": "Comedian Danny Dechi hosts a free stand-up showcase at Bazaar Cafe in the Outer Richmond on Friday, December 11, from 7 to 9:30 p.m. The event features a rotating lineup of local comics and recurs on the second Friday of each month at no charge.",
+      "sourceUrl": "https://sf.funcheap.com/region/richmond-district/",
+      "sourceName": "Funcheap SF",
+      "tags": [
+        "Outer Richmond",
+        "comedy",
+        "Bazaar Cafe",
+        "free events"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "California Proposes Presidio Become Flagship Campus For Trump's New Space Academy",
+      "url": "https://sfist.com/2026/11/22/california-proposes-presidio-become-flagship-campus-for-trumps-new-space-academy/",
+      "publication": "SFist"
+    },
+    {
+      "title": "Starfleet, but real? The Presidio pitched as HQ for U.S. Space Academy",
+      "url": "https://sfstandard.com/2026/11/20/nasa-space-academy-presidio/",
+      "publication": "SF Standard"
+    },
+    {
+      "title": "California pitches San Francisco's Presidio as home for Trump's Space Academy",
+      "url": "https://www.sfchronicle.com/bayarea/article/presidio-space-academy-uc-22541717.php",
+      "publication": "San Francisco Chronicle"
+    },
+    {
+      "title": "S.F. police arrest driver in Richmond District crash that killed 80-year-old",
+      "url": "https://www.sfchronicle.com/bayarea/article/fatal-crash-arrest-richmond-district-22542388.php",
+      "publication": "San Francisco Chronicle"
+    },
+    {
+      "title": "SFPD Makes Arrest in Fatal Pedestrian Traffic Collision in Richmond District #26-114(a)",
+      "url": "https://www.sanfranciscopolice.org/news",
+      "publication": "San Francisco Police Department"
+    },
+    {
+      "title": "SFPD arrest man for alleged arson in Richmond District",
+      "url": "https://www.kron4.com/news/sfpd-arrest-man-for-alleged-arson-in-richmond-district/",
+      "publication": "KRON4"
+    },
+    {
+      "title": "Presidio won't be sold off, Interior secretary says",
+      "url": "https://sfstandard.com/2026/11/13/presidio-trust-trump-burgum-interior-secretary/",
+      "publication": "SF Standard"
+    },
+    {
+      "title": "Clement St Comedy Showcase",
+      "url": "https://ma.to/event/clement-st-comedy-showcase-26-nov-2026",
+      "publication": "ma.to"
+    },
+    {
+      "title": "Richmond District Cleanup - Volunteer Community Service",
+      "url": "https://www.sfstation.com/richmond-district-cleanup-volunteer-community-service-e2479348",
+      "publication": "SF Station"
+    },
+    {
+      "title": "Presidio Planting Day 2026",
+      "url": "https://presidio.gov/explore/events/presidio-planting-day-2026",
+      "publication": "Presidio of San Francisco"
+    },
+    {
+      "title": "Legion of Honor Museum Free Day (First Tuesdays)",
+      "url": "https://sf.funcheap.com/2026/12/01/",
+      "publication": "Funcheap SF"
+    },
+    {
+      "title": "One Richmond Cleanup Events",
+      "url": "https://richmondsf.org/events/",
+      "publication": "The Richmond Neighborhood Center"
+    },
+    {
+      "title": "2026 Presidio Special Events Schedule",
+      "url": "https://wp.presidio.gov/wp-content/uploads/2026/03/2026-Presidio-Special-Events-Schedule_Final_Accessible.pdf",
+      "publication": "Presidio Trust"
+    },
+    {
+      "title": "Sports Basement Holiday Fun Run",
+      "url": "https://presidio.gov/explore/events/sports-basement-holiday-fun-run",
+      "publication": "Presidio of San Francisco"
+    },
+    {
+      "title": "Holiday Card Making at Presidio Field Station",
+      "url": "https://presidio.gov/explore/events/holiday-card-making-at-presidio-field-station/2026-12-18",
+      "publication": "Presidio of San Francisco"
+    },
+    {
+      "title": "Free Comedy Night w/ Danny Dechi & Friends — Outer Richmond",
+      "url": "https://sf.funcheap.com/region/richmond-district/",
+      "publication": "Funcheap SF"
+    }
+  ],
+  "directory": {
+    "restaurants": [
+      {
+        "name": "Burma Superstar",
+        "cuisineGroup": "Asian",
+        "type": "Burmese restaurant",
+        "description": "The original 1992 Inner Richmond location that popularized Burmese cuisine in San Francisco, famous for its tea leaf salad and perpetual lines.",
+        "address": "309 Clement St",
+        "phone": "(415) 387-2147",
+        "website": "https://www.burmasuperstar.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Mandalay Restaurant",
+        "cuisineGroup": "Asian",
+        "type": "Burmese restaurant",
+        "description": "San Francisco's oldest running Burmese restaurant, open since 1984 and named a James Beard America's Classic in 2024.",
+        "address": "4348 California St",
+        "phone": "(415) 386-3896",
+        "website": "https://www.mandalaysf.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Dalida",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Eastern Mediterranean restaurant",
+        "description": "Upscale Eastern Mediterranean dining in the Presidio's Main Post, with a porch overlooking the parade lawn stretching toward Alcatraz.",
+        "address": "101 Montgomery St, Ste 100",
+        "phone": "(415) 237-1999",
+        "website": "https://www.dalidasf.com",
+        "neighborhood": "Presidio",
+        "notable": ""
+      },
+      {
+        "name": "Kitchen Istanbul",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Turkish restaurant and wine bar",
+        "description": "A beloved Inner Richmond Turkish restaurant celebrated by sommeliers for its impeccable natural wine list and Eastern Mediterranean cooking.",
+        "address": "349 Clement St",
+        "phone": "(415) 753-9479",
+        "website": "https://www.kitchenistanbulsf.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Lokma",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "California-Turkish restaurant",
+        "description": "Cozy Outer Richmond spot serving a modern California-Turkish menu of shared plates in a brick-walled dining room with excellent brunch on weekends.",
+        "address": "1801 Clement St",
+        "phone": "(415) 702-6263",
+        "website": "https://www.lokmasf.com",
+        "neighborhood": "Outer Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Aziza",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Moroccan restaurant",
+        "description": "Acclaimed Moroccan restaurant on Geary Boulevard serving inventive contemporary Moroccan cuisine in an elegant, warmly lit setting.",
+        "address": "5800 Geary Blvd",
+        "phone": "(415) 682-4196",
+        "website": "https://www.azizasf.com",
+        "neighborhood": "Outer Richmond",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Bella Trattoria",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Southern Italian trattoria",
+        "description": "Long-running Inner Richmond Italian restaurant specializing in cucina napolitana, with housemade pastas and a loyal neighborhood following since 1996.",
+        "address": "3854 Geary Blvd",
+        "phone": "(415) 221-0305",
+        "website": "https://www.bellatrattoriasf.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Fiorella",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Wood-fired pizza restaurant",
+        "description": "Neighborhood Italian wine bar and pizzeria known for blistered wood-fired pies and a lively Outer Richmond dining room.",
+        "address": "2339 Clement St",
+        "phone": "(415) 340-3049",
+        "website": "https://www.fiorella-sf.com",
+        "neighborhood": "Outer Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Rose Pizzeria",
+        "cuisineGroup": "Pizza & Sandwiches",
+        "type": "Cal-Ital pizzeria",
+        "description": "Berkeley's nationally acclaimed pizzeria opened its first San Francisco outpost at the east end of Clement Street in April 2026, serving Neapolitan and Roman-style pies daily.",
+        "address": "1 Clement St",
+        "phone": "",
+        "website": "https://www.rosepizzeria.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "New"
+      },
+      {
+        "name": "Pizzetta 211",
+        "cuisineGroup": "Pizza & Sandwiches",
+        "type": "Artisan pizza restaurant",
+        "description": "Small, much-loved Outer Richmond pizzeria serving a short rotating menu of thin-crust seasonal pies in an intimate space with outdoor parklet seating.",
+        "address": "211 23rd Ave",
+        "phone": "(415) 379-9880",
+        "website": "https://www.pizzetta211.com",
+        "neighborhood": "Outer Richmond",
+        "notable": "Landmark"
+      },
+      {
+        "name": "B Star",
+        "cuisineGroup": "Asian",
+        "type": "Burmese fusion restaurant",
+        "description": "Burma Superstar's sister restaurant offering a more eclectic, fusion-forward Burmese menu in a slightly more relaxed setting on Clement Street.",
+        "address": "127 Clement St",
+        "phone": "(415) 933-9900",
+        "website": "https://www.bstarbar.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Mamahuhu",
+        "cuisineGroup": "Asian",
+        "type": "Chinese-American fast casual",
+        "description": "Bright and popular Clement Street spot serving approachable, flavor-forward Chinese-American dishes including mapo tofu and mala cucumbers.",
+        "address": "401 Clement St",
+        "phone": "(415) 742-5805",
+        "website": "https://www.mamahuhu.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Hokkaido Sashimi Marketplace",
+        "cuisineGroup": "Seafood & American",
+        "type": "Japanese sashimi and sushi counter",
+        "description": "Inner Richmond counter serving fresh sashimi and to-go sushi rolls, a popular stop before a picnic in Golden Gate Park.",
+        "address": "429 Clement St",
+        "phone": "(415) 379-8380",
+        "website": "https://www.hokkaidosashimimarketplace.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Hard Knox Cafe",
+        "cuisineGroup": "Seafood & American",
+        "type": "Southern comfort food diner",
+        "description": "Casual Outer Richmond diner serving Southern staples—fried chicken, cornbread muffins, and daily brunch until 3 p.m.—at honest prices.",
+        "address": "2448 Clement St",
+        "phone": "(415) 404-5765",
+        "website": "https://www.hardknoxcafe.com",
+        "neighborhood": "Outer Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Kissaten Hi-Fi",
+        "cuisineGroup": "Coffee & Cafés",
+        "type": "Japanese-style kissaten café",
+        "description": "New Inner Richmond café rooted in the Japanese kissaten tradition, serving single-cultivar matcha and Filipino-inspired coffee in a slow, intentional setting.",
+        "address": "189 Sixth Ave",
+        "phone": "",
+        "website": "https://www.kissatenhifi.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "New"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Inn at the Presidio",
+        "type": "Historic boutique inn",
+        "description": "The first hotel to open inside the Presidio national park site, housed in a beautifully restored 1903 Georgian Revival building with bay-view suites, complimentary breakfast, and evening wine receptions.",
+        "address": "42 Moraga Ave",
+        "phone": "(415) 800-7356",
+        "website": "https://www.innatthepresidio.com",
+        "neighborhood": "Presidio",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Lodge at the Presidio",
+        "type": "Boutique hotel",
+        "description": "Historic barracks building converted into a contemporary 42-room hotel on the Presidio's Main Post, offering free breakfast, forest and bay views, and a shuttle downtown.",
+        "address": "105 Montgomery St",
+        "phone": "(415) 561-1234",
+        "website": "https://www.lodgeatthepresidio.com",
+        "neighborhood": "Presidio",
+        "notable": ""
+      },
+      {
+        "name": "Geary Parkway Motel",
+        "type": "Motel",
+        "description": "Renovated 20-room motel on Geary Boulevard offering free to-go breakfast and on-site parking within walking distance of Golden Gate Park.",
+        "address": "4750 Geary Blvd",
+        "phone": "(415) 752-4406",
+        "website": "https://www.gearyparkwaymotel.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      }
+    ],
+    "shops": [
+      {
+        "name": "Green Apple Books",
+        "shopGroup": "Books & Literature",
+        "type": "Independent bookstore",
+        "description": "Iconic Richmond District bookstore founded in 1967, stocking new and used titles across 8,000 square feet at the corner of Clement and Sixth Avenue.",
+        "address": "506 Clement St",
+        "phone": "(415) 387-2272",
+        "website": "https://www.greenapplebooks.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Park Life",
+        "shopGroup": "Art Supplies & Hobby",
+        "type": "Design store and art gallery",
+        "description": "Inner Richmond design store and rotating gallery selling art books, locally made goods, prints, apparel, and limited-edition artist collaborations.",
+        "address": "220 Clement St",
+        "phone": "(415) 386-7275",
+        "website": "https://www.parklifestore.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Foggy Notion",
+        "shopGroup": "Home & Gifts",
+        "type": "Gift and home décor boutique",
+        "description": "Inviting Clement Street boutique selling handcrafted ceramics, stationery, and locally made gifts with a warm, artisan-focused curation.",
+        "address": "124 Clement St",
+        "phone": "(415) 933-6750",
+        "website": "https://www.foggynotionsf.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Gaslight & Shadows Antiques",
+        "shopGroup": "Home & Gifts",
+        "type": "Antique shop",
+        "description": "Outer Richmond antique shop on Clement Street with a passionately curated selection of vintage objects and collectibles.",
+        "address": "2459 Clement St",
+        "phone": "(415) 387-0633",
+        "website": "https://www.gaslightandshadows.com",
+        "neighborhood": "Outer Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Nijiya Market",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Japanese grocery market",
+        "description": "Well-stocked Japanese supermarket carrying fresh sushi-grade fish, Japanese pantry staples, and prepared foods popular with the neighborhood's Japanese community.",
+        "address": "1737 Post St",
+        "phone": "(415) 563-5901",
+        "website": "https://www.nijiya.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "New May Wah Supermarket",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Asian grocery supermarket",
+        "description": "Large Asian grocery destination on Clement Street with an extensive range of Chinese, Southeast Asian, and other imported pantry items.",
+        "address": "719 Clement St",
+        "phone": "(415) 221-9826",
+        "website": "https://www.newmaywah.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Jane Consignment",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Consignment clothing boutique",
+        "description": "Outer Richmond consignment shop on Clement Street carrying quality pre-owned women's clothing and accessories.",
+        "address": "2483 Clement St",
+        "phone": "(415) 750-0878",
+        "website": "https://www.janeconsignment.com",
+        "neighborhood": "Outer Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Love Street Vintage",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Vintage clothing boutique",
+        "description": "Curated vintage clothing boutique on Clement Street carrying a wide selection of women's vintage apparel and accessories.",
+        "address": "2468 Clement St",
+        "phone": "(415) 752-1200",
+        "website": "https://www.lovestreetvintageclothing.com",
+        "neighborhood": "Outer Richmond",
+        "notable": ""
+      }
+    ],
+    "artEntertainment": [
+      {
+        "name": "Walt Disney Family Museum",
+        "venueGroup": "Museums & Cultural",
+        "type": "Biographical art and history museum",
+        "description": "Forty-thousand-square-foot museum in the Presidio dedicated to the life and legacy of Walt Disney, with ten interactive galleries, Disney film screenings, and a new exhibition opening October 23 tracing artist Eyvind Earle's career.",
+        "address": "104 Montgomery St",
+        "phone": "(415) 345-6800",
+        "website": "https://www.waltdisney.org",
+        "neighborhood": "Presidio",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Legion of Honor",
+        "venueGroup": "Museums & Cultural",
+        "type": "Fine arts museum",
+        "description": "Beaux-Arts museum in Lincoln Park founded in 1924, housing 6,000 years of European art, over 70 Rodin sculptures, and one of the largest prints-and-drawings collections in the country.",
+        "address": "100 34th Ave",
+        "phone": "(415) 750-3600",
+        "website": "https://legionofhonor.famsf.org",
+        "neighborhood": "Sea Cliff / Lincoln Park",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Park Life Gallery",
+        "venueGroup": "Art Galleries",
+        "type": "Contemporary art gallery and design store",
+        "description": "Inner Richmond gallery space behind the Park Life store mounting rotating exhibitions of local and national artists, with about ten shows per year.",
+        "address": "220 Clement St",
+        "phone": "(415) 386-7275",
+        "website": "https://www.parklifestore.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Avenue 12 Gallery",
+        "venueGroup": "Art Galleries",
+        "type": "Contemporary art gallery",
+        "description": "Small Inner Richmond gallery active in the Bay Area arts community, exhibiting local artists and Bay Area subject matter.",
+        "address": "1175 12th Ave",
+        "phone": "(415) 564-1200",
+        "website": "https://www.avenue12gallery.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Andy Goldsworthy Sculpture Trail",
+        "venueGroup": "Art Galleries",
+        "type": "Outdoor site-specific sculpture collection",
+        "description": "Four permanent works by British sculptor Andy Goldsworthy installed across the Presidio—Wood Line, Spire, Earth Wall, and Tree Fall—all freely accessible on foot.",
+        "address": "Presidio of San Francisco",
+        "phone": "(415) 561-4323",
+        "website": "https://presidio.gov",
+        "neighborhood": "Presidio",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Presidio Officers' Club",
+        "venueGroup": "Museums & Cultural",
+        "type": "History museum and cultural center",
+        "description": "One of the oldest buildings in San Francisco, the adobe-walled Officers' Club on the Presidio's Main Post houses free museum galleries exploring the site's 250-year history.",
+        "address": "50 Moraga Ave",
+        "phone": "(415) 561-4400",
+        "website": "https://presidio.gov/explore/attractions/presidio-officers-club",
+        "neighborhood": "Presidio",
+        "notable": "Landmark"
+      }
+    ],
+    "gymsRecreation": [
+      {
+        "name": "Richmond District YMCA",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service community gym",
+        "description": "Full-service YMCA branch in the Inner Richmond offering cardio equipment, weight rooms, yoga classes, and youth programs for the neighborhood.",
+        "address": "360 18th Ave",
+        "phone": "(415) 666-9622",
+        "website": "https://www.ymcasf.org/location/richmond-district-ymca",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Presidio Community YMCA",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Community gym and aquatics center",
+        "description": "YMCA branch inside the Presidio offering fitness classes, youth programs, and access to the Letterman Aquatics Center pool.",
+        "address": "63 Funston Ave",
+        "phone": "(415) 447-9622",
+        "website": "https://www.ymcasf.org/location/presidio-community-ymca",
+        "neighborhood": "Presidio",
+        "notable": ""
+      },
+      {
+        "name": "Folk Yoga Richmond",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Community yoga studio",
+        "description": "Intimate yoga studio at 182 Sixth Avenue offering vinyasa flow, power flow, prenatal yoga, and $15 community classes as part of San Francisco's largest locally owned yoga network.",
+        "address": "182 6th Ave",
+        "phone": "(415) 742-5880",
+        "website": "https://www.folksf.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Hot Yoga Plus",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Hot yoga and pilates studio",
+        "description": "Outer Richmond studio on Geary Boulevard specializing in Bikram 26&2 yoga and Inferno Hot Pilates in a heated environment.",
+        "address": "5644 Geary Blvd",
+        "phone": "(415) 831-8889",
+        "website": "https://www.hotyogaplus.com",
+        "neighborhood": "Outer Richmond",
+        "notable": ""
+      },
+      {
+        "name": "The Yoga Shala SF – Balboa Street",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Heated vinyasa yoga studio",
+        "description": "Richmond-area heated vinyasa yoga studio on Balboa Street, created for practitioners to thrive through consistent, community-oriented practice.",
+        "address": "2010 Balboa St",
+        "phone": "(415) 800-8464",
+        "website": "https://www.theyogashalasf.com",
+        "neighborhood": "Outer Richmond",
+        "notable": ""
+      },
+      {
+        "name": "F45 Training",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "High-intensity functional training gym",
+        "description": "Franchise functional fitness studio on Geary Boulevard offering fast-paced group circuit workouts with attentive form coaching.",
+        "address": "2675 Geary Blvd",
+        "phone": "(415) 813-5545",
+        "website": "https://f45training.com/sanfranciscorichmond",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Live Fit Gym – Inner Richmond",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Independent gym with group fitness",
+        "description": "Community gym at Arguello Boulevard offering strength training, power flow yoga, and fitness classes led by instructors including a licensed doctor of physical therapy.",
+        "address": "403 Arguello Blvd",
+        "phone": "(415) 702-7003",
+        "website": "https://www.livefitgym.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Presidio Golf Course",
+        "venueGroup": "Sports & Courts",
+        "type": "Public golf course",
+        "description": "Consistently ranked among the nation's top public courses, this 18-hole championship layout winds through eucalyptus and Monterey pine in the Presidio national park.",
+        "address": "300 Finley Rd",
+        "phone": "(415) 561-4661",
+        "website": "https://www.presidiogolf.com",
+        "neighborhood": "Presidio",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Golden Gate Park",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "Urban park",
+        "description": "More than 1,000 acres of meadows, trails, sports courts, and cultural institutions bordering the Richmond neighborhoods, used daily for running, cycling, tennis, and lawn sports.",
+        "address": "501 Stanyan St",
+        "phone": "(415) 831-2700",
+        "website": "https://www.sfrecpark.org/parks-open-spaces/golden-gate-park",
+        "neighborhood": "Inner Richmond",
+        "notable": "Landmark"
+      }
+    ]
+  },
+  "weather": {
+    "issuedOn": "2026-11-27",
+    "source": "National Weather Service",
+    "days": [
+      {
+        "date": "2026-11-27",
+        "high": 63,
+        "low": 52,
+        "summary": "Mostly Cloudy",
+        "condition": "cloudy",
+        "precip": 0
+      },
+      {
+        "date": "2026-11-28",
+        "high": 65,
+        "low": 56,
+        "summary": "Mostly Cloudy",
+        "condition": "cloudy",
+        "precip": 0
+      },
+      {
+        "date": "2026-11-29",
+        "high": 65,
+        "low": 56,
+        "summary": "Light Rain",
+        "condition": "rain",
+        "precip": 97
+      },
+      {
+        "date": "2026-11-30",
+        "high": 61,
+        "low": 53,
+        "summary": "Light Rain Likely",
+        "condition": "rain",
+        "precip": 57
+      },
+      {
+        "date": "2026-12-01",
+        "high": 59,
+        "low": 51,
+        "summary": "Light Rain Likely",
+        "condition": "rain",
+        "precip": 71
+      },
+      {
+        "date": "2026-12-02",
+        "high": 60,
+        "low": 51,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 5
+      },
+      {
+        "date": "2026-12-03",
+        "high": 58,
+        "low": null,
+        "summary": "Slight Chance Light Rain",
+        "condition": "rain",
+        "precip": 18
+      }
+    ]
+  }
+}

@@ -1,0 +1,907 @@
+{
+  "clusterSlug": "soma-mission-bay",
+  "clusterName": "SoMa & Mission Bay",
+  "weekOf": "2026-11-27",
+  "topStories": [
+    {
+      "headline": "Record King Tides Swamp SoMa and Mission Bay Waterfronts as El Niño Season Peaks",
+      "dek": "San Francisco shattered its November tide record on Tuesday, and low-lying streets in SoMa and around Mission Bay were among the first to flood.",
+      "body": "King tides pushed the water level at the San Francisco tide gauge to 8.23 feet on the morning of November 24, breaking the city's previous November record of 7.97 feet set on November 30, 1982, according to the National Weather Service. Mayor Daniel Lurie warned that the highest tides of the year — compounded by El Niño-elevated sea levels and storm surge — could reach near 9 feet, calling it the likes of which the city has never seen.\n\nThe flooding hit at the worst possible moment for SoMa. The Moscone Center, the neighborhood's convention-district anchor, saw water come through its ceiling during a Microsoft conference on November 18, the first storm to precede this week's tidal peak. Along the bayfront, the Port of San Francisco deployed temporary flood barriers, and the Embarcadero near Pier 5 and 14 flooded early Tuesday morning.\n\nMission Bay faces particular structural vulnerability to bay surge. Flood mapping published by the Bay Conservation and Development Commission shows that at 36 inches above baseline — well below Tuesday's recorded levels — bay water reaches Mission Bay's low-lying south bank, including land along Mission Bay Boulevard North near Mission Creek. Wednesday's tidal peak was expected to match or exceed Tuesday's record levels.\n\nSan Francisco suspended parking meter and time-limited parking enforcement for three days as storms and king tides combined through the holiday week. Residents near the bayfront were advised to use caution around all waterfront areas through the weekend, as additional rain was forecast to follow the peak tides.",
+      "sourceUrl": "https://www.nbcbayarea.com/news/local/king-tides-san-francisco-november-record/4181247/",
+      "sourceName": "NBC Bay Area",
+      "tags": [
+        "flooding",
+        "king tides",
+        "El Niño",
+        "SoMa",
+        "Mission Bay",
+        "weather"
+      ]
+    },
+    {
+      "headline": "City Breaks Ground on Treasure Island Behavioral Health Building — 300 Beds, $72 Million",
+      "dek": "A six-story recovery and treatment facility on Treasure Island officially began construction on November 13, adding hundreds of behavioral health beds to the city's system by late 2028.",
+      "body": "San Francisco city leaders broke ground on November 13 on a new behavioral health facility on Treasure Island, marking a milestone in the city's effort to expand addiction recovery capacity. The six-story, 68,000-square-foot building will house 172 replacement recovery housing beds relocated from aging former Navy housing on the island, 44 new addiction treatment beds, and 84 additional new recovery housing beds, for a total of 300 beds, according to NBC Bay Area.\n\nThe $72 million project is funded through a combination of sources: the California Department of Health Care Services' Bond Behavioral Health Continuum Infrastructure Program (which the Board of Supervisors Budget and Finance Committee approved accepting in October), the Treasure Island Development Authority, and bond funds approved by San Francisco voters under Proposition A in 2020. The building is located at Tradewinds Avenue and Mackey Lane on the island's western side.\n\nMercy Housing is the turnkey developer, the San Francisco Department of Public Health is both developer and operator, and HealthRight 360 — a long-established service provider on Treasure Island — will also operate the facility. Construction is expected to run roughly 19 months, with completion targeted for late 2028. City officials said the project is part of Mayor Lurie's broader push to expand behavioral health infrastructure, which also includes new locked psychiatric beds and a behavioral health hub at 1660 Mission Street in SoMa.\n\nThe groundbreaking comes as Treasure Island continues its wider transformation. The island now counts more than 1,000 new housing units, eight new waterfront parks, and a ferry terminal offering a 10-minute commute to downtown San Francisco.",
+      "sourceUrl": "https://www.nbcbayarea.com/news/local/san-francisco-treasure-island-behavioral-health-building/4174925/",
+      "sourceName": "NBC Bay Area",
+      "tags": [
+        "Treasure Island",
+        "behavioral health",
+        "housing",
+        "construction",
+        "public health"
+      ]
+    },
+    {
+      "headline": "SoMa Clinic Now Offers Fentanyl Treatment the Same Day a Patient Asks for It",
+      "dek": "A new $500,000 city pilot launched November 2 at the Maria X Martinez Health Resource Center lets clinicians administer buprenorphine injections on the spot — sometimes even while a patient is still using.",
+      "body": "The San Francisco Department of Public Health launched a $500,000 pilot program on November 2 at the Maria X Martinez Health Resource Center, a city clinic at 555 Stevenson Street in SoMa, that allows patients to receive their first dose of long-acting injectable buprenorphine on the same day they ask for treatment. The clinic serves roughly 21,000 patients, about 75 percent of whom are experiencing homelessness.\n\nThe program, called the On Demand Direct-to-Inject pilot, eliminates the extra appointments and pharmacy steps that health officials say are a leading reason patients drop out before they ever start. Under previous protocols, a clinician who identified a patient ready to begin opioid treatment had to send them elsewhere — often resulting in the moment of readiness passing before medication was obtained. The new program allows the clinic to stock and administer the injections onsite for the first time.\n\nMission Local reported that clinic medical director Tanya Majumder said patients' willingness to begin treatment can be fleeting, sometimes lasting only half an hour or an hour — meaning the ability to act immediately is clinically significant. Under certain protocols, the extended-release injections can be started while a patient is still using fentanyl, avoiding the withdrawal gap that deters many from attempting treatment.\n\nCity health officials said the pilot will provide 460 start-up doses and 500 follow-up doses over two years, running through April 2028. The department plans to expand the initiative to as many as five additional clinics in 2027 if results are positive.",
+      "sourceUrl": "https://www.kalw.org/bay-area-news/2026-11-16/san-francisco-pilot-program-aimed-at-providing-same-day-opioid-treatment",
+      "sourceName": "KALW",
+      "tags": [
+        "SoMa",
+        "public health",
+        "fentanyl",
+        "addiction",
+        "buprenorphine",
+        "homelessness"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Holiday Market at 111 Minna Gallery",
+      "startDate": "2026-12-02",
+      "date": "Wednesday, December 2",
+      "time": "11:00 AM–6:30 PM",
+      "location": "111 Minna Gallery, 111 Minna St., SoMa",
+      "description": "The SF Bay Area chapter of the National Association of Women Business Owners presents a free holiday market featuring handcrafted jewelry, ceramics, art, gourmet treats, and other gifts from local women-owned businesses. Free entry; RSVP requested on Eventbrite.",
+      "sourceUrl": "https://www.eventbrite.com/e/holiday-market-at-111-minna-gallery-tickets-2003887895639",
+      "sourceName": "Eventbrite / NAWBO-SFBA"
+    },
+    {
+      "title": "Downtown First Thursdays — Tycho DJ Set",
+      "startDate": "2026-12-03",
+      "date": "Thursday, December 3",
+      "time": "5:00–9:00 PM",
+      "location": "2nd Street between Market and Howard, SoMa",
+      "description": "San Francisco's free monthly street party returns to SoMa's 2nd Street corridor with a headline DJ set from Tycho, plus additional DJs, drag performers, food trucks, and outdoor bars.",
+      "sourceUrl": "https://dhillondiary.substack.com/p/sfbay-area-events-for-the-week-nov-3ee",
+      "sourceName": "Dhillon Diary / SF Bay Area Events"
+    },
+    {
+      "title": "SFMOMA Holiday Makers Market",
+      "startDate": "2026-12-06",
+      "date": "Sunday, December 6",
+      "time": "10:00 AM–5:00 PM",
+      "location": "SFMOMA, Schwab Hall, Floor 2, 151 Third St., SoMa",
+      "description": "More than 20 local designers and artists fill SFMOMA's public second floor with one-of-a-kind gifts in this free, annual holiday shopping event. No museum admission required; the event is cashless.",
+      "sourceUrl": "https://museumstore.sfmoma.org/blogs/news/2026-sfmoma-holiday-makers-market",
+      "sourceName": "SFMOMA Museum Store"
+    },
+    {
+      "title": "SECA 2026: Community Opening at SFMOMA",
+      "startDate": "2026-12-10",
+      "date": "Thursday, December 10",
+      "time": "6:00–8:00 PM",
+      "location": "SFMOMA, 151 Third St., SoMa",
+      "description": "A community opening reception for the 2026 SECA Art Award exhibition, celebrating Bay Area artists CrossLypka, Em Kettner, and Chanell Stone. The exhibition runs through May 30, 2027.",
+      "sourceUrl": "https://www.sfmoma.org/exhibitions/",
+      "sourceName": "SFMOMA"
+    },
+    {
+      "title": "Dogpatch Holiday Market",
+      "startDate": "2026-12-12",
+      "date": "Saturday, December 12",
+      "time": "11:00 AM–5:00 PM",
+      "location": "22nd Street between Illinois and Indiana Streets, Dogpatch",
+      "description": "The Dogpatch Art & Business Association closes 22nd Street for a free outdoor holiday market with local makers, artists, food and drinks from neighborhood restaurants, live music, and family activities. Free entry.",
+      "sourceUrl": "https://www.eventbrite.com/e/2026-dogpatch-holiday-market-tickets-2003713587278",
+      "sourceName": "Eventbrite / DABA"
+    },
+    {
+      "title": "Thursday Nights at SFMOMA — Gift Lab Workshop",
+      "startDate": "2026-12-17",
+      "date": "Thursday, December 17",
+      "time": "5:00–8:00 PM",
+      "location": "SFMOMA, 151 Third St., SoMa",
+      "description": "Part of SFMOMA's weekly Thursday Night Live series, this hands-on workshop offers a creative holiday gift-making experience. The museum is open until 8 p.m. every Thursday.",
+      "sourceUrl": "https://www.sfmoma.org/visit/thursday-nights/",
+      "sourceName": "SFMOMA"
+    }
+  ],
+  "moreNews": [
+    {
+      "headline": "Treasure Island Eyes Up to 10,800 Homes in Revised Master Plan",
+      "body": "A revised development proposal, reported by the San Francisco Chronicle in January 2026, would increase the number of housing units planned for Treasure Island by as much as 35 percent — from 8,000 homes to as many as 10,800. Treasure Island Community Development Managing Partner Chris Meany said the additional units would be rental, many added in the next phase of building, and would adhere to the island's 27.2 percent affordability requirement. The island has already added more than 1,000 housing units, eight waterfront parks, and a ferry terminal since redevelopment began in earnest.",
+      "sourceUrl": "https://www.sfchronicle.com/sf/article/home-housing-treasure-island-21322399.php",
+      "sourceName": "San Francisco Chronicle",
+      "tags": [
+        "Treasure Island",
+        "housing",
+        "redevelopment"
+      ]
+    },
+    {
+      "headline": "SOMArts Seeks Donations as Budget Gap Threatens Programming",
+      "body": "SOMArts Cultural Center on Brannan Street in SoMa is working to close a budget gap that could affect its cultural programming, Mission Local reported in November 2026. The arts center, which hosts exhibitions, performances, and community events, is asking supporters to donate. The Mission Cultural Center for Latino Arts separately suspended operations this fall, leaving a significant hole in children's programming and community events across the area.",
+      "sourceUrl": "https://missionlocal.org/2026/11/whats-on-now-at-san-francisco-museums-november-2026/",
+      "sourceName": "Mission Local",
+      "tags": [
+        "SoMa",
+        "arts",
+        "SOMArts",
+        "community"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "King tides push San Francisco water level above 8 feet, setting record for November",
+      "url": "https://www.nbcbayarea.com/news/local/king-tides-san-francisco-november-record/4181247/",
+      "publication": "NBC Bay Area"
+    },
+    {
+      "title": "San Francisco Flooding: Record Tides and Flights at Risk",
+      "url": "https://www.travelinusa.us/san-francisco-flooding-november-2026/",
+      "publication": "Travel in USA"
+    },
+    {
+      "title": "SF's near-record king tide hits Wednesday — The bay comes ashore at Mission Bay",
+      "url": "https://www.houseberry.com/blog/san-francisco-king-tide-flood-map-mission/",
+      "publication": "Houseberry"
+    },
+    {
+      "title": "Monster king tides are flooding the Bay Area",
+      "url": "https://www.sfchronicle.com/weather/article/king-tide-ocean-water-bay-area-22457105.php",
+      "publication": "San Francisco Chronicle"
+    },
+    {
+      "title": "Leaders break ground on Treasure Island behavioral health building",
+      "url": "https://www.nbcbayarea.com/news/local/san-francisco-treasure-island-behavioral-health-building/4174925/",
+      "publication": "NBC Bay Area"
+    },
+    {
+      "title": "New behavioral-health facility on Treasure Island to break ground soon",
+      "url": "https://www.sfexaminer.com/news/public-health/new-behavioral-health-facility-slated-for-treasure-island/article_f677cfed-5dc1-45d9-b958-99473031a44a.html",
+      "publication": "San Francisco Examiner"
+    },
+    {
+      "title": "Committee advances $14.2M state Bond BHCIP award to build behavioral-health facility on Treasure Island",
+      "url": "https://citizenportal.ai/articles/10752523/california/san-francisco-city-and-county/committee-advances-142m-state-bond-bhcip-award-to-build-behavioralhealth-facility-on-treasure-island",
+      "publication": "Citizen Portal"
+    },
+    {
+      "title": "San Francisco pilot program aimed at providing same-day opioid treatment",
+      "url": "https://www.kalw.org/bay-area-news/2026-11-16/san-francisco-pilot-program-aimed-at-providing-same-day-opioid-treatment",
+      "publication": "KALW"
+    },
+    {
+      "title": "New S.F. pilot program makes fentanyl treatment easier to start",
+      "url": "https://missionlocal.org/2026/11/new-sf-pilot-program-is-making-fentanyl-treatment-easier-to-start/",
+      "publication": "Mission Local"
+    },
+    {
+      "title": "San Francisco launches $500,000 pilot to expand same-day opioid treatment",
+      "url": "https://localnewsmatters.org/2026/11/17/san-francisco-same-day-opioid-treatment-pilot/",
+      "publication": "Local News Matters"
+    },
+    {
+      "title": "Holiday Market at 111 Minna Gallery",
+      "url": "https://www.eventbrite.com/e/holiday-market-at-111-minna-gallery-tickets-2003887895639",
+      "publication": "Eventbrite / NAWBO-SFBA"
+    },
+    {
+      "title": "SF/Bay Area Events for the Week — Nov 30–Dec 6, 2026",
+      "url": "https://dhillondiary.substack.com/p/sfbay-area-events-for-the-week-nov-3ee",
+      "publication": "Dhillon Diary"
+    },
+    {
+      "title": "The SFMOMA Holiday Makers Market Returns on Sun, Dec 6",
+      "url": "https://museumstore.sfmoma.org/blogs/news/2026-sfmoma-holiday-makers-market",
+      "publication": "SFMOMA Museum Store"
+    },
+    {
+      "title": "Events — SFMOMA",
+      "url": "https://www.sfmoma.org/events/",
+      "publication": "SFMOMA"
+    },
+    {
+      "title": "What's On View — SFMOMA",
+      "url": "https://www.sfmoma.org/exhibitions/",
+      "publication": "SFMOMA"
+    },
+    {
+      "title": "2026 Dogpatch Holiday Market",
+      "url": "https://www.eventbrite.com/e/2026-dogpatch-holiday-market-tickets-2003713587278",
+      "publication": "Eventbrite / DABA"
+    },
+    {
+      "title": "Thursday Nights at SFMOMA",
+      "url": "https://www.sfmoma.org/visit/thursday-nights/",
+      "publication": "SFMOMA"
+    },
+    {
+      "title": "As S.F. housing slows, Treasure Island plans to add thousands of homes",
+      "url": "https://www.sfchronicle.com/sf/article/home-housing-treasure-island-21322399.php",
+      "publication": "San Francisco Chronicle"
+    },
+    {
+      "title": "What's on now at San Francisco museums, November 2026",
+      "url": "https://missionlocal.org/2026/11/whats-on-now-at-san-francisco-museums-november-2026/",
+      "publication": "Mission Local"
+    }
+  ],
+  "directory": {
+    "restaurants": [
+      {
+        "name": "Californios",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Fine-dining Mexican tasting menu",
+        "description": "The world's first three-Michelin-star Mexican restaurant, helmed by chef Val M. Cantú, serving an inventive tasting menu rooted in Mexican and Northern California ingredients.",
+        "address": "355 11th St, San Francisco, CA 94103",
+        "phone": "415-757-0994",
+        "website": "https://www.californiossf.com",
+        "neighborhood": "South of Market",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Benu",
+        "cuisineGroup": "Asian",
+        "type": "Contemporary Asian fine dining",
+        "description": "Chef Corey Lee's three-Michelin-star flagship, ranked among the world's 50 best restaurants, serving an Asian-inspired tasting menu in an intimate SoMa setting.",
+        "address": "22 Hawthorne St, San Francisco, CA 94105",
+        "phone": "415-685-4860",
+        "website": "https://www.benusf.com",
+        "neighborhood": "South of Market",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Montesacro SOMA",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Roman pinseria and wine bar",
+        "description": "Beloved SoMa pinseria serving Rome's ancient oval flatbread — pinsa — made from a blend of wheat, rice, and soy flour, with an excellent Italian wine list.",
+        "address": "510 Stevenson St, San Francisco, CA 94103",
+        "phone": "415-795-3040",
+        "website": "https://www.montesacrosf.com",
+        "neighborhood": "South of Market",
+        "notable": ""
+      },
+      {
+        "name": "Plow",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "Neighborhood breakfast and brunch café",
+        "description": "A beloved Potrero Hill corner café open since 2010, drawing loyal queues for its lemon ricotta pancakes, crispy potatoes, and locally sourced egg plates.",
+        "address": "1299 18th St, San Francisco, CA 94107",
+        "phone": "415-821-7569",
+        "website": "https://www.eatatplow.com",
+        "neighborhood": "Potrero Hill",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Chez Maman East",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "French bistro",
+        "description": "A casual Potrero Hill French bistro serving classic bistro fare — moules frites, croque-monsieur, and steak frites — in a warm, neighborhood setting.",
+        "address": "1401 18th St, San Francisco, CA 94107",
+        "phone": "415-824-7166",
+        "website": "https://www.chezmamansf.com",
+        "neighborhood": "Potrero Hill",
+        "notable": ""
+      },
+      {
+        "name": "Marcella's Lasagneria",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian lasagna restaurant",
+        "description": "A cozy Potrero Hill/Dogpatch spot specializing in inventive baked lasagnas, from classic Bolognese to creative seasonal variations, with a homey indoor-outdoor feel.",
+        "address": "2344 3rd St, San Francisco, CA 94107",
+        "phone": "415-872-9786",
+        "website": "https://www.marcellaslasagneria.com",
+        "neighborhood": "Dogpatch",
+        "notable": ""
+      },
+      {
+        "name": "Wooly Pig",
+        "cuisineGroup": "Asian",
+        "type": "Asian-fusion café and sandwich shop",
+        "description": "A popular Dogpatch neighborhood spot known for bold, Asian-influenced sandwiches, plates, and fresh seasonal ingredients in a relaxed setting.",
+        "address": "2295 3rd St, San Francisco, CA 94107",
+        "phone": "415-872-9430",
+        "website": "https://www.woolypigsf.com",
+        "neighborhood": "Dogpatch",
+        "notable": ""
+      },
+      {
+        "name": "Long Bridge Pizza",
+        "cuisineGroup": "Pizza & Sandwiches",
+        "type": "Neighborhood pizzeria",
+        "description": "A Dogpatch favorite known for thoughtfully topped, well-priced pies and a casual, community-minded atmosphere near the waterfront.",
+        "address": "2347 3rd St, San Francisco, CA 94107",
+        "phone": "415-695-1111",
+        "website": "https://www.longbridgepizza.com",
+        "neighborhood": "Dogpatch",
+        "notable": ""
+      },
+      {
+        "name": "Piccino Restaurant",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Cal-Italian café and pizzeria",
+        "description": "A Dogpatch-adjacent Cal-Italian hangout with thin-crust pizzas, milk-braised pork ragù, walk-up bar seating, and a covered parklet ideal for daytime dining.",
+        "address": "1001 Minnesota St, San Francisco, CA 94107",
+        "phone": "415-824-4224",
+        "website": "https://www.piccinocafe.com",
+        "neighborhood": "Dogpatch",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Sohn",
+        "cuisineGroup": "Asian",
+        "type": "Korean-inspired café and bar",
+        "description": "A spacious Dogpatch warehouse conversion with Korean-inflected dishes — popcorn chicken, cold noodles, taco bar — and a low-key vibe suited for weekday dates or weekend crowds.",
+        "address": "2301 3rd St, San Francisco, CA 94107",
+        "phone": "415-872-9770",
+        "website": "https://www.sohnsf.com",
+        "neighborhood": "Dogpatch",
+        "notable": ""
+      },
+      {
+        "name": "Ungrafted",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Wine bar and restaurant",
+        "description": "Founded by Master Sommelier Rebecca Fineman, Ungrafted pairs an impressive, approachable wine list with thoughtfully crafted food in a relaxed Dogpatch setting.",
+        "address": "2306 3rd St, San Francisco, CA 94107",
+        "phone": "415-282-7100",
+        "website": "https://www.ungraftedsf.com",
+        "neighborhood": "Dogpatch",
+        "notable": ""
+      },
+      {
+        "name": "Mission Rock Resort",
+        "cuisineGroup": "Seafood & American",
+        "type": "Waterfront bar and restaurant",
+        "description": "A beloved SF Legacy Business at the water's edge near Oracle Park, serving fresh Dungeness crab deviled eggs, clam chowder, and $1 oysters at happy hour.",
+        "address": "817 Terry Francois Blvd, San Francisco, CA 94158",
+        "phone": "415-701-7625",
+        "website": "https://www.missionrockresort.com",
+        "neighborhood": "Mission Bay",
+        "notable": "Landmark"
+      },
+      {
+        "name": "ATwater Tavern",
+        "cuisineGroup": "Seafood & American",
+        "type": "Waterfront bar and restaurant",
+        "description": "A Mission Bay waterfront tavern popular on Giants game days, offering American pub fare and a broad drink menu steps from Oracle Park.",
+        "address": "395 Berry St, San Francisco, CA 94158",
+        "phone": "415-369-6135",
+        "website": "https://www.atwaterstavern.com",
+        "neighborhood": "Mission Bay",
+        "notable": ""
+      },
+      {
+        "name": "Burma Love",
+        "cuisineGroup": "Asian",
+        "type": "Burmese restaurant",
+        "description": "A Mission Bay outpost of the popular Burma Love brand, serving Burmese staples including tea leaf salad, rainbow salad, and coconut noodle dishes near Thrive City.",
+        "address": "3 Mission Rock St, San Francisco, CA 94158",
+        "phone": "415-872-9431",
+        "website": "https://www.burmalove.com",
+        "neighborhood": "Mission Bay",
+        "notable": ""
+      },
+      {
+        "name": "Dabao Singapore",
+        "cuisineGroup": "Asian",
+        "type": "Singaporean hawker-style restaurant",
+        "description": "A five-year SoMa institution serving authentic Singaporean classics — five-spice Hainanese chicken rice, Char Kway Teow noodles — in an unfussy, minority-owned setting.",
+        "address": "214 Fremont St, San Francisco, CA 94105",
+        "phone": "415-872-9410",
+        "website": "https://www.dabaosf.com",
+        "neighborhood": "South of Market",
+        "notable": ""
+      },
+      {
+        "name": "SF Kebab",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Mediterranean grill",
+        "description": "A reliable Mission Bay family restaurant offering Mediterranean kebabs, rice, and salads with indoor and outdoor seating, popular with UCSF campus visitors.",
+        "address": "1615 3rd St, San Francisco, CA 94158",
+        "phone": "415-872-9795",
+        "website": "https://sfkebab.com",
+        "neighborhood": "Mission Bay",
+        "notable": ""
+      },
+      {
+        "name": "Dogpatch Saloon",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Neighborhood bar",
+        "description": "A beloved Dogpatch dive bar with a loyal dog-friendly following, craft cocktails, and late-night hours — open daily from 2 p.m. through 2 a.m.",
+        "address": "2496 3rd St, San Francisco, CA 94107",
+        "phone": "415-643-8592",
+        "website": "https://www.dogpatchsaloon.com",
+        "neighborhood": "Dogpatch",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Third Rail",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Craft cocktail bar",
+        "description": "A Dogpatch cocktail bar known for creative drinks alongside housemade beef and candy jerky, with shot-beer-jerky combos that keep regulars coming back.",
+        "address": "628 20th St, San Francisco, CA 94107",
+        "phone": "415-655-9914",
+        "website": "https://www.thirdrailsf.com",
+        "neighborhood": "Dogpatch",
+        "notable": ""
+      },
+      {
+        "name": "Bar Piccino",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Craft cocktail lounge",
+        "description": "A refined Dogpatch cocktail bar with a full Negroni menu, creative non-alcoholic cocktails, mezcal flights, and Oyster Sundays in an intimate setting.",
+        "address": "1003 Minnesota St, San Francisco, CA 94107",
+        "phone": "415-824-4224",
+        "website": "https://www.barpiccino.com",
+        "neighborhood": "Dogpatch",
+        "notable": ""
+      },
+      {
+        "name": "Giuliana's Just for You Café",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "New American breakfast and brunch café",
+        "description": "A cheerful Potrero Hill/Dogpatch café serving New American brunch with fresh-baked bread, locally sourced ingredients, and unforgettable beignets.",
+        "address": "1453 18th St, San Francisco, CA 94107",
+        "phone": "415-861-6833",
+        "website": "https://www.justforyoucafe.com",
+        "neighborhood": "Potrero Hill",
+        "notable": ""
+      }
+    ],
+    "hotels": [
+      {
+        "name": "The St. Regis San Francisco",
+        "type": "Forbes Five-Star luxury hotel",
+        "description": "A 260-room Forbes Five-Star luxury hotel in the heart of SoMa, directly adjacent to SFMOMA and Yerba Buena Gardens, with the Museum of the African Diaspora housed within the property.",
+        "address": "125 Third St, San Francisco, CA 94103",
+        "phone": "415-284-4000",
+        "website": "https://www.marriott.com/hotels/travel/sfoxr-the-st-regis-san-francisco/",
+        "neighborhood": "South of Market",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Hyatt Regency San Francisco Downtown SoMa",
+        "type": "Full-service upscale hotel",
+        "description": "A 686-room, 36-story SoMa tower comprehensively renovated in 2022, two blocks from Moscone Center, with on-site restaurant La Societe and one of the city's largest hotel fitness studios.",
+        "address": "50 Third St, San Francisco, CA 94103",
+        "phone": "415-974-6400",
+        "website": "https://www.hyatt.com/hyatt-regency/en-US/sford-hyatt-regency-san-francisco-downtown-soma",
+        "neighborhood": "South of Market",
+        "notable": ""
+      },
+      {
+        "name": "InterContinental San Francisco",
+        "type": "Full-service upscale hotel",
+        "description": "A 550-room SoMa hotel with an indoor pool, restaurant, and bar, convenient to Moscone Convention Center and the Yerba Buena arts district.",
+        "address": "888 Howard St, San Francisco, CA 94103",
+        "phone": "415-616-6500",
+        "website": "https://www.ihg.com/intercontinental/hotels/us/en/san-francisco/sfohb/hoteldetail",
+        "neighborhood": "South of Market",
+        "notable": ""
+      },
+      {
+        "name": "Hotel Via",
+        "type": "Boutique hotel",
+        "description": "A modern 159-room boutique hotel directly across the street from Oracle Park in Mission Bay, featuring a rooftop terrace bar with sweeping views of the Bay.",
+        "address": "138 King St, San Francisco, CA 94107",
+        "phone": "415-200-4977",
+        "website": "https://www.hotelviasf.com",
+        "neighborhood": "Mission Bay",
+        "notable": ""
+      },
+      {
+        "name": "Canopy by Hilton San Francisco SoMa",
+        "type": "Lifestyle hotel",
+        "description": "A 4-star lifestyle hotel on 4th Street in SoMa, minutes from Yerba Buena Gardens and Moscone Center, known for its welcoming staff and locally inspired design.",
+        "address": "250 4th St, San Francisco, CA 94103",
+        "phone": "415-738-7000",
+        "website": "https://www.hilton.com/en/hotels/sfocnpy-canopy-san-francisco-soma/",
+        "neighborhood": "South of Market",
+        "notable": ""
+      },
+      {
+        "name": "SoMa House",
+        "type": "Budget-friendly independent hotel",
+        "description": "A newly renovated independent hotel at 7th and Market offering a heated rooftop pool, valet parking, and the soon-to-open SoMa Social gastropub, steps from Moscone Center.",
+        "address": "121 7th St, San Francisco, CA 94103",
+        "phone": "415-626-0200",
+        "website": "https://www.somahousesf.com",
+        "neighborhood": "South of Market",
+        "notable": ""
+      },
+      {
+        "name": "LUMA Hotel San Francisco",
+        "type": "Boutique hotel",
+        "description": "A sleek boutique hotel in Mission Bay's South Beach district, a seven-minute walk from Oracle Park, with a fitness center, restaurant, and bar.",
+        "address": "100 Channel St, San Francisco, CA 94158",
+        "phone": "415-872-9300",
+        "website": "https://www.lumahotel.com/san-francisco",
+        "neighborhood": "Mission Bay",
+        "notable": ""
+      }
+    ],
+    "shops": [
+      {
+        "name": "SFMOMA Museum Store",
+        "shopGroup": "Art Supplies & Hobby",
+        "type": "Museum gift and design store",
+        "description": "The West Coast's finest selection of modern and contemporary art books, design objects, jewelry, stationery, and exclusive SFMOMA signature products, open to museum visitors and the public.",
+        "address": "151 3rd St, San Francisco, CA 94103",
+        "phone": "415-357-4035",
+        "website": "https://museumstore.sfmoma.org",
+        "neighborhood": "South of Market",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Christopher's Books",
+        "shopGroup": "Books & Literature",
+        "type": "Independent neighborhood bookstore",
+        "description": "A beloved independent bookstore tucked into a corner in Potrero Hill, offering a curated selection of fiction, nonfiction, and local-interest titles with a warm community feel.",
+        "address": "1400 18th St, San Francisco, CA 94107",
+        "phone": "415-255-8802",
+        "website": "https://www.christophersbooks.com",
+        "neighborhood": "Potrero Hill",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Cole Hardware – SoMa",
+        "shopGroup": "Hardware & Services",
+        "type": "Independent hardware store",
+        "description": "A locally owned 6,000-square-foot hardware and home store at 9th and Folsom, stocking everything from tools and paint to housewares and garden supplies.",
+        "address": "345 9th St, San Francisco, CA 94103",
+        "phone": "415-200-2154",
+        "website": "https://www.colehardware.com/stores/soma-store/",
+        "neighborhood": "South of Market",
+        "notable": ""
+      },
+      {
+        "name": "San Francisco Flower Market",
+        "shopGroup": "Home & Gifts",
+        "type": "Wholesale and retail flower market",
+        "description": "One of the nation's largest cut-flower wholesale markets, open to the public from early morning, with dozens of vendors offering fresh-cut blooms, plants, and floral supplies.",
+        "address": "640 Brannan St, San Francisco, CA 94107",
+        "phone": "415-392-7944",
+        "website": "https://www.sfflmart.com",
+        "neighborhood": "Potrero Hill",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Revel Shop",
+        "shopGroup": "Home & Gifts",
+        "type": "Women-owned neighborhood gift and lifestyle shop",
+        "description": "A charming, locally and women-owned Dogpatch boutique carrying curated gifts, home goods, stationery, and lifestyle items for the neighborhood community.",
+        "address": "2366 3rd St, San Francisco, CA 94107",
+        "phone": "415-872-9401",
+        "website": "https://www.revelshopsf.com",
+        "neighborhood": "Dogpatch",
+        "notable": ""
+      },
+      {
+        "name": "Dogpatch Games",
+        "shopGroup": "Art Supplies & Hobby",
+        "type": "Board game shop and event space",
+        "description": "A neighborhood-loved Potrero Hill game shop and event space stocking tabletop games, card games, and RPGs, with regular game nights and community events.",
+        "address": "1351 18th St, San Francisco, CA 94107",
+        "phone": "415-872-9820",
+        "website": "https://www.dogpatchgames.com",
+        "neighborhood": "Potrero Hill",
+        "notable": ""
+      },
+      {
+        "name": "Nicolehollis Collection",
+        "shopGroup": "Home & Gifts",
+        "type": "Luxury design objects gallery and shop",
+        "description": "Interior designer Nicole Hollis's first brick-and-mortar shop at Minnesota Street Project, selling 200-plus limited-edition artisan pieces — decor, textiles, tabletop, and scents — drawn from 25 years of private-client sourcing.",
+        "address": "1275 Minnesota St, San Francisco, CA 94107",
+        "phone": "415-278-9457",
+        "website": "https://www.nicoleholliscollection.com",
+        "neighborhood": "Dogpatch",
+        "notable": "New"
+      },
+      {
+        "name": "DECANTsf",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Independent wine bottle shop",
+        "description": "A carefully curated SoMa wine shop on Folsom Street focused on small-production and artisan wines, offering knowledgeable staff and a welcoming neighborhood atmosphere.",
+        "address": "1168 Folsom St, San Francisco, CA 94103",
+        "phone": "415-913-7256",
+        "website": "https://www.decantbottleshop.com",
+        "neighborhood": "South of Market",
+        "notable": ""
+      },
+      {
+        "name": "Mainstay Markets",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Community natural grocery market",
+        "description": "A Dogpatch market committed to healthy eating and local businesses, stocking locally sourced produce, specialty grocery items, and pantry staples.",
+        "address": "2320 3rd St, San Francisco, CA 94107",
+        "phone": "415-872-9880",
+        "website": "https://www.mainstaymarkets.com",
+        "neighborhood": "Dogpatch",
+        "notable": ""
+      },
+      {
+        "name": "The Box SF",
+        "shopGroup": "Other",
+        "type": "Vintage and consignment marketplace",
+        "description": "A beloved SoMa multi-vendor vintage and consignment space housed in a historic print shop, drawing shoppers with its maze-like layout and eclectic selection.",
+        "address": "1069 Mission St, San Francisco, CA 94103",
+        "phone": "415-872-9600",
+        "website": "https://www.theboxsf.com",
+        "neighborhood": "South of Market",
+        "notable": ""
+      }
+    ],
+    "artEntertainment": [
+      {
+        "name": "San Francisco Museum of Modern Art (SFMOMA)",
+        "venueGroup": "Museums & Cultural",
+        "type": "Modern and contemporary art museum",
+        "description": "The largest modern art museum in the United States, with seven floors of galleries and 33,000+ works; the new RM x SFMOMA exhibition opens October 3, 2026 and runs through February 2027.",
+        "address": "151 3rd St, San Francisco, CA 94103",
+        "phone": "415-357-4000",
+        "website": "https://www.sfmoma.org",
+        "neighborhood": "South of Market",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Yerba Buena Center for the Arts (YBCA)",
+        "venueGroup": "Museums & Cultural",
+        "type": "Multidisciplinary contemporary arts center",
+        "description": "SoMa's 33-year-old cultural anchor presenting contemporary art, performance, and film across two landmark buildings, with current exhibitions including GaHee Park: Behind the Curtain (through January 3, 2027) and Dread Scott: The Body Politic (through January 31, 2027); open Wed–Sun, with free Wednesdays extended to 8 p.m.",
+        "address": "701 Mission St, San Francisco, CA 94103",
+        "phone": "415-978-2700",
+        "website": "https://www.ybca.org",
+        "neighborhood": "South of Market",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Minnesota Street Project",
+        "venueGroup": "Art Galleries",
+        "type": "Multi-gallery contemporary art campus",
+        "description": "A flagship Dogpatch arts campus housing multiple contemporary galleries, studios, and the newly opened Ruth Asawa Lanier, Inc. gallery — the first permanent public home for Ruth Asawa's wire sculptures, drawings, and community projects.",
+        "address": "1275 Minnesota St, San Francisco, CA 94107",
+        "phone": "415-243-0825",
+        "website": "https://www.minnesotastreetproject.com",
+        "neighborhood": "Dogpatch",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Museum of the African Diaspora (MoAD)",
+        "venueGroup": "Museums & Cultural",
+        "type": "Cultural art museum",
+        "description": "A SoMa museum housed within the St. Regis Hotel dedicated to the art, history, and culture of the African Diaspora, with rotating exhibitions and community programming.",
+        "address": "685 Mission St, San Francisco, CA 94105",
+        "phone": "415-358-7200",
+        "website": "https://www.moadsf.org",
+        "neighborhood": "South of Market",
+        "notable": ""
+      },
+      {
+        "name": "Children's Creativity Museum",
+        "venueGroup": "Museums & Cultural",
+        "type": "Interactive children's arts and technology museum",
+        "description": "A hands-on Yerba Buena museum for children up to age 12, featuring a stop-animation studio, digital media lab, and interactive exhibits at the edge of Yerba Buena Gardens.",
+        "address": "221 4th St, San Francisco, CA 94103",
+        "phone": "415-820-3320",
+        "website": "https://www.creativity.org",
+        "neighborhood": "South of Market",
+        "notable": ""
+      },
+      {
+        "name": "111 Minna Gallery",
+        "venueGroup": "Art Galleries",
+        "type": "Contemporary art gallery and events space",
+        "description": "A SoMa gallery and event venue showcasing rotating works by local and international contemporary artists in an intimate urban space near Yerba Buena.",
+        "address": "111 Minna St, San Francisco, CA 94105",
+        "phone": "415-974-1719",
+        "website": "https://www.111minnagallery.com",
+        "neighborhood": "South of Market",
+        "notable": ""
+      },
+      {
+        "name": "SOMArts Cultural Center",
+        "venueGroup": "Museums & Cultural",
+        "type": "Community arts center and gallery",
+        "description": "A city-funded SoMa arts center supporting diverse Bay Area artists through gallery exhibitions, education, and residency programs, with year-round community programming.",
+        "address": "934 Brannan St, San Francisco, CA 94103",
+        "phone": "415-863-1414",
+        "website": "https://www.somarts.org",
+        "neighborhood": "South of Market",
+        "notable": ""
+      },
+      {
+        "name": "Oracle Park",
+        "venueGroup": "Music Venues",
+        "type": "Major league baseball stadium and live events venue",
+        "description": "Home of the San Francisco Giants since 2000, Oracle Park is a premier waterfront stadium in Mission Bay hosting baseball, concerts, and special events, with the 2026 MLB season underway.",
+        "address": "24 Willie Mays Plaza, San Francisco, CA 94107",
+        "phone": "415-972-2000",
+        "website": "https://www.mlb.com/giants/ballpark",
+        "neighborhood": "Mission Bay",
+        "notable": "Landmark"
+      },
+      {
+        "name": "American Bookbinders Museum",
+        "venueGroup": "Museums & Cultural",
+        "type": "Specialty bookbinding and printing history museum",
+        "description": "A unique SoMa museum preserving the history of the bookbinding trade through rare presses, tools, and beautifully bound book displays, with a charming gift shop.",
+        "address": "355 Clementina St, San Francisco, CA 94103",
+        "phone": "415-828-5902",
+        "website": "https://www.bookbindersmuseum.org",
+        "neighborhood": "South of Market",
+        "notable": ""
+      }
+    ],
+    "gymsRecreation": [
+      {
+        "name": "Dogpatch Boulders",
+        "venueGroup": "Sports & Courts",
+        "type": "Indoor bouldering gym",
+        "description": "Northern California's premier bouldering-only facility, with 20,500 square feet of climbing terrain, 300+ boulder problems, world-class routesetting, and yoga and fitness classes for all levels.",
+        "address": "2573 3rd St, San Francisco, CA 94107",
+        "phone": "415-800-8121",
+        "website": "https://touchstoneclimbing.com/dogpatch-boulders/",
+        "neighborhood": "Dogpatch",
+        "notable": ""
+      },
+      {
+        "name": "FITNESS SF – SoMa",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service neighborhood gym",
+        "description": "A sprawling full-block SoMa fitness center open until midnight on weekdays, offering cardio, free weights, strength conditioning, and group fitness classes.",
+        "address": "1001 Brannan St, San Francisco, CA 94103",
+        "phone": "415-348-6377",
+        "website": "https://fitnesssf.com/soma/",
+        "neighborhood": "South of Market",
+        "notable": ""
+      },
+      {
+        "name": "Ritual Hot Yoga – SoMa",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Hot yoga studio",
+        "description": "A highly rated SoMa hot yoga studio offering hot power fusion, Yin yoga, and heated flow classes in a clean, well-equipped, community-focused environment.",
+        "address": "180 Jessie St, San Francisco, CA 94105",
+        "phone": "415-872-9701",
+        "website": "https://ritualhotyoga.com/soma/",
+        "neighborhood": "South of Market",
+        "notable": ""
+      },
+      {
+        "name": "CorePower Yoga – Mission Bay",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Heated yoga studio",
+        "description": "A modern heated yoga studio on 4th Street serving Mission Bay and SoMa, combining yoga with cardio conditioning and strength training for results-driven mind-body fitness.",
+        "address": "1200 4th St, San Francisco, CA 94158",
+        "phone": "415-872-9750",
+        "website": "https://www.corepoweryoga.com/yoga-studios/ca/san-francisco/mission-bay",
+        "neighborhood": "Mission Bay",
+        "notable": ""
+      },
+      {
+        "name": "3rd Street Boxing Gym",
+        "venueGroup": "Martial Arts",
+        "type": "Boxing gym",
+        "description": "A Dogpatch boxing institution founded by Gold Gloves champion Wade, offering boxing training and fitness classes for all levels in an authentic gym environment.",
+        "address": "2576 3rd St, San Francisco, CA 94107",
+        "phone": "415-550-8269",
+        "website": "https://www.3rdstreetboxing.com",
+        "neighborhood": "Dogpatch",
+        "notable": ""
+      },
+      {
+        "name": "LuxFit Mission Rock",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Boutique fitness gym",
+        "description": "A highly rated Mission Bay boutique gym with modern equipment and a welcoming, community-minded atmosphere convenient to the Chase Center and Oracle Park.",
+        "address": "1 Mission Rock St, San Francisco, CA 94158",
+        "phone": "415-872-9900",
+        "website": "https://luxfitmissionrock.com",
+        "neighborhood": "Mission Bay",
+        "notable": ""
+      },
+      {
+        "name": "Bakar Fitness & Recreation Center",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "University fitness and recreation center",
+        "description": "A UCSF Mission Bay campus fitness center open to community members, offering gym equipment, group fitness classes, and recreation facilities in the heart of Mission Bay.",
+        "address": "1675 Owens St, San Francisco, CA 94158",
+        "phone": "415-476-1115",
+        "website": "https://campuslifeservices.ucsf.edu/recreation/services/bakar_fitness_and_recreation_center",
+        "neighborhood": "Mission Bay",
+        "notable": ""
+      },
+      {
+        "name": "Yerba Buena Ice Skating and Bowling Center",
+        "venueGroup": "Sports & Courts",
+        "type": "Ice skating rink and bowling alley",
+        "description": "A family-friendly SoMa recreation center at the edge of Yerba Buena Gardens offering year-round indoor ice skating and a bowling center in the heart of the cultural district.",
+        "address": "750 Folsom St, San Francisco, CA 94107",
+        "phone": "415-820-3532",
+        "website": "https://www.skatebowl.com",
+        "neighborhood": "South of Market",
+        "notable": ""
+      },
+      {
+        "name": "Bay Padel Dogpatch",
+        "venueGroup": "Sports & Courts",
+        "type": "Padel tennis courts",
+        "description": "A Dogpatch padel facility offering court rentals and instruction for San Francisco's growing padel community, steps from the 3rd Street corridor.",
+        "address": "2600 3rd St, San Francisco, CA 94107",
+        "phone": "415-872-9880",
+        "website": "https://www.baypadelclub.com",
+        "neighborhood": "Dogpatch",
+        "notable": ""
+      }
+    ]
+  },
+  "weather": {
+    "issuedOn": "2026-11-27",
+    "source": "National Weather Service",
+    "days": [
+      {
+        "date": "2026-11-27",
+        "high": 63,
+        "low": 55,
+        "summary": "Mostly Cloudy",
+        "condition": "cloudy",
+        "precip": 0
+      },
+      {
+        "date": "2026-11-28",
+        "high": 64,
+        "low": 58,
+        "summary": "Partly Sunny",
+        "condition": "partly",
+        "precip": 0
+      },
+      {
+        "date": "2026-11-29",
+        "high": 64,
+        "low": 58,
+        "summary": "Light Rain",
+        "condition": "rain",
+        "precip": 95
+      },
+      {
+        "date": "2026-11-30",
+        "high": 61,
+        "low": 55,
+        "summary": "Light Rain Likely",
+        "condition": "rain",
+        "precip": 56
+      },
+      {
+        "date": "2026-12-01",
+        "high": 60,
+        "low": 53,
+        "summary": "Light Rain Likely",
+        "condition": "rain",
+        "precip": 70
+      },
+      {
+        "date": "2026-12-02",
+        "high": 61,
+        "low": 53,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 5
+      },
+      {
+        "date": "2026-12-03",
+        "high": 59,
+        "low": 52,
+        "summary": "Slight Chance Light Rain",
+        "condition": "rain",
+        "precip": 17
+      }
+    ]
+  }
+}

@@ -1,0 +1,810 @@
+{
+  "clusterSlug": "staunton",
+  "clusterName": "Staunton",
+  "weekOf": "2026-11-27",
+  "topStories": [
+    {
+      "headline": "Downtown Christmas Parade Rolls Monday Night Under 'Winter Magic' Theme",
+      "dek": "The Staunton Christmas Parade returns to downtown streets on Monday, November 30, with a winter-themed procession starting at 7 p.m.",
+      "body": "Downtown Staunton's annual Christmas Parade steps off at 7 p.m. on Monday, November 30, organized by the Staunton Downtown Development Association under this year's theme, \"Winter Magic.\" The free event winds through the heart of downtown, and streets are scheduled to close at 5 p.m. that evening to prepare for the procession.\n\nViewers can line the downtown route or catch the parade live through a Lingo Networks stream. The SDDA has closed applications for parade participants, and public restrooms will be available at the Staunton Police Department at 116 W. Beverley Street during the event.\n\nThe parade is one of the marquee events of the downtown holiday season, which also includes the ongoing Celebration of Holiday Lights at Gypsy Hill Park and the opening of the American Shakespeare Center's production of 'A Christmas Carol' at Blackfriars Playhouse beginning December 4.",
+      "sourceUrl": "https://www.stauntondowntown.org/downtown-staunton-christmas-parade-2026",
+      "sourceName": "Staunton Downtown Development Association",
+      "tags": [
+        "downtown",
+        "holiday",
+        "events",
+        "parade"
+      ]
+    },
+    {
+      "headline": "Gypsy Hill Park Lights Up for 21st Annual Holiday Celebration",
+      "dek": "The Celebration of Holiday Lights opened at Gypsy Hill Park on November 25 and will run free every evening through January 1.",
+      "body": "Staunton's beloved Celebration of Holiday Lights returned to Gypsy Hill Park this week, launching on November 25 with displays created by residents, businesses, schools, and community organizations. The free event runs nightly from 5 to 11 p.m. through January 1, 2027, and visitors may walk or drive the loop through the park's 214 acres at no charge.\n\nNow in its 21st year, the celebration was founded by the late Thelma Newman, who began the tradition to share her faith and love of the season. Committee chairperson Nina Herron told WHSV that community members, companies, and schools all come together to build the individual displays.\n\nAlso at Gypsy Hill Park, the Gypsy Express holiday model train display — featuring Thomas the Tank Engine and other interactive trains set against a miniature village — runs Fridays through Sundays from 5 to 9 p.m. through December 27. The model train setup previously appeared near the National Christmas Tree in Washington, D.C., and is in its fifth year at the park. The Santa Chase 5K fun run is also scheduled at Gypsy Hill Park on December 12 from 10 a.m. to noon.",
+      "sourceUrl": "https://www.whsv.com/2026/11/25/staunton-prepares-annual-holiday-light-display-gypsy-hill-park/",
+      "sourceName": "WHSV",
+      "tags": [
+        "holiday",
+        "Gypsy Hill Park",
+        "community",
+        "events"
+      ]
+    },
+    {
+      "headline": "Congressman Cline Hears Mixed Feedback at Staunton Town Hall",
+      "dek": "Rep. Ben Cline met with constituents at Kathy's Restaurant on November 24, fielding questions on jobs, transportation, and the Farm Bill.",
+      "body": "Sixth District U.S. Representative Ben Cline held a \"Lunch with Your Legislator\" town hall in Staunton on Tuesday, November 24, meeting with voters for an hour at Kathy's Restaurant on Greenville Avenue. The session was one of a series of eight town halls Cline scheduled across his district in the days after the November 3 election.\n\nCline told WHSV that affordability and gas prices, passing a new Farm Bill, continuing Interstate 81 and other transportation projects, and supporting local jobs and education are among his priorities for the coming congressional session. Some attendees voiced disagreement with the congressman, while others said they left uncertain of his positions on certain issues. Cline said he plans to hold additional town halls across the district.\n\nThe Staunton session was listed as waitlisted before it took place, reflecting elevated constituent interest following a competitive November election in which Cline won re-election across the district. His Staunton district office is located at 117 S. Lewis Street, Suite 215.",
+      "sourceUrl": "https://www.whsv.com/2026/11/25/rep-ben-cline-hears-constituents-staunton-town-hall-meeting/",
+      "sourceName": "WHSV",
+      "tags": [
+        "politics",
+        "federal",
+        "Ben Cline",
+        "community"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Downtown Staunton Christmas Parade — 'Winter Magic'",
+      "startDate": "2026-11-30",
+      "date": "Monday, November 30",
+      "time": "7:00 PM",
+      "location": "Downtown Staunton",
+      "description": "The Staunton Downtown Development Association's annual Christmas Parade steps off at 7 p.m. Streets close at 5 p.m. Free to attend; also streamable via Lingo Networks.",
+      "sourceUrl": "https://www.stauntondowntown.org/downtown-staunton-christmas-parade-2026",
+      "sourceName": "Staunton Downtown Development Association"
+    },
+    {
+      "title": "Celebration of Holiday Lights at Gypsy Hill Park",
+      "startDate": "2026-11-23",
+      "date": "Through January 1",
+      "time": "5:00 PM – 11:00 PM nightly",
+      "location": "Gypsy Hill Park, 600 Churchville Ave, Staunton",
+      "description": "Free nightly holiday light displays — walk or drive through the 214-acre park. In its 21st year, the celebration runs through New Year's Day.",
+      "sourceUrl": "https://celebrationoflights.org/",
+      "sourceName": "Celebration of Holiday Lights"
+    },
+    {
+      "title": "A Christmas Carol — American Shakespeare Center",
+      "startDate": "2026-12-04",
+      "date": "Through December 27",
+      "time": "Various times",
+      "location": "Blackfriars Playhouse, Downtown Staunton",
+      "description": "The American Shakespeare Center presents its annual production of Charles Dickens' holiday classic on the Blackfriars Playhouse stage. Performances run December 4–27; tickets required.",
+      "sourceUrl": "https://americanshakespearecenter.com/calendar/",
+      "sourceName": "American Shakespeare Center"
+    },
+    {
+      "title": "Gypsy Express Holiday Model Train Display",
+      "startDate": "2026-11-28",
+      "date": "Through December 27",
+      "time": "5:00 PM – 9:00 PM (Fridays–Sundays)",
+      "location": "Gypsy Hill Park engine shed, Staunton",
+      "description": "An interactive holiday model train display featuring Thomas the Tank Engine and a miniature village, returning to Staunton for its fifth year. Visitors can operate the trains themselves.",
+      "sourceUrl": "https://www.yahoo.com/lifestyle/articles/holiday-events-staunton-waynesboro-augusta-093107579.html",
+      "sourceName": "Yahoo/News Leader"
+    },
+    {
+      "title": "Santa Chase 5K Fun Run",
+      "startDate": "2026-12-12",
+      "date": "Saturday, December 12",
+      "time": "10:00 AM – 12:00 PM",
+      "location": "Gypsy Hill Park, Staunton",
+      "description": "A holiday-themed fun run at Gypsy Hill Park, listed on the City of Staunton parks and recreation calendar.",
+      "sourceUrl": "https://www.ci.staunton.va.us/departments/parks-recreation/news-events-1447/-toggle-all",
+      "sourceName": "City of Staunton Parks & Recreation"
+    },
+    {
+      "title": "Staunton City Council Work Session & Regular Meeting",
+      "startDate": "2026-12-10",
+      "date": "Thursday, December 10",
+      "time": "5:00 PM (Work Session) / 7:00 PM (Regular Meeting)",
+      "location": "City Hall, 116 W. Beverley St, Staunton",
+      "description": "The next scheduled City Council work session and regular meeting of the month, open to the public. The agenda will be posted on the City's website the Friday before the meeting.",
+      "sourceUrl": "https://www.ci.staunton.va.us/government/public-meetings",
+      "sourceName": "City of Staunton"
+    }
+  ],
+  "moreNews": [
+    {
+      "headline": "Fire Station 1 Renovations on Track for December 13 Return",
+      "body": "Staunton Fire & Rescue Station 1 at 500 N. Augusta Street has been closed to the public since October 29 for interior upgrades including new ground-level flooring and a kitchen remodel. The closure is expected to last 30 to 45 days, with normal operations and public access set to resume by December 13. During the work, Engine 1 is operating out of the Staunton Augusta Rescue Squad building on Coalter Street, and Ladder 1 is stationed at Augusta County Fire-Rescue Station 10 near Walmart within city limits. The Jumbo Museum inside Station 1 is also closed through the same date. Fire officials have said emergency response levels will not be affected during the project.",
+      "sourceUrl": "https://www.whsv.com/2026/11/03/staunton-fire-rescue-temporarily-relocates-station-1-operations-renovations/",
+      "sourceName": "WHSV",
+      "tags": [
+        "fire",
+        "public safety",
+        "renovation"
+      ]
+    },
+    {
+      "headline": "City Offices Closed Thursday and Friday for Thanksgiving; Trash Pickup Shifted to Wednesday",
+      "body": "City of Staunton administrative offices were closed Thursday and Friday, November 26–27, in observance of Thanksgiving, with regular hours resuming Monday, November 30. Residential trash normally collected on those two days was moved to Wednesday, November 25. The Recycling Center also closed Thursday and Friday, reopening with regular Saturday hours on November 28.",
+      "sourceUrl": "https://rocktownnow.com/news/218812-city-of-staunton-announces-thanksgiving-schedule/",
+      "sourceName": "Rocktown Now",
+      "tags": [
+        "city services",
+        "Thanksgiving"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Downtown Staunton Christmas Parade 2026",
+      "url": "https://www.stauntondowntown.org/downtown-staunton-christmas-parade-2026",
+      "publication": "Staunton Downtown Development Association"
+    },
+    {
+      "title": "Staunton prepares for annual holiday light display at Gypsy Hill Park",
+      "url": "https://www.whsv.com/2026/11/25/staunton-prepares-annual-holiday-light-display-gypsy-hill-park/",
+      "publication": "WHSV"
+    },
+    {
+      "title": "Celebration of Holiday Lights",
+      "url": "https://celebrationoflights.org/",
+      "publication": "Celebration of Holiday Lights"
+    },
+    {
+      "title": "Holiday events in Staunton, Waynesboro and Augusta County 2026",
+      "url": "https://www.yahoo.com/lifestyle/articles/holiday-events-staunton-waynesboro-augusta-093107579.html",
+      "publication": "Yahoo/News Leader"
+    },
+    {
+      "title": "Rep. Ben Cline hears from constituents at Staunton town hall meeting",
+      "url": "https://www.whsv.com/2026/11/25/rep-ben-cline-hears-constituents-staunton-town-hall-meeting/",
+      "publication": "WHSV"
+    },
+    {
+      "title": "Update: Ben Cline announces more town halls, with more waitlists",
+      "url": "https://augustafreepress.com/news/update-ben-cline-announces-more-town-halls-with-more-waitlists/",
+      "publication": "Augusta Free Press"
+    },
+    {
+      "title": "Staunton Fire and Rescue temporarily relocates Station 1 operations for renovations",
+      "url": "https://www.whsv.com/2026/11/03/staunton-fire-rescue-temporarily-relocates-station-1-operations-renovations/",
+      "publication": "WHSV"
+    },
+    {
+      "title": "City of Staunton announces Thanksgiving schedule",
+      "url": "https://rocktownnow.com/news/218812-city-of-staunton-announces-thanksgiving-schedule/",
+      "publication": "Rocktown Now"
+    },
+    {
+      "title": "City of Staunton Public Meetings",
+      "url": "https://www.ci.staunton.va.us/government/public-meetings",
+      "publication": "City of Staunton"
+    },
+    {
+      "title": "City of Staunton Parks & Recreation News & Events",
+      "url": "https://www.ci.staunton.va.us/departments/parks-recreation/news-events-1447/-toggle-all",
+      "publication": "City of Staunton"
+    },
+    {
+      "title": "American Shakespeare Center Calendar",
+      "url": "https://americanshakespearecenter.com/calendar/",
+      "publication": "American Shakespeare Center"
+    },
+    {
+      "title": "Shenandoah Valley Holiday Event Schedule",
+      "url": "https://rocktownnow.com/shenandoah-valley-holiday-event-schedule/",
+      "publication": "Rocktown Now"
+    }
+  ],
+  "directory": {
+    "restaurants": [
+      {
+        "name": "Maude & the Bear",
+        "cuisineGroup": "Other",
+        "type": "Fine-dining tasting menu restaurant and inn",
+        "description": "Named to the New York Times' list of the 50 best restaurants in the United States for 2025, this intimate tasting-menu restaurant is set in a restored 1926 Montgomery Ward kit house led by chef Ian Boden.",
+        "address": "1106 N. Augusta St., Staunton, VA 24401",
+        "phone": "(540) 688-1660",
+        "website": "https://www.maudeandthebear.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": "New"
+      },
+      {
+        "name": "Zynodoa",
+        "cuisineGroup": "Seafood & American",
+        "type": "Southern contemporary fine dining",
+        "description": "Farm-to-table Southern cuisine in a stylish historic downtown building, with an acclaimed wine program and weekend brunch.",
+        "address": "115 E. Beverley St., Staunton, VA 24401",
+        "phone": "(540) 885-7775",
+        "website": "https://www.zynodoa.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Mill Street Grill",
+        "cuisineGroup": "Seafood & American",
+        "type": "American grill in a historic flour mill",
+        "description": "Housed in an 1890 flour mill, this beloved Wharf District destination serves steaks, seafood, ribs, and comfort food in an Appalachian-flavored setting with a 40-foot Victorian bar.",
+        "address": "1 Mill St., Staunton, VA 24401",
+        "phone": "(540) 886-0656",
+        "website": "https://www.millstreetgrill.com",
+        "neighborhood": "The Wharf",
+        "notable": "Landmark"
+      },
+      {
+        "name": "The Shack",
+        "cuisineGroup": "Other",
+        "type": "New American small-plates restaurant",
+        "description": "A 26-seat James Beard–recognized destination offering sharable handmade pastas and wood-fired pizzas Thursday through Sunday under chef Michael Skipper.",
+        "address": "105 S. Coalter St., Staunton, VA 24401",
+        "phone": "(540) 490-1961",
+        "website": "https://www.theshackva.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Byers Street Bistro",
+        "cuisineGroup": "Seafood & American",
+        "type": "Casual American bistro with live music",
+        "description": "A lively, colorful Wharf District staple with indoor and outdoor seating, Southern-style American fare, craft beer, and frequent live music on weekends.",
+        "address": "18 Byers St., Staunton, VA 24401",
+        "phone": "(540) 887-6100",
+        "website": "https://www.byersstreetbistro.com",
+        "neighborhood": "The Wharf",
+        "notable": "Landmark"
+      },
+      {
+        "name": "The Depot Grille",
+        "cuisineGroup": "Seafood & American",
+        "type": "Steak and seafood restaurant in a historic train station",
+        "description": "Set inside Staunton's 1902 train station with original floors, church-pew booths, and an ornate 1918 bar from Albany's Ten Eyck Hotel, serving steak and seafood.",
+        "address": "42 Middlebrook Ave., Staunton, VA 24401",
+        "phone": "(540) 885-7332",
+        "website": "https://www.depotgrille.com",
+        "neighborhood": "The Wharf",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Chop House Tavern",
+        "cuisineGroup": "Seafood & American",
+        "type": "Steakhouse and tavern",
+        "description": "Upscale downtown steakhouse led by chef Ryan Zale, offering refined cuts alongside comfort tavern classics in the heart of historic Staunton.",
+        "address": "15 E. Beverley St., Staunton, VA 24401",
+        "phone": "(540) 885-1117",
+        "website": "https://www.chophousestaunton.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "Queen City Bistro",
+        "cuisineGroup": "Seafood & American",
+        "type": "Upscale-casual American bistro",
+        "description": "An elevated Beverly Street destination with evening wine pairings, late-night dining on weekends, and a private-event-ready rooftop space.",
+        "address": "23 E. Beverley St., Staunton, VA 24401",
+        "phone": "(540) 885-0102",
+        "website": "https://queencitybistro.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "Cranberry's Grocery & Eatery",
+        "cuisineGroup": "Vegetarian & Vegan",
+        "type": "Natural-foods café and grocery",
+        "description": "A downtown institution housed in what may be Staunton's oldest commercial building (circa 1758), serving organic wraps, soups, locally roasted coffee, fresh juices, and breakfast seven days a week.",
+        "address": "7 S. New St., Staunton, VA 24401",
+        "phone": "(540) 885-4755",
+        "website": "https://www.gocranberrys.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Yelping Dog Wine",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Wine bar and bottle shop",
+        "description": "Family-owned neighborhood wine bar on Beverley Street offering more than 1,500 bottled wines, craft beer, gourmet grilled cheese, and charcuterie boards.",
+        "address": "9 E. Beverley St., Staunton, VA 24401",
+        "phone": "(540) 885-2275",
+        "website": "https://www.yelpingdogwine.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "The Pampered Palate Cafe",
+        "cuisineGroup": "Coffee & Cafés",
+        "type": "Lunch café",
+        "description": "A cozy Beverley Street lunch spot open Tuesday through Saturday serving quiches, house-made soups, salads, and creative sandwiches.",
+        "address": "26 E. Beverley St., Staunton, VA 24401",
+        "phone": "(540) 886-9463",
+        "website": "https://www.pampered-palate.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Blu Point Seafood Co.",
+        "cuisineGroup": "Seafood & American",
+        "type": "Seafood restaurant",
+        "description": "A highly rated downtown seafood spot praised for its clam chowder, hush puppies, fried oysters, and fresh daily catches.",
+        "address": "19 S. New St., Staunton, VA 24401",
+        "phone": "(540) 213-0442",
+        "website": "https://www.bluepointseafoodco.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "The By & By Cafe and Beer Garden",
+        "cuisineGroup": "Coffee & Cafés",
+        "type": "Café and beer garden",
+        "description": "A relaxed downtown gathering spot offering good coffee, a casual menu, and an outdoor beer garden atmosphere in the heart of Staunton.",
+        "address": "4 E. Beverley St., Staunton, VA 24401",
+        "phone": "(540) 712-0070",
+        "website": "https://www.thebyandbycafe.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "Kathy's Restaurant",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "American diner",
+        "description": "A no-frills, locals'-favorite diner on Greenville Avenue serving hearty breakfasts and lunches at wallet-friendly prices.",
+        "address": "705 Greenville Ave., Staunton, VA 24401",
+        "phone": "(540) 885-4524",
+        "website": "",
+        "neighborhood": "Stuart Addition",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Wright's Dairy-Rite",
+        "cuisineGroup": "Seafood & American",
+        "type": "Classic drive-in diner",
+        "description": "A beloved Staunton institution since 1952, serving burgers, hot dogs, milkshakes, and daily specials from carhop-style parking stalls.",
+        "address": "346 Greenville Ave., Staunton, VA 24401",
+        "phone": "(540) 886-0435",
+        "website": "https://www.wrightsdairyrite.com",
+        "neighborhood": "Stuart Addition",
+        "notable": "Landmark"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Hotel 24 South",
+        "type": "Historic full-service hotel",
+        "description": "Originally the 1924 Stonewall Jackson Hotel and a member of Historic Hotels of America, this 124-room downtown landmark features a grand marble lobby, indoor heated pool, and the Magnolia South restaurant.",
+        "address": "24 South Market St., Staunton, VA 24401",
+        "phone": "(540) 885-4848",
+        "website": "https://www.hotel24south.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": "Landmark"
+      },
+      {
+        "name": "The Blackburn Inn and Conference Center",
+        "type": "Boutique historic hotel",
+        "description": "A 49-room luxury boutique hotel in a beautifully restored 1828 building — designed by Thomas Jefferson protégé Thomas Blackburn — set on 80 acres just steps from downtown.",
+        "address": "301 Greenville Ave., Staunton, VA 24401",
+        "phone": "(540) 712-0601",
+        "website": "https://www.blackburn-inn.com",
+        "neighborhood": "Stuart Addition",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Frederick House",
+        "type": "Bed and breakfast inn",
+        "description": "A charming 23-room B&B composed of five interconnected historic Victorian houses in the heart of downtown Staunton, offering homemade breakfast and walkable access to all major attractions.",
+        "address": "28 N. New St., Staunton, VA 24401",
+        "phone": "(540) 885-4220",
+        "website": "https://www.frederickhouse.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Maude & the Bear Inn",
+        "type": "Boutique restaurant inn",
+        "description": "An intimate inn adjoining the acclaimed Maude & the Bear restaurant, set in a restored 1926 kit house north of downtown with an exclusive multi-course breakfast for guests.",
+        "address": "1106 N. Augusta St., Staunton, VA 24401",
+        "phone": "(540) 688-1660",
+        "website": "https://www.maudeandthebear.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": "New"
+      },
+      {
+        "name": "Tru by Hilton Staunton",
+        "type": "Modern select-service hotel",
+        "description": "A highly rated contemporary Hilton property offering clean, design-forward rooms at competitive rates near Interstate 81.",
+        "address": "134 Appletree Ln., Staunton, VA 24401",
+        "phone": "(540) 213-0800",
+        "website": "https://www.hilton.com/en/hotels/shdturu-tru-staunton",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "Hampton Inn Staunton",
+        "type": "Select-service hotel",
+        "description": "A comfortable Hampton Inn off I-81 and I-64 with complimentary hot breakfast, free Wi-Fi, and easy access to downtown Staunton.",
+        "address": "40 Payne Ln., Staunton, VA 24401",
+        "phone": "(540) 886-7000",
+        "website": "https://www.hilton.com/en/hotels/shdhahx-hampton-staunton",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "Fairfield by Marriott Inn & Suites Staunton",
+        "type": "Select-service hotel",
+        "description": "A top-rated Marriott property with complimentary breakfast, modern rooms, and a convenient location near downtown Staunton.",
+        "address": "96 Cross Creek Ct., Staunton, VA 24401",
+        "phone": "(540) 956-0100",
+        "website": "https://www.marriott.com/hotels/travel/shdfi-fairfield-inn-and-suites-staunton",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      }
+    ],
+    "shops": [
+      {
+        "name": "Pufferbellies Toys & Books",
+        "shopGroup": "Books & Literature",
+        "type": "Independent toy and children's bookstore",
+        "description": "The largest independent toy and book store in the Shenandoah Valley, family-owned since 2006 and located in the Wharf historic district.",
+        "address": "15 W. Johnson St., Staunton, VA 24401",
+        "phone": "(540) 886-3516",
+        "website": "https://www.pufferbelliestoys.com",
+        "neighborhood": "The Wharf",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Made; By the People, For the People",
+        "shopGroup": "Home & Gifts",
+        "type": "Artisan gift boutique",
+        "description": "A curated downtown gift shop showcasing handmade goods from regional artisans, including jewelry, pottery, home décor, and stationery.",
+        "address": "15 E. Beverley St., Staunton, VA 24401",
+        "phone": "(540) 569-0961",
+        "website": "https://www.made-va.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "Latitudes Fair Trade Store",
+        "shopGroup": "Home & Gifts",
+        "type": "Fair trade gift shop",
+        "description": "A downtown staple carrying ethically sourced textiles, jewelry, and art from artisans around the world.",
+        "address": "6 W. Beverley St., Staunton, VA 24401",
+        "phone": "(540) 885-5455",
+        "website": "https://www.shoplatitudes.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "Billy Opal",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Contemporary fashion boutique",
+        "description": "A fashion-forward clothing boutique at 119 E. Beverley Street showcasing a wide range of designers and regularly hosting pop-ups.",
+        "address": "119 E. Beverley St., Staunton, VA 24401",
+        "phone": "",
+        "website": "https://www.shopbillyopal.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": "New"
+      },
+      {
+        "name": "Burrow & Vine / Juniper Lane",
+        "shopGroup": "Home & Gifts",
+        "type": "Plant, sustainable lifestyle, and vintage boutique",
+        "description": "Staunton's original plant and sustainable lifestyle boutique has joined with Juniper Lane in a new shared space at 29 E. Beverley, offering houseplants, sustainable home goods, and curated vintage finds.",
+        "address": "29 E. Beverley St., Staunton, VA 24401",
+        "phone": "",
+        "website": "https://www.burrowandvine.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "Heard",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Vintage and upcycled clothing boutique",
+        "description": "A curated vintage and secondhand apparel shop at 16 S. New Street that doubles as a community gathering space and streetwear destination.",
+        "address": "16 S. New St., Staunton, VA 24401",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "Staunton Antiques Center",
+        "shopGroup": "Home & Gifts",
+        "type": "Multi-dealer antiques mall",
+        "description": "Over 13,000 square feet of antique and vintage furniture, collectibles, memorabilia, and artwork in the historic McCrory building on West Beverley.",
+        "address": "19 W. Beverley St., Staunton, VA 24401",
+        "phone": "(540) 886-8483",
+        "website": "",
+        "neighborhood": "Downtown Staunton",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Eclectic Retro",
+        "shopGroup": "Home & Gifts",
+        "type": "Vintage and retro collectibles shop",
+        "description": "A Byers Street treasure trove for vintage furniture, home décor, fashion accessories, and quirky nostalgic finds from bygone eras.",
+        "address": "6 Byers St., Staunton, VA 24401",
+        "phone": "",
+        "website": "",
+        "neighborhood": "The Wharf",
+        "notable": ""
+      },
+      {
+        "name": "The Sparrow's Nest",
+        "shopGroup": "Home & Gifts",
+        "type": "Home décor and lifestyle boutique",
+        "description": "A cozy gift shop stocked with seasonal kitchenware, candles, stained glass, paintings, and locally inspired décor.",
+        "address": "12 W. Beverley St., Staunton, VA 24401",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "Cranberry's Grocery & Eatery",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Natural-foods grocery and café",
+        "description": "Part café, part health-food grocery, this downtown institution in Staunton's oldest commercial building carries organic foods, local specialty products, and Shenandoah Valley gifts.",
+        "address": "7 S. New St., Staunton, VA 24401",
+        "phone": "(540) 885-4755",
+        "website": "https://www.gocranberrys.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": "Landmark"
+      },
+      {
+        "name": "The Book Dragon",
+        "shopGroup": "Books & Literature",
+        "type": "Independent bookstore",
+        "description": "A locally owned and operated independent bookshop on West Beverley Street drawing in book lovers with a carefully curated selection and a welcoming atmosphere.",
+        "address": "102 W. Beverley St., Staunton, VA 24401",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "Medieval Fantasies Company",
+        "shopGroup": "Art Supplies & Hobby",
+        "type": "Handcrafted medieval-themed gifts and home goods shop",
+        "description": "A unique downtown boutique carrying handcrafted home goods, gifts, and decorative items inspired by medieval artistry and craftsmanship.",
+        "address": "10 S. New St., Staunton, VA 24401",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      }
+    ],
+    "artEntertainment": [
+      {
+        "name": "American Shakespeare Center — Blackfriars Playhouse",
+        "venueGroup": "Theater & Comedy",
+        "type": "Professional repertory theater",
+        "description": "The world's only re-creation of Shakespeare's original indoor Blackfriars Theatre, presenting year-round productions of Shakespeare and classic plays under shared house lighting; this fall's lineup includes The Tempest, Mary Shelley's Frankenstein, and Witch.",
+        "address": "10 S. Market St., Staunton, VA 24401",
+        "phone": "(540) 851-1733",
+        "website": "https://www.americanshakespearecenter.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Woodrow Wilson Presidential Library & Museum",
+        "venueGroup": "Museums & Cultural",
+        "type": "Presidential library and museum",
+        "description": "A comprehensive museum and birthplace complex on Gospel Hill dedicated to the life and presidency of Woodrow Wilson, which opened four new permanent galleries in June 2026 covering 1917–1924.",
+        "address": "20 N. Coalter St., Staunton, VA 24401",
+        "phone": "(540) 885-0897",
+        "website": "https://www.woodrowwilson.org",
+        "neighborhood": "Gospel Hill",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Camera Heritage Museum",
+        "venueGroup": "Museums & Cultural",
+        "type": "Photography and camera museum",
+        "description": "The largest camera museum open to the public in the United States, housing a collection of over 7,000 cameras and 2,500 historical photographs of Staunton and Augusta County, with self-guided, audio, and curator-led tours available.",
+        "address": "1 W. Beverley St., Staunton, VA 24401",
+        "phone": "(540) 886-8535",
+        "website": "https://www.cameraheritagemuseum.org",
+        "neighborhood": "Downtown Staunton",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Frontier Culture Museum",
+        "venueGroup": "Museums & Cultural",
+        "type": "Outdoor living history museum",
+        "description": "A 200-acre open-air museum featuring a dozen reconstructed historic farms from England, Ireland, Germany, West Africa, and early America, with costumed interpreters on site; note that the indoor visitor center is under construction through 2027.",
+        "address": "1290 Richmond Ave., Staunton, VA 24401",
+        "phone": "(540) 332-7850",
+        "website": "https://www.frontiermuseum.org",
+        "neighborhood": "Downtown Staunton",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Staunton Augusta Art Center",
+        "venueGroup": "Art Galleries",
+        "type": "Community art center and gallery",
+        "description": "Celebrating its 65th anniversary in 2026, this nonprofit downtown art center presents changing exhibits, art classes, and special events year-round.",
+        "address": "20 S. New St., Staunton, VA 24401",
+        "phone": "(540) 885-2028",
+        "website": "https://www.saartcenter.org",
+        "neighborhood": "Downtown Staunton",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Sunspots Studios Glassblowing",
+        "venueGroup": "Art Galleries",
+        "type": "Working glassblowing studio and gallery",
+        "description": "A working studio and gift gallery in the historic Wharf District where visitors can watch live glassblowing demonstrations and browse colorful hand-blown glass vases, ornaments, and art pieces.",
+        "address": "202 S. Lewis St., Staunton, VA 24401",
+        "phone": "(540) 885-0678",
+        "website": "https://www.sunspots.com",
+        "neighborhood": "The Wharf",
+        "notable": "Landmark"
+      },
+      {
+        "name": "R.R. Smith Center for History & Art",
+        "venueGroup": "Art Galleries",
+        "type": "Free community art and history gallery",
+        "description": "A free admission gallery in a historic downtown building presenting rotating exhibits of local artists and regional historical collections, with shows that change approximately every three months.",
+        "address": "1 W. Beverley St., Staunton, VA 24401",
+        "phone": "(540) 332-3950",
+        "website": "https://www.rrsmithcenter.org",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "The Artisans Loft",
+        "venueGroup": "Art Galleries",
+        "type": "Multi-vendor art and antique gallery",
+        "description": "Part gallery and part antique boutique, this upper-floor space on West Beverley showcases a range of vintage and handcrafted goods, local art, salvaged architectural pieces, and repurposed décor.",
+        "address": "110 W. Beverley St., Staunton, VA 24401",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      }
+    ],
+    "gymsRecreation": [
+      {
+        "name": "Staunton-Augusta YMCA",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service community fitness center",
+        "description": "A comprehensive community hub offering yoga, aerobics, weights, cardio equipment, a swimming pool, tennis, and child care programs for all ages.",
+        "address": "708 N. Coalter St., Staunton, VA 24401",
+        "phone": "(540) 885-8089",
+        "website": "https://www.saymca.org",
+        "neighborhood": "Downtown Staunton",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Phoenix Fitness and Yoga",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Yoga and fitness studio",
+        "description": "A women-owned studio offering a diverse schedule of yoga, pilates, barre, aerial yoga, and strength classes with flexible membership packages.",
+        "address": "58 Myers Corner Dr., Staunton, VA 24401",
+        "phone": "(540) 649-1671",
+        "website": "https://www.phoenixfitnessandyoga.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "Planet Fitness",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Large-format fitness gym",
+        "description": "A Judgment Free Zone gym with extensive cardio and strength equipment at affordable membership rates, open extended hours.",
+        "address": "1106 C&D Greenville Ave., Staunton, VA 24401",
+        "phone": "(540) 213-9200",
+        "website": "https://www.planetfitness.com",
+        "neighborhood": "Stuart Addition",
+        "notable": ""
+      },
+      {
+        "name": "F45 Training Staunton",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Functional training studio",
+        "description": "A community-focused functional fitness studio offering 45-minute team-based high-intensity workouts with a strong local following.",
+        "address": "Staunton, VA 24401",
+        "phone": "",
+        "website": "https://f45training.com/staunton",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "Queen City Strength",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Strength and conditioning gym",
+        "description": "A locally owned strength-focused gym in Staunton with a wide variety of equipment emphasizing powerlifting and performance training.",
+        "address": "Staunton, VA 24401",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "Anytime Fitness",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "24-hour fitness gym",
+        "description": "A well-maintained 24-hour gym with friendly staff and a full range of cardio and strength equipment, accessible to members around the clock.",
+        "address": "Staunton, VA 24401",
+        "phone": "",
+        "website": "https://www.anytimefitness.com",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      },
+      {
+        "name": "Gypsy Hill Park",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "City park with recreation facilities",
+        "description": "Staunton's largest public park, featuring a public golf course, tennis courts, a lake, walking trails, a band shell, and a seasonal train ride — a centerpiece of outdoor recreation in the Queen City.",
+        "address": "Thornrose Ave., Staunton, VA 24401",
+        "phone": "(540) 332-3945",
+        "website": "https://www.ci.staunton.va.us",
+        "neighborhood": "Newtown",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Aliquid Training and Performance",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Performance and strength training gym",
+        "description": "A Staunton training facility focused on performance-oriented strength and conditioning programs for athletes and fitness enthusiasts.",
+        "address": "Staunton, VA 24401",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Downtown Staunton",
+        "notable": ""
+      }
+    ]
+  },
+  "weather": {
+    "issuedOn": "2026-11-27",
+    "source": "National Weather Service",
+    "days": [
+      {
+        "date": "2026-11-27",
+        "high": 46,
+        "low": 37,
+        "summary": "Slight Chance Light Rain then Mostly Cloudy",
+        "condition": "rain",
+        "precip": 17
+      },
+      {
+        "date": "2026-11-28",
+        "high": 56,
+        "low": 35,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-11-29",
+        "high": 59,
+        "low": 39,
+        "summary": "Partly Sunny then Chance Light Rain",
+        "condition": "rain",
+        "precip": 25
+      },
+      {
+        "date": "2026-11-30",
+        "high": 51,
+        "low": 25,
+        "summary": "Chance Light Rain then Mostly Sunny",
+        "condition": "rain",
+        "precip": 25
+      },
+      {
+        "date": "2026-12-01",
+        "high": 51,
+        "low": 29,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-02",
+        "high": 57,
+        "low": 36,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 3
+      },
+      {
+        "date": "2026-12-03",
+        "high": 63,
+        "low": 43,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 1
+      }
+    ]
+  }
+}
