@@ -71,15 +71,17 @@ layout: base.njk
 </ul>
 {% endmacro %}
 
-{# A listing's links. "Reservations" first where the restaurant takes
-   bookings on OpenTable, Resy, Tock, SevenRooms or Yelp (November 2026): for
-   a reader choosing where to eat, it is the link they want. The bookingUrl
-   filter drops anything that is not a real booking page. #}
+{# A listing's links (December 2026): "Visit website" first, as text, then a
+   calendar-with-a-tick icon where the restaurant takes bookings on
+   OpenTable, Resy, Tock, SevenRooms or Yelp. The icon replaced the
+   "Reservations" text link and appears only when there is a real booking
+   page: the bookingUrl filter drops anything else. Its label names the
+   restaurant, so a screen reader hears "Reserve a table at Julius' Castle". #}
 {% macro dirLinks(e) %}
 {% set book = e.reservations | bookingUrl %}
 {% if book or e.website %}<p class="dir-entry__links">
-  {%- if book %}<a class="dir-entry__reserve" href="{{ book }}" target="_blank" rel="noopener noreferrer">Reservations →</a>{% endif %}
   {%- if e.website %}<a class="dir-entry__website" href="{{ e.website }}" target="_blank" rel="noopener noreferrer">Visit website →</a>{% endif -%}
+  {%- if book %}<a class="dir-entry__reserve" href="{{ book }}" target="_blank" rel="noopener noreferrer" aria-label="Reserve a table at {{ e.name }}" title="Reserve a table">{% lineIcon "reserve", "dir-entry__reserve-icon" %}</a>{% endif %}
 </p>{% endif %}
 {% endmacro %}
 
@@ -111,10 +113,10 @@ layout: base.njk
   {% endif %}
   <div class="masthead__inner container">
     <p class="masthead__eyebrow">{{ site.tagline }}</p>
-    {# "My Town News" a step smaller than the place, and on its own line with
+    {# "MyTown.news" a step smaller than the place, and on its own line with
        room beneath it (November 2026): the place is what the reader is
        checking for; the publication is the byline. Same as the city pages. #}
-    <h1 class="masthead__title masthead__title--stack"><span class="masthead__brand">My Town <em>News<sup class="tm" aria-label="trademark">™</sup></em></span> <span class="masthead__place">{{ issue.clusterName if issue else clusterName }}</span></h1>
+    <h1 class="masthead__title masthead__title--stack"><span class="masthead__brand">{% wordmark %}</span> <span class="masthead__place">{{ issue.clusterName if issue else clusterName }}</span></h1>
     <div class="masthead__ornament" aria-hidden="true">
       <span class="masthead__ornament-rule"></span>
       <span class="masthead__ornament-diamond"></span>
@@ -169,9 +171,9 @@ layout: base.njk
        chance of getting it wrong — for no benefit. "Edition" is also the word
        the rest of the site already uses: "Find Your Edition" on the homepage,
        "Choose Your Editions" on the subscribe page. #}
-    {% set allLabel = ("All " + thisCity.name + " editions") if (thisCity and cityEditionCount > 1) else ("My Town News home") %}
+    {% set allLabel = ("All " + thisCity.name + " editions") if (thisCity and cityEditionCount > 1) else ("MyTown.news home") %}
     <a class="site-nav__logo" href="{{ ('/' + edition.citySlug + '/') if (edition and edition.citySlug and cityEditionCount > 1) else '/' }}"
-       aria-label="My Town News — {{ allLabel | lower }}"
+       aria-label="MyTown.news — {{ allLabel | lower }}"
        title="{{ allLabel }}">{% inlineMark %}</a>
     <span class="site-nav__label">{{ issue.clusterName if issue else clusterName }}</span>
     <ul class="site-nav__links" role="list">
@@ -201,7 +203,7 @@ layout: base.njk
       <p style="font-family:var(--font-head);font-size:3rem;margin-bottom:8px">📰</p>
       <h2 style="font-family:var(--font-head);font-size:1.75rem;font-weight:900;color:var(--navy);margin-bottom:16px">First Issue Coming Friday</h2>
       <p style="font-size:var(--text-md);line-height:1.7;color:var(--muted)">
-        My Town News publishes every Friday. The first issue for this edition is on its way — check back soon, or <a class="text-link" href="/#newsletter">sign up for the newsletter</a> to be notified.
+        MyTown.news publishes every Friday. The first issue for this edition is on its way — check back soon, or <a class="text-link" href="/#newsletter">sign up for the newsletter</a> to be notified.
       </p>
       <a class="text-link" href="/" style="display:inline-block;margin-top:32px;font-family:var(--font-ui);font-size:var(--text-sm);font-weight:700">← Back to all editions</a>
     </div>
@@ -347,8 +349,8 @@ layout: base.njk
           <span class="section-head__line" aria-hidden="true"></span>
         </div>
 
-        {# Flip cards (November 2026). The front: dates, name, place, time and
-           the "Verify details" link. The back, on cream: the description,
+        {# Flip cards (November 2026). The front: dates, an icon for the kind
+           of event, name, place, time and the "Details" button. The back, on cream: the description,
            with place, time and the link again. Hover flips a card on a
            desktop; a tap or the "Details" button flips it anywhere, and
            Escape or "Back" turns it over again. One card at a time.
@@ -367,10 +369,18 @@ layout: base.njk
             {% elif ev.date %}
               <p class="event-card__date">{{ ev.date }}{% if ev.recurring %} &nbsp;·&nbsp; {{ ev.recurring }}{% endif %}</p>
             {% endif %}
+            {# The kind of event at a glance, between the date and the name
+               (December 2026). Chosen from the title by lib/line-icons.js. #}
+            {% set evKind = ev | eventIconKey %}
+            <span class="event-card__kind" data-kind="{{ evKind }}">{% lineIcon evKind, "event-card__kind-icon" %}</span>
             <h3 class="event-card__title" id="{{ evId }}-title">{{ ev.title }}</h3>
             {{ eventMeta(ev) }}
             <div class="event-card__foot">
-              {% if ev.sourceUrl %}
+              {# "Verify details" is on the back when there is one. On the
+                 front it could not be clicked: hovering the card to reach it
+                 turned the card over (December 2026). A card with no back
+                 keeps it here. #}
+              {% if ev.sourceUrl and not ev.description %}
               <a href="{{ ev.sourceUrl }}" target="_blank" rel="noopener noreferrer" class="event-card__source">Verify details →</a>
               {% endif %}
               {% if ev.description %}
@@ -481,7 +491,7 @@ layout: base.njk
                   aria-expanded="true"
                   aria-controls="dir-restaurants-body"
                   type="button">
-            <span class="dir-section__emoji">🍽</span>
+            <span class="dir-section__icon">{% lineIcon "restaurants", "dir-section__icon-svg" %}</span>
             <span class="dir-section__title">Restaurants &amp; Cafés</span>
             {% if restList.length %}<span class="dir-section__count">{{ restList.length }}</span>{% endif %}
             <svg class="dir-section__chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
@@ -526,7 +536,7 @@ layout: base.njk
                   aria-expanded="false"
                   aria-controls="dir-hotels-body"
                   type="button">
-            <span class="dir-section__emoji">🏨</span>
+            <span class="dir-section__icon">{% lineIcon "hotels", "dir-section__icon-svg" %}</span>
             <span class="dir-section__title">Hotels &amp; Lodging</span>
             {% if hotelList.length %}<span class="dir-section__count">{{ hotelList.length }}</span>{% endif %}
             <svg class="dir-section__chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
@@ -567,7 +577,7 @@ layout: base.njk
                   aria-expanded="false"
                   aria-controls="dir-shops-body"
                   type="button">
-            <span class="dir-section__emoji">🛍</span>
+            <span class="dir-section__icon">{% lineIcon "shops", "dir-section__icon-svg" %}</span>
             <span class="dir-section__title">Shops, Books &amp; Services</span>
             {% if shopList.length %}<span class="dir-section__count">{{ shopList.length }}</span>{% endif %}
             <svg class="dir-section__chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
@@ -612,7 +622,7 @@ layout: base.njk
                   aria-expanded="false"
                   aria-controls="dir-art-body"
                   type="button">
-            <span class="dir-section__emoji">🎭</span>
+            <span class="dir-section__icon">{% lineIcon "artEntertainment", "dir-section__icon-svg" %}</span>
             <span class="dir-section__title">Art &amp; Entertainment</span>
             {% if artList.length %}<span class="dir-section__count">{{ artList.length }}</span>{% endif %}
             <svg class="dir-section__chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
@@ -657,7 +667,7 @@ layout: base.njk
                   aria-expanded="false"
                   aria-controls="dir-gyms-body"
                   type="button">
-            <span class="dir-section__emoji">🏃</span>
+            <span class="dir-section__icon">{% lineIcon "gymsRecreation", "dir-section__icon-svg" %}</span>
             <span class="dir-section__title">Gyms &amp; Recreation</span>
             {% if gymList.length %}<span class="dir-section__count">{{ gymList.length }}</span>{% endif %}
             <svg class="dir-section__chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
@@ -777,7 +787,7 @@ layout: base.njk
         </div>
 
         <div class="editorial-note">
-          Stories in My Town News are compiled from public sources, and with assistance from AI.
+          Stories in MyTown.news are compiled from public sources, and with assistance from AI.
           Please verify important details at the cited source.
           All named individuals appear only in their publicly documented roles.
           Directory listings reflect publicly available contact information and are updated periodically.

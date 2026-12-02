@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * My Town News — Quarterly Directory Refresh
+ * MyTown.news — Quarterly Directory Refresh
  *
  * Regenerates only the business directory for one edition and splices it into
  * that edition's most recent issue file. The weekly run carries the directory
@@ -133,7 +133,7 @@ function updateSystemPrompt(cluster, closedVenues) {
   const known = closedVenues.length
     ? `\nAlready known to be closed (never add these): ${closedVenues.map((v) => v.name).join("; ")}.\n`
     : "";
-  return `You are the research editor for My Town News, updating the local business directory for ${cluster.name} (${cluster.neighborhoods.join(", ")}).
+  return `You are the research editor for MyTown.news, updating the local business directory for ${cluster.name} (${cluster.neighborhoods.join(", ")}).
 
 The directory already exists. Your job is to find what has CHANGED since it was written, not to rebuild it. Report only:
 1. CLOSED: venues in the current list that have closed permanently or left the area. Each needs a source URL that reports it.
@@ -308,7 +308,7 @@ async function main() {
     process.exit(1);
   }
 
-  console.log("My Town News — Quarterly Directory Refresh");
+  console.log("MyTown.news — Quarterly Directory Refresh");
   console.log(`Mode: ${MODE === "full" ? "full rebuild" : "update (changes only)"}, at most ${MAX_SEARCHES} searches per edition`);
   console.log(DRY_RUN
     ? "Mode: 🧪 DRY RUN — issue files will not be modified"

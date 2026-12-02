@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * My Town News — Weekly Issue Generator
+ * MyTown.news — Weekly Issue Generator
  *
  * Usage:
  *   node pipeline/generate-issue.js                  # all live clusters
@@ -332,7 +332,7 @@ fewer stories rather than manufacturing volume.`;
   // lets one function serve both without a second copy drifting from this one.
   const blocks = [];
 
-  blocks.push(`You are the research editor for My Town News, a hyperlocal weekly newspaper covering San Francisco neighborhoods.
+  blocks.push(`You are the research editor for MyTown.news, a hyperlocal weekly newspaper covering San Francisco neighborhoods.
 
 Today is ${today}. You are preparing the ${wantNews && wantDir ? "issue" : wantNews ? "issue" : "business directory"} for the week of ${thisWeekDate()}.
 
@@ -1018,7 +1018,7 @@ async function generateCluster(clusterConfig) {
   const closedVenues = closedVenuesFor(clusterConfig.slug);
   const systemPrompt = buildSystemPrompt(clusterConfig, prevIssue, closedVenues,
                                          { includeDirectory });
-  const userMessage  = `Please research and write this week's My Town News issue for ${clusterConfig.name} (${clusterConfig.neighborhoods.join(", ")}). Search for real, current news stories and upcoming events in these neighborhoods. You have at most ${MAX_SEARCHES} web searches for this edition, so plan them: favour searches that cover several sections at once, and do not repeat a search that has already answered. Return only valid JSON matching the schema in your instructions.`;
+  const userMessage  = `Please research and write this week's MyTown.news issue for ${clusterConfig.name} (${clusterConfig.neighborhoods.join(", ")}). Search for real, current news stories and upcoming events in these neighborhoods. You have at most ${MAX_SEARCHES} web searches for this edition, so plan them: favour searches that cover several sections at once, and do not repeat a search that has already answered. Return only valid JSON matching the schema in your instructions.`;
 
   // ── Research, with retries ──────────────────────────────────────────────
   // Roughly one edition in five comes back without JSON: the model finishes
@@ -1345,15 +1345,19 @@ function buildEmailHtml(issue, cluster) {
    * different order. Empty categories are dropped: a link to a heading with
    * nothing under it is worse than no link.
    */
+  // Each section's icon is the site's own line drawing, as a navy PNG
+  // (December 2026; emoji before, which every mail app drew differently).
+  // Made by scripts/build-email-icons.js. alt="" because the label beside
+  // it already says what the section is.
   const DIR_SECTIONS = [
-    ["restaurants",     "dir-restaurants", "🍽", "Restaurants &amp; Cafés"],
-    ["hotels",          "dir-hotels",      "🏨", "Hotels &amp; Lodging"],
-    ["shops",           "dir-shops",       "🛍", "Shops, Books &amp; Services"],
-    ["artEntertainment","dir-art",         "🎭", "Art &amp; Entertainment"],
-    ["gymsRecreation",  "dir-gyms",        "🏃", "Gyms &amp; Recreation"],
+    ["restaurants",     "dir-restaurants", "Restaurants &amp; Cafés"],
+    ["hotels",          "dir-hotels",      "Hotels &amp; Lodging"],
+    ["shops",           "dir-shops",       "Shops, Books &amp; Services"],
+    ["artEntertainment","dir-art",         "Art &amp; Entertainment"],
+    ["gymsRecreation",  "dir-gyms",        "Gyms &amp; Recreation"],
   ];
   const dirRows = DIR_SECTIONS
-    .map(([key, anchor, emoji, label]) => {
+    .map(([key, anchor, label]) => {
       const n = Array.isArray(issue.directory && issue.directory[key])
         ? issue.directory[key].length : 0;
       if (!n) return "";
@@ -1362,15 +1366,18 @@ function buildEmailHtml(issue, cluster) {
       return `
       <tr><td style="padding:5px 0;">
         <a href="${issueUrl}#${anchor}" style="font-family:Arial,sans-serif;font-size:13px;color:${link};text-decoration:none;">
-          ${emoji} <span style="border-bottom:1px solid ${link};">${label}</span>
+          <img src="${SITE_URL}/assets/img/email-icons/${key}.png" width="18" height="18" alt=""
+               style="display:inline-block;width:18px;height:18px;border:0;vertical-align:-4px;margin-right:6px;"><span style="border-bottom:1px solid ${link};">${label}</span>
           <span style="color:#6b6560;text-decoration:none;">(${n})</span>
         </a>
       </td></tr>`;
     })
     .join("");
 
+  // 28px under the last section link (8px until December 2026, which put
+  // the list right against the footer).
   const directoryHtml = !dirRows ? "" : `
-  <tr><td style="background:#ffffff;padding:24px 40px 8px;">
+  <tr><td style="background:#ffffff;padding:24px 40px 28px;">
     <table width="100%" cellpadding="0" cellspacing="0">
       <tr><td style="padding:0 0 4px 0;border-bottom:2px solid #1a2744;">
         <p style="margin:0;font-family:Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#1a2744;">Community Directory</p>
@@ -1413,12 +1420,14 @@ function buildEmailHtml(issue, cluster) {
   }).join("");
 
   // Every link's color survives Buttondown's template: lib/pin-link-colors.js.
-  return padClasses(pinLinkColors(`<!DOCTYPE html>
+  // (Since December 2026 the email goes out without that template, but the
+  // pinning costs nothing and holds if the template ever comes back.)
+  return withUnsubscribeTag(padClasses(pinLinkColors(`<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${issue.clusterName} — My Town News</title>
+<title>${issue.clusterName} — MyTown.news</title>
 <style>
   /* Phones: stories full width, and less side padding. */
   @media only screen and (max-width: 640px) {
@@ -1436,9 +1445,17 @@ function buildEmailHtml(issue, cluster) {
 <!--[if mso]><table role="presentation" width="640" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
 <table width="100%" cellpadding="0" cellspacing="0" style="max-width:960px;width:100%;">
 
+  <!-- Above the masthead, one line (December 2026): a right-aligned link
+       for anyone reading a forwarded copy. Buttondown's own header, which
+       repeated the edition name and date above our masthead, is gone: the
+       email is sent in Buttondown's "naked" mode (see sendClusterEmail). -->
+  <tr><td class="mtn-pad" align="right" style="padding:0 40px 8px;text-align:right;">
+    <a href="${SITE_URL}/subscribe/?edition=${encodeURIComponent(cluster.slug)}" style="font-family:Arial,sans-serif;font-size:12px;font-weight:700;${ul}">Subscribe to the newsletter</a>
+  </td></tr>
+
   <!-- Masthead -->
   <!--
-    Compact since 13 November 2026: the mark, "My Town News", the edition
+    Compact since 13 November 2026: the mark, "MyTown.news", the edition
     and the week, on navy, with no photo. The photo banner repeated the same
     three things at the size of a phone screen, so a reader scrolled past it
     to reach the first story. All live text: it reads the same with images
@@ -1448,13 +1465,13 @@ function buildEmailHtml(issue, cluster) {
     <table role="presentation" cellpadding="0" cellspacing="0"><tr>
       <td valign="middle" style="padding:0 14px 0 0;">
         <a href="${issueUrl}" style="text-decoration:none;display:inline-block;">
-          <img src="${SITE_URL}/assets/img/mark-email.png" width="40" height="40" alt="My Town News"
+          <img src="${SITE_URL}/assets/img/mark-email.png" width="40" height="40" alt="MyTown.news"
                style="display:block;border:0;outline:none;width:40px;height:40px;">
         </a>
       </td>
       <td valign="middle">
         <p style="margin:0;font-family:Georgia,'Times New Roman',serif;font-size:16px;font-weight:900;line-height:1.2;">
-          <a href="${issueUrl}" style="color:#ffffff;text-decoration:none;">My Town <span style="color:${onDark};">News<sup style="font-size:9px;line-height:0;vertical-align:super;font-weight:400;">&trade;</sup></span></a>
+          <a href="${issueUrl}" style="color:#ffffff;text-decoration:none;">MyTown<span style="color:${onDark};">.</span>news<sup style="font-size:9px;line-height:0;vertical-align:super;font-weight:400;">&trade;</sup></a>
         </p>
         <h1 style="margin:2px 0 0 0;font-family:Georgia,'Times New Roman',serif;font-size:25px;font-weight:900;line-height:1.15;color:#ffffff;">${esc(issue.clusterName || cluster.name)}</h1>
       </td>
@@ -1501,19 +1518,22 @@ function buildEmailHtml(issue, cluster) {
   ${blotterHtml}
   ${directoryHtml}
 
-  <!-- CTA -->
-  <tr><td style="background:#1a2744;padding:28px 40px;text-align:center;">
-    <p style="margin:0 0 16px 0;font-family:Arial,sans-serif;font-size:13px;color:rgba(255,255,255,0.82);">Every event, the full community directory, and all our sources.</p>
+  <!-- Footer (December 2026). It was a navy panel with a line of text and
+       the button, then two lines of small print: heavy for the end of an
+       email. Now the gold button alone, then a thin navy bar with the
+       wordmark, linked to the home page (from the footer a reader is more
+       likely looking for the paper than for this issue), then the
+       unsubscribe line, small and centred. That line is ours, not
+       Buttondown's, because the email is sent "naked"; Buttondown requires
+       its unsubscribe_url tag in it and fills it in for each subscriber. -->
+  <tr><td style="background:#ffffff;padding:28px 40px 32px;text-align:center;">
     <a href="${issueUrl}" style="display:inline-block;background:${onDark};color:#1a2744;font-family:Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;text-decoration:none;padding:13px 28px;border-radius:2px;">Open the full edition →</a>
   </td></tr>
-
-  <!-- Footer -->
-  <tr><td style="padding:20px 40px;text-align:center;">
-    <!-- mytown.news goes to the top-level home page, not this edition: from
-         the footer the reader is more likely to be looking for the paper
-         than for the issue they just read. -->
-    <p style="margin:0 0 4px 0;font-family:Arial,sans-serif;font-size:11px;color:#6b6560;">My Town News<sup style="font-size:8px;line-height:0;vertical-align:super;">&trade;</sup> · <a href="${SITE_URL}/" style="color:#6b6560;text-decoration:underline;">mytown.news</a> · ${cluster.city || "San Francisco"}</p>
-    <p style="margin:0;font-family:Arial,sans-serif;font-size:10px;color:#a09890;">Free &amp; Independent. No spam.</p>
+  <tr><td bgcolor="#1a2744" style="background-color:#1a2744;padding:9px 40px;text-align:center;">
+    <a href="${SITE_URL}/" style="font-family:Georgia,'Times New Roman',serif;font-size:13px;font-weight:700;color:#ffffff;text-decoration:none;">MyTown<span style="color:${onDark};">.</span>news<sup style="font-size:7px;line-height:0;vertical-align:super;font-weight:400;">&trade;</sup></a>
+  </td></tr>
+  <tr><td style="padding:14px 40px 4px;text-align:center;">
+    <p style="margin:0;font-family:Arial,sans-serif;font-size:10px;line-height:1.5;color:#6b6560;">You can <a href="${UNSUBSCRIBE_MARK}" style="color:#6b6560;text-decoration:underline;">unsubscribe</a> at any time.</p>
   </td></tr>
 
 </table>
@@ -1521,7 +1541,19 @@ function buildEmailHtml(issue, cluster) {
 </td></tr>
 </table>
 </body>
-</html>`));
+</html>`)));
+}
+
+/* Buttondown reads the body as a template, so "{{", "{%" and "{#" in a
+ * story or event would be taken as template code: at best printed wrongly,
+ * at worst a send that fails. Neutralise every one, then put back the one
+ * tag we mean, the unsubscribe link, which "naked" mode requires
+ * (December 2026). */
+const UNSUBSCRIBE_MARK = "MTN_UNSUBSCRIBE_URL";
+function withUnsubscribeTag(html) {
+  return String(html)
+    .replace(/\{(?=[{%#])/g, "&#123;")
+    .split(UNSUBSCRIBE_MARK).join("{{ unsubscribe_url }}");
 }
 
 // Sections padded 40px each side get .mtn-pad, which the phone media query
@@ -1569,12 +1601,12 @@ async function fetchButtondownTagIds() {
 /** Subject line. Extracted so the dry-run preview cannot drift from the
  *  real send — a rehearsal that renders a different subject is worthless. */
 function emailSubject(cluster) {
-  // Built as name + city, this once rendered "My Town News — Heber City
+  // Built as name + city, this once rendered "MyTown.news — Heber City
   // Heber City" for every town whose single edition *is* the city.
   // The edition's name alone (13 November 2026): "North Waterfront, San
   // Francisco" told a North Waterfront reader nothing they did not know.
   const name = (cluster.name || "").trim();
-  return `My Town News — ${name}`;
+  return `MyTown.news — ${name}`;
 }
 
 /** Audience filter: send only to subscribers tagged with this cluster.
@@ -1616,7 +1648,11 @@ async function sendClusterEmail(cluster, issue, tagId) {
     console.warn(`  ⚠ ${sendAt.toISOString().replace(".000Z", "Z")} has passed — sending ${cluster.slug} immediately instead.`);
   }
 
-  const payload = JSON.stringify({ subject, body, filters, ...scheduling });
+  // template "naked" (December 2026): Buttondown sends our HTML as it is,
+  // with no header or footer of its own. Its header repeated the edition's
+  // name and date above our masthead, and its footer could not be styled.
+  // Our footer carries the unsubscribe link Buttondown requires.
+  const payload = JSON.stringify({ subject, body, filters, template: "naked", ...scheduling });
 
   return new Promise((resolve, reject) => {
     const req = https.request(
@@ -1759,7 +1795,7 @@ async function main() {
     process.exit(1);
   }
 
-  console.log(`My Town News — Weekly Issue Generator`);
+  console.log(`MyTown.news — Weekly Issue Generator`);
   if (DRY_RUN) {
     console.log(`Mode: 🧪 DRY RUN — nothing will be mailed to subscribers`);
     console.log(`      Output goes to ${path.relative(ROOT, DRY_RUN_DIR)}/, not src/content/`);

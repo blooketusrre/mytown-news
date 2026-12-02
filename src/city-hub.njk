@@ -5,7 +5,7 @@
    Configuration lives in city-hub.11tydata.js. #}
 
 {# Left-aligned like the homepage and edition banners (November 2026):
-   "My Town News" a step smaller, the city name large beneath it. #}
+   "MyTown.news" a step smaller, the city name large beneath it. #}
 {# A slide show of the place, as on the homepage (November 2026). Photos and
    credits in _data/citySlides.json; Creative Commons ones show their licence. #}
 {% set slides = citySlides[city.slug] %}
@@ -21,7 +21,7 @@
   {% endif %}
   <div class="masthead__inner container">
     <p class="masthead__eyebrow">{{ city.name }}, {{ city.stateName }} · Free &amp; Independent · Every Friday</p>
-    <h1 class="masthead__title masthead__title--stack"><span class="masthead__brand">My Town <em>News<sup class="tm" aria-label="trademark">™</sup></em></span> <span class="masthead__place">{{ city.name }}</span></h1>
+    <h1 class="masthead__title masthead__title--stack"><span class="masthead__brand">{% wordmark %}</span> <span class="masthead__place">{{ city.name }}</span></h1>
     <div class="masthead__ornament" aria-hidden="true">
       <span class="masthead__ornament-rule"></span>
       <span class="masthead__ornament-diamond"></span>
@@ -54,7 +54,7 @@
    page on the site. #}
 <nav class="site-nav" aria-label="Site navigation">
   <div class="site-nav__inner container">
-    <a class="site-nav__logo" href="/" aria-label="My Town News home">{% inlineMark %}</a>
+    <a class="site-nav__logo" href="/" aria-label="MyTown.news home">{% inlineMark %}</a>
     <span class="site-nav__label">{{ city.name }}</span>
     <ul class="site-nav__links" role="list">
       <li><a href="#editions">Editions</a></li>
@@ -157,20 +157,30 @@
             function highlight(slug, on) {
               var m = markers[slug];
               if (m) {
-                m.setStyle(on ? { radius: m._base + 5, weight: 4, color: '#1a2744' }
+                // White ring on hover, not navy (December 2026): navy read as
+                // too heavy, and the dot already grows and shows its label.
+                m.setStyle(on ? { radius: m._base + 5, weight: 3, color: '#fff' }
                               : { radius: m._base, weight: 2, color: '#fff' });
                 if (on) m.bringToFront();
               }
               var li = listItem(slug);
               if (li) li.classList.toggle('is-active', on);
             }
-            document.querySelectorAll('.cluster-list__item').forEach(function (li) {
-              var slug = li.getAttribute('data-cluster');
-              li.addEventListener('mouseenter', function () { highlight(slug, true); });
-              li.addEventListener('mouseleave', function () { highlight(slug, false); });
-              li.addEventListener('focus',      function () { highlight(slug, true); });
-              li.addEventListener('blur',       function () { highlight(slug, false); });
-            });
+            // The list comes after this script in the page, so when the script
+            // ran it found no list items and hovering an edition never lit its
+            // dot (built in November 2026, found not working in December).
+            // Bind once the page has been read.
+            function bindList() {
+              document.querySelectorAll('.cluster-list__item').forEach(function (li) {
+                var slug = li.getAttribute('data-cluster');
+                li.addEventListener('mouseenter', function () { highlight(slug, true); });
+                li.addEventListener('mouseleave', function () { highlight(slug, false); });
+                li.addEventListener('focus',      function () { highlight(slug, true); });
+                li.addEventListener('blur',       function () { highlight(slug, false); });
+              });
+            }
+            if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bindList);
+            else bindList();
 
             clusters.forEach(function(c) {
               var radius = c.live ? 16 : 11;

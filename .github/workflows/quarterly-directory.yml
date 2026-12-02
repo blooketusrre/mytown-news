@@ -1,4 +1,4 @@
-# My Town News — Quarterly Directory Refresh
+# MyTown.news — Quarterly Directory Refresh
 #
 # Regenerates the business directory for every live edition and splices it into
 # that edition's most recent issue file. The weekly job carries the directory

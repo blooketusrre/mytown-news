@@ -25,7 +25,7 @@ module.exports = {
 
   eleventyComputed: {
     cityEditions: (data) => editionsInCity(data.clusters, data.city.slug),
-    pageTitle:    (data) => `${data.city.name} — My Town News`,
+    pageTitle:    (data) => `${data.city.name} — MyTown.news`,
     pageDesc:     (data) => data.city.description,
   },
 };

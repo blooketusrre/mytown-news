@@ -10,9 +10,9 @@
     <path d="M146.3 201.1V128.0L187.4 86.9L228.5 128.0V201.1"/>
   </g>
 
-  <text x="440" y="286" font-family="Playfair Display, Georgia, serif" font-size="92"
-        font-weight="700" fill="#ffffff">My Town <tspan fill="#c8943a">News</tspan></text>
-  <text x="444" y="345" font-family="Playfair Display, Georgia, serif" font-size="34"
+  <text x="440" y="286" font-family="Source Serif 4, Georgia, serif" font-size="92"
+        font-weight="700" fill="#ffffff">MyTown<tspan fill="#c8943a">.</tspan>news</text>
+  <text x="444" y="345" font-family="Source Serif 4, Georgia, serif" font-size="34"
         fill="rgba(255,255,255,0.62)">Your neighborhood. In depth.</text>
   <text x="444" y="412" font-family="DejaVu Sans, sans-serif" font-size="21"
         letter-spacing="5" fill="#c8943a">FREE &amp; INDEPENDENT · EVERY FRIDAY</text>
