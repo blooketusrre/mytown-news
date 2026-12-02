@@ -247,7 +247,8 @@
         "phone": "(415) 387-2147",
         "website": "https://www.burmasuperstar.com",
         "neighborhood": "Inner Richmond",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.sevenrooms.com/waitlist/burmasuperstar"
       },
       {
         "name": "Mandalay Restaurant",
@@ -280,7 +281,8 @@
         "phone": "(415) 753-9479",
         "website": "https://www.kitchenistanbulsf.com",
         "neighborhood": "Inner Richmond",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/kitchen-istanbul-reservations-san-francisco?restref=17095&ot_source=Restaurant+website"
       },
       {
         "name": "Lokma",
@@ -291,7 +293,8 @@
         "phone": "(415) 702-6263",
         "website": "https://www.lokmasf.com",
         "neighborhood": "Outer Richmond",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/booking/experiences-availability?experienceId=250956&restref=1010332&rid=1010332"
       },
       {
         "name": "Aziza",
@@ -302,7 +305,8 @@
         "phone": "(415) 682-4196",
         "website": "https://www.azizasf.com",
         "neighborhood": "Outer Richmond",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/r/aziza-san-francisco?avt=eyJ2IjoyLCJtIjowLCJwIjowLCJzIjowLCJuIjowfQ&p=2&sd=2026-02-05T19%3A00%3A00"
       },
       {
         "name": "Bella Trattoria",
@@ -313,7 +317,8 @@
         "phone": "(415) 221-0305",
         "website": "https://www.bellatrattoriasf.com",
         "neighborhood": "Inner Richmond",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/r/bella-trattoria-italiana-san-francisco?avt=eyJ2IjoyLCJtIjowLCJwIjowLCJzIjowLCJuIjowfQ&p=2&sd=2026-03-11T19%3A00%3A00"
       },
       {
         "name": "Fiorella",
@@ -324,7 +329,8 @@
         "phone": "(415) 340-3049",
         "website": "https://www.fiorella-sf.com",
         "neighborhood": "Outer Richmond",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/private-dining/restaurant/1035556/spaces/3d606cae-6fa4-4164-980e-8301f94dc950?correlationId=5262077e-075f-419f-9dcb-86fc66aebb72"
       },
       {
         "name": "Rose Pizzeria",
@@ -357,7 +363,8 @@
         "phone": "(415) 933-9900",
         "website": "https://www.bstarbar.com",
         "neighborhood": "Inner Richmond",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/b-star-bar"
       },
       {
         "name": "Mamahuhu",

@@ -240,7 +240,8 @@
         "phone": "415-392-1700",
         "website": "https://northbeachrestaurant.com",
         "neighborhood": "North Beach",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/r/north-beach-restaurant"
       },
       {
         "name": "Fior d'Italia",
@@ -251,7 +252,8 @@
         "phone": "415-986-1886",
         "website": "https://fior.com",
         "neighborhood": "North Beach",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/fior-d-italia-san-francisco"
       },
       {
         "name": "Flour + Water Pizzeria – North Beach",
@@ -262,7 +264,8 @@
         "phone": "",
         "website": "https://fwpizzeria.com",
         "neighborhood": "North Beach",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://resy.com/cities/san-francisco-ca/venues/fw-pizzeria-north-beach"
       },
       {
         "name": "Caffe Sport",
@@ -284,7 +287,8 @@
         "phone": "415-775-4877",
         "website": "https://originaljoes.com",
         "neighborhood": "North Beach",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/restref/client/?rid=70393&restref=70393"
       },
       {
         "name": "Ideale Restaurant & Bar",
@@ -306,7 +310,8 @@
         "phone": "415-525-4415",
         "website": "https://bocconcinosf.com",
         "neighborhood": "North Beach",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/r/bocconcino-san-francisco"
       },
       {
         "name": "Scoma's Restaurant",
@@ -339,7 +344,8 @@
         "phone": "415-421-2442",
         "website": "https://fogharbor.com",
         "neighborhood": "Fisherman's Wharf",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.yelp.com/reservations/fog-harbor-fish-house-san-francisco-2?social_id=A7rQLp8vhqZDAePlOqpDeg&_yp_external=1"
       },
       {
         "name": "Boudin Bakery & Café",
@@ -394,7 +400,8 @@
         "phone": "415-434-2722",
         "website": "https://crabhouse39.com",
         "neighborhood": "Fisherman's Wharf",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.yelp.com/reservations/crab-house-at-pier-39-san-francisco-3?social_id=YwaFcZz-if9ZrO4eRTSiow"
       },
       {
         "name": "Pier Market Seafood Restaurant",
@@ -405,7 +412,8 @@
         "phone": "415-989-7437",
         "website": "https://piermarket.com",
         "neighborhood": "Fisherman's Wharf",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.yelp.com/reservations/pier-market-seafood-restaurant-san-francisco-2"
       },
       {
         "name": "ABACÁ",

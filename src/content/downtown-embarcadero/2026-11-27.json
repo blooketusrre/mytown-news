@@ -244,7 +244,8 @@
         "phone": "415-772-9060",
         "website": "https://www.wayfaretavern.com",
         "neighborhood": "Financial District",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/wayfare-tavern-reservations-san-francisco?restref=45625&ot_source=Restaurant+website"
       },
       {
         "name": "Tadich Grill",
@@ -255,7 +256,8 @@
         "phone": "415-391-1849",
         "website": "https://www.tadichgrillsf.com",
         "neighborhood": "Financial District",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/restref/client/?rid=247870&restref=247870"
       },
       {
         "name": "Perbacco",
@@ -277,7 +279,8 @@
         "phone": "415-685-4860",
         "website": "https://www.benusf.com",
         "neighborhood": "Financial District",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.exploretock.com/benu"
       },
       {
         "name": "Angler",
@@ -321,7 +324,8 @@
         "phone": "",
         "website": "https://www.bondeliresf.com",
         "neighborhood": "Embarcadero",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/r/bon-delire-reservations-san-francisco?restref=1328206&ot_source=Restaurant+website"
       },
       {
         "name": "Waterbar",
@@ -365,7 +369,8 @@
         "phone": "415-772-9060",
         "website": "https://www.wayfaretavern.com",
         "neighborhood": "Financial District",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/wayfare-tavern-reservations-san-francisco?restref=45625&ot_source=Restaurant+website"
       },
       {
         "name": "Barbarossa Lounge",
@@ -376,7 +381,8 @@
         "phone": "",
         "website": "https://www.barbarossalounge.com",
         "neighborhood": "Financial District",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.yelp.com/reservations/barbarossa-lounge-san-francisco/?from_reserve_now=1"
       },
       {
         "name": "Kin Khao",
@@ -387,7 +393,8 @@
         "phone": "415-362-7456",
         "website": "https://www.kinkhao.com",
         "neighborhood": "Union Square",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://resy.com/cities/san-francisco-ca/venues/kin-khao"
       },
       {
         "name": "Corzetti",
@@ -398,7 +405,8 @@
         "phone": "",
         "website": "https://www.corzettisf.com",
         "neighborhood": "Union Square",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/restref/client/?restref=1316566&ot_source=Restaurant+website"
       },
       {
         "name": "John's Grill",
@@ -409,7 +417,8 @@
         "phone": "415-986-0069",
         "website": "https://www.johnsgrill.com",
         "neighborhood": "Union Square",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/r/historic-johns-grill-reservations-san-francisco?restref=4546&ot_source=Restaurant+website"
       },
       {
         "name": "HINODEYA Ramen Union Square",

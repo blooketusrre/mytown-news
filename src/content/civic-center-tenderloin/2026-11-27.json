@@ -222,7 +222,8 @@
         "phone": "415-345-8100",
         "website": "https://frenchsoulfood.com",
         "neighborhood": "Tenderloin",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://resy.com/cities/sf/brendas-french-soul-food?date=2021-03-03&seats=2"
       },
       {
         "name": "Zuni Café",
@@ -233,7 +234,8 @@
         "phone": "415-552-2522",
         "website": "https://zunicafe.com",
         "neighborhood": "Mid-Market",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/zuni-cafe-reservations-san-francisco?restref=4485&ot_source=Restaurant+website"
       },
       {
         "name": "Absinthe Brasserie & Bar",
@@ -244,7 +246,8 @@
         "phone": "415-551-1590",
         "website": "https://absinthe.com",
         "neighborhood": "Civic Center",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/restref/client/?ot_source=Restaurant+website&restref=2542"
       },
       {
         "name": "Chao Pescao",
@@ -288,7 +291,8 @@
         "phone": "415-971-2283",
         "website": "https://sunghosf.com",
         "neighborhood": "Tenderloin",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/r/sungho-san-francisco"
       },
       {
         "name": "Tadu Ethiopian Kitchen",

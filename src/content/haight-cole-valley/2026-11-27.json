@@ -206,7 +206,8 @@
         "phone": "415-386-7670",
         "website": "https://www.chachachasf.com",
         "neighborhood": "Haight-Ashbury",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/r/cha-cha-cha-haight-reservations-san-francisco?restref=1094311&ot_source=Restaurant+website"
       },
       {
         "name": "Parada 22",
@@ -305,7 +306,8 @@
         "phone": "415-742-5813",
         "website": "https://www.colevalleytavern.com",
         "neighborhood": "Cole Valley",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/r/cole-valley-tavern-reservations-san-francisco?restref=1377625"
       },
       {
         "name": "InoVino",

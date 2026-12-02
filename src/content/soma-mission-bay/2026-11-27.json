@@ -243,7 +243,8 @@
         "phone": "415-757-0994",
         "website": "https://www.californiossf.com",
         "neighborhood": "South of Market",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/booking/restref/availability?correlationId=cc3478ee-efd2-41de-a827-10e649c3e1de&restRef=253693&otSource=Restaurant+website"
       },
       {
         "name": "Benu",
@@ -254,7 +255,8 @@
         "phone": "415-685-4860",
         "website": "https://www.benusf.com",
         "neighborhood": "South of Market",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.exploretock.com/benu"
       },
       {
         "name": "Montesacro SOMA",
@@ -265,7 +267,8 @@
         "phone": "415-795-3040",
         "website": "https://www.montesacrosf.com",
         "neighborhood": "South of Market",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://resy.com/cities/ny/montesacro?date=2022-06-06&seats=2"
       },
       {
         "name": "Plow",
@@ -331,7 +334,8 @@
         "phone": "415-824-4224",
         "website": "https://www.piccinocafe.com",
         "neighborhood": "Dogpatch",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://resy.com/cities/sf/piccino?date=2022-07-21&seats=2"
       },
       {
         "name": "Sohn",

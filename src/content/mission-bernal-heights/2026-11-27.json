@@ -213,7 +213,8 @@
         "phone": "415-826-7000",
         "website": "https://www.flourandwater.com",
         "neighborhood": "Mission District",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://resy.com/cities/sf/flour-and-water"
       },
       {
         "name": "Delfina",
@@ -257,7 +258,8 @@
         "phone": "415-550-6970",
         "website": "https://www.lolindasf.com",
         "neighborhood": "Mission District",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/restref/client/?restref=135919"
       },
       {
         "name": "Farmhouse Kitchen Thai Cuisine",
@@ -279,7 +281,8 @@
         "phone": "415-643-5656",
         "website": "https://www.lolosf.com",
         "neighborhood": "Mission District",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://resy.com/cities/sf/lolo"
       },
       {
         "name": "Bottega SF",
@@ -334,7 +337,8 @@
         "phone": "415-341-0020",
         "website": "https://www.truelaurelsf.com",
         "neighborhood": "Mission District",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.exploretock.com/truelaurelsf"
       },
       {
         "name": "Arcana",
@@ -345,7 +349,8 @@
         "phone": "415-529-5021",
         "website": "https://www.arcanasf.com",
         "neighborhood": "Mission District",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://resy.com/cities/san-francisco-ca/venues/arcana"
       },
       {
         "name": "Taqueria Cancún",
@@ -378,7 +383,8 @@
         "phone": "",
         "website": "https://www.3rdcousinsf.com",
         "neighborhood": "Bernal Heights",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/booking/restref/availability?correlationId=3fde86ad-c3de-4b78-b204-6aadc022148b&restRef=114886&otSource=Restaurant+website"
       },
       {
         "name": "The Front Porch",
@@ -389,7 +395,8 @@
         "phone": "415-695-7800",
         "website": "https://www.thefrontporchsf.com",
         "neighborhood": "Bernal Heights",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.yelp.com/reservations/the-front-porch-san-francisco"
       },
       {
         "name": "United Dumplings",
@@ -466,7 +473,8 @@
         "phone": "415-282-6777",
         "website": "https://www.blueplatesf.com",
         "neighborhood": "Bernal Heights",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.exploretock.com/blue-plate-san-francisco"
       }
     ],
     "hotels": [

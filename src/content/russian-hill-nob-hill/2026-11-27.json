@@ -157,7 +157,8 @@
         "phone": "415-827-6898",
         "website": "https://www.restaurantnisei.com",
         "neighborhood": "Russian Hill",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/r/nisei-san-francisco"
       },
       {
         "name": "Seven Hills",
@@ -168,7 +169,8 @@
         "phone": "415-775-1550",
         "website": "https://www.sevenhillssf.com",
         "neighborhood": "Russian Hill",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/lists/top-100-2019"
       },
       {
         "name": "Frascati",
@@ -179,7 +181,8 @@
         "phone": "415-928-1406",
         "website": "https://www.frascatisf.com",
         "neighborhood": "Russian Hill",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/restref/client/?rid=1198&restref=1198"
       },
       {
         "name": "Trattoria Contadina",
@@ -190,7 +193,8 @@
         "phone": "415-982-5728",
         "website": "https://www.trattoriacontadina.com",
         "neighborhood": "Russian Hill",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://resy.com/cities/sf/trattoria-contadina"
       },
       {
         "name": "Piccolo Forno",
@@ -245,7 +249,8 @@
         "phone": "415-440-5415",
         "website": "https://www.sorellasf.com",
         "neighborhood": "Polk Gulch",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/r/sorella-reservations-san-francisco?ot_source=Restaurant+website&restref=106030"
       },
       {
         "name": "Dunya Bistro",
@@ -322,7 +327,8 @@
         "phone": "415-702-6080",
         "website": "https://www.tahonamercado.com",
         "neighborhood": "Nob Hill",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://resy.com/cities/san-francisco-ca/venues/tahona-mercado"
       },
       {
         "name": "Cordon Bleu",
@@ -355,7 +361,8 @@
         "phone": "415-857-9688",
         "website": "https://www.misterjius.com",
         "neighborhood": "Chinatown",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.exploretock.com/mister-jius/"
       },
       {
         "name": "Four Kings",
@@ -366,7 +373,8 @@
         "phone": "415-800-8988",
         "website": "https://www.itsfourkings.com",
         "neighborhood": "Chinatown",
-        "notable": "New"
+        "notable": "New",
+        "reservations": "https://www.opentable.com/r/four-kings-san-francisco"
       },
       {
         "name": "Z&Y Restaurant",
@@ -377,7 +385,8 @@
         "phone": "415-981-8988",
         "website": "https://www.zandyrestaurant.com",
         "neighborhood": "Chinatown",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/restref/client/?rid=112069&restref=112069"
       },
       {
         "name": "Z&Y Peking Duck",

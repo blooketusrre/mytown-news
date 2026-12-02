@@ -287,7 +287,8 @@
         "phone": "415-440-0460",
         "website": "https://www.ateliercrenn.com",
         "neighborhood": "Cow Hollow",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/r/atelier-crenn"
       },
       {
         "name": "Radhaus",
@@ -298,7 +299,8 @@
         "phone": "415-445-4556",
         "website": "https://www.radhaussf.com",
         "neighborhood": "Marina District",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.yelp.com/reservations/radhaus-san-francisco-4"
       },
       {
         "name": "Greens Restaurant",
@@ -452,7 +454,8 @@
         "phone": "415-928-3728",
         "website": "https://www.scopodivino.com",
         "neighborhood": "Pacific Heights",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/r/scopo-divino-reservations-san-francisco?restref=270964&ot_source=Restaurant+website"
       },
       {
         "name": "Viva Goa",

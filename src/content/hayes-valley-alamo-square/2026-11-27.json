@@ -196,7 +196,8 @@
         "phone": "415-355-9085",
         "website": "https://www.richtablesf.com",
         "neighborhood": "Hayes Valley",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/r/rich-table-reservations-san-francisco?restref=97309&ot_source=Restaurant+website"
       },
       {
         "name": "RT Bistro",
@@ -207,7 +208,8 @@
         "phone": "415-355-9085",
         "website": "https://www.richtablesf.com",
         "neighborhood": "Hayes Valley",
-        "notable": "New"
+        "notable": "New",
+        "reservations": "https://www.opentable.com/r/rich-table-reservations-san-francisco?restref=97309&ot_source=Restaurant+website"
       },
       {
         "name": "RT Rotisserie",
@@ -218,7 +220,8 @@
         "phone": "415-355-9085",
         "website": "https://www.richtablesf.com",
         "neighborhood": "Hayes Valley",
-        "notable": "New"
+        "notable": "New",
+        "reservations": "https://www.opentable.com/r/rich-table-reservations-san-francisco?restref=97309&ot_source=Restaurant+website"
       },
       {
         "name": "Nightbird",
@@ -240,7 +243,8 @@
         "phone": "415-551-1590",
         "website": "https://www.absinthe.com",
         "neighborhood": "Hayes Valley",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/restref/client/?ot_source=Restaurant+website&restref=2542"
       },
       {
         "name": "Zuni Café",
@@ -251,7 +255,8 @@
         "phone": "415-552-2522",
         "website": "https://www.zunicafe.com",
         "neighborhood": "Hayes Valley",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/zuni-cafe-reservations-san-francisco?restref=4485&ot_source=Restaurant+website"
       },
       {
         "name": "Suppenküche",
@@ -284,7 +289,8 @@
         "phone": "415-814-2920",
         "website": "https://www.haziessf.com",
         "neighborhood": "Hayes Valley",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/r/hazies-reservations-san-francisco?restref=1253980&ot_source=Restaurant+website"
       },
       {
         "name": "Souvla",
@@ -339,7 +345,8 @@
         "phone": "415-409-0679",
         "website": "https://www.barcrudo.com",
         "neighborhood": "NoPa",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/r/bar-crudo-divisadero-st-reservations-san-francisco?restref=32794&ot_source=Restaurant+website"
       },
       {
         "name": "Horsefeather",
@@ -361,7 +368,8 @@
         "phone": "415-926-8657",
         "website": "https://www.brendasmeatandthree.com",
         "neighborhood": "NoPa",
-        "notable": "Landmark"
+        "notable": "Landmark",
+        "reservations": "https://resy.com/cities/sf/brendas-meat-and-three?date=2020-10-29&seats=2"
       },
       {
         "name": "Nopalito",
@@ -383,7 +391,8 @@
         "phone": "415-449-0100",
         "website": "https://www.altamiranosf.com",
         "neighborhood": "NoPa",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/r/altamirano-reservations-san-francisco?restref=1366495&ot_source=Restaurant+website"
       }
     ],
     "hotels": [
