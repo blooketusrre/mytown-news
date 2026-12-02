@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * My Town News — post-build verification
+ * MyTown.news — post-build verification
  *
  * Eleventy v3 skips a template when it throws and still exits 0, so a broken
  * page ships as a "successful" deploy. That is exactly how the homepage went
@@ -908,10 +908,11 @@ try {
       }
       // Images are blocked by default in most clients. The mark must never be
       // the only thing carrying the name.
-      if (!/alt="My Town News"/.test(masthead)) {
+      if (!/alt="MyTown.news"/.test(masthead)) {
         errors.push("the email's brand mark has no alt text — with images blocked it would be a silent gap");
       }
-      if (!/My Town <span/.test(masthead)) {
+      // "MyTown.news" since December 2026, with only the dot in a span.
+      if (!/MyTown<span[^>]*>\.<\/span>news/.test(masthead)) {
         errors.push(
           "the email wordmark is no longer live text — if it became part of the image, " +
           "a client with images off would show a masthead with no name on it"
@@ -944,14 +945,27 @@ try {
       );
     }
 
-    if (!/>mytown\.news<\/a>/.test(gen)) {
-      errors.push("mytown.news in the email footer is no longer a link");
+    // The footer's wordmark links to the home page. It was the text
+    // "mytown.news" until December 2026; now it is the navy bar with
+    // "MyTown.news™", whose dot sits in a span.
+    if (!/<a href="\$\{SITE_URL\}\/"[^>]*>MyTown<span[^>]*>\.<\/span>news/.test(gen)) {
+      errors.push("the wordmark in the email footer is no longer a link to mytown.news");
+    }
+    // Sent in Buttondown's "naked" mode (December 2026), so the email carries
+    // no Buttondown footer: the unsubscribe link is ours, and without it
+    // Buttondown refuses the email. scripts/test-email-links.js checks the
+    // built HTML of every edition for it too.
+    if (!/template: "naked"/.test(gen)) {
+      errors.push("the email is no longer sent in Buttondown's naked mode — its header would repeat the edition above our masthead");
+    }
+    if (!/\{\{ unsubscribe_url \}\}/.test(gen) || !/You can <a href="\$\{UNSUBSCRIBE_MARK\}"/.test(gen)) {
+      errors.push("the email footer has lost its unsubscribe link — required in naked mode, and by law");
     }
   }
 
   // The subject line duplicated the city for every town whose edition is the
-  // city — "My Town News — Heber City Heber City".
-  if (/My Town News — \$\{cluster\.name\} \$\{cluster\.city/.test(gen)) {
+  // city — "MyTown.news — Heber City Heber City".
+  if (/MyTown.news — \$\{cluster\.name\} \$\{cluster\.city/.test(gen)) {
     errors.push("emailSubject concatenates name and city unconditionally — single-edition towns get their name twice");
   }
   // Two failures the first live dry run exposed, both of which looked fine.
@@ -2040,7 +2054,7 @@ warnings.forEach((w) => console.log(`  ⚠ ${w}`));
   // The newsletter: compact masthead, no photo banner, subject without city.
   const gen = fs.readFileSync(path.join(ROOT, "pipeline", "generate-issue.js"), "utf8");
   if (/email-banners\//.test(gen)) errors.push("the newsletter uses the photo banner again — it was removed for a compact masthead");
-  if (/return `My Town News — \$\{name\}\$\{suffix\}`/.test(gen)) errors.push("the subject line names the city again");
+  if (/return `MyTown.news — \$\{name\}\$\{suffix\}`/.test(gen)) errors.push("the subject line names the city again");
   const home = read("index.html");
   if (!/Find your community edition/.test(home) || !/Where we cover/.test(home)) errors.push("the homepage headings changed back");
 }

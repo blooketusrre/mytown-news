@@ -6,7 +6,7 @@
  *
  * ── Why NWS and not Open-Meteo ────────────────────────────────────────────
  * Open-Meteo is the obvious first hit and is free *for non-commercial use*.
- * My Town News is a commercial publication with an advertising plan, so that
+ * MyTown.news is a commercial publication with an advertising plan, so that
  * free tier does not apply and it would eventually mean a subscription — or,
  * worse, a quiet terms violation nobody notices until it matters. NWS has no
  * such condition, and it covers every US town, which the next fourteen

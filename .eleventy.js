@@ -12,6 +12,14 @@ module.exports = function (eleventyConfig) {
   // second copy of the paths into a template. Duplicated artwork is how the
   // share card ended up still showing the old logo after the mark changed —
   // there is exactly one source of this shape and this reads from it.
+  // The wordmark, "MyTown.news™", from one place (December 2026; it was
+  // "My Town News" with a gold "News"). The gold dot is what splits "MyTown"
+  // from "news"; the ™ takes the colour of the text around it. Screen
+  // readers get the name as written.
+  eleventyConfig.addShortcode("wordmark", () =>
+    '<span class="wordmark">MyTown<span class="wordmark__dot">.</span>news' +
+    '<sup class="tm" aria-label="trademark">™</sup></span>');
+
   eleventyConfig.addShortcode("inlineMark", () => {
     const svg = fs.readFileSync(
       path.join(__dirname, "src/assets/img/mark-mono.svg"), "utf8");
@@ -30,6 +38,13 @@ module.exports = function (eleventyConfig) {
   const { bookingUrl } = require("./lib/booking-url");
   eleventyConfig.addFilter("bookingUrl", (u) => bookingUrl(u));
   eleventyConfig.addShortcode("weatherIcon", (cond) => weatherSvg(cond));
+  // One-colour line icons (December 2026): event kinds, directory sections
+  // and the reservations calendar. See lib/line-icons.js.
+  const { lineIconSvg, eventIconKey, cuisineIconKey } = require("./lib/line-icons");
+  eleventyConfig.addShortcode("lineIcon", (name, cls) =>
+    lineIconSvg(name, `class="${cls || "line-icon"}" aria-hidden="true" focusable="false"`));
+  eleventyConfig.addFilter("eventIconKey", (ev) => eventIconKey(ev));
+  eleventyConfig.addFilter("cuisineIconKey", (g) => cuisineIconKey(g));
 
   // ── Filters ─────────────────────────────────────────────────────────
   eleventyConfig.addFilter("weekday_short", (iso) => {

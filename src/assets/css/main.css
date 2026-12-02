@@ -1,10 +1,10 @@
 /* ═══════════════════════════════════════════════════════════════════════
-   MY TOWN NEWS — Design System
+   MYTOWN.NEWS — Design System
    mytown.news · San Francisco hyperlocal news
    ═══════════════════════════════════════════════════════════════════════ */
 
 /* ── Google Fonts ──────────────────────────────────────────────────── */
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Lora:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=Lora:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600;700&display=swap');
 
 /* ── Design Tokens ─────────────────────────────────────────────────── */
 :root {
@@ -27,7 +27,10 @@
   --accent-ink:     var(--navy);   /* text colour on --accent-btn      */
 
   /* Typography */
-  --font-head: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  /* Headlines in Source Serif 4 since December 2026 (was Playfair Display,
+     whose hairlines were hard to read on a phone). See "Headline font,
+     December 2026" at the end of this file. */
+  --font-head: 'Source Serif 4', Georgia, 'Times New Roman', serif;
   --font-body: 'Lora', Georgia, serif;
   --font-ui:   'Inter', system-ui, -apple-system, sans-serif;
 
@@ -1036,12 +1039,6 @@ ul, ol { list-style: none; }
 }
 
 .dir-section__toggle:hover { background: var(--bg-light); }
-
-.dir-section__emoji {
-  font-size: 1.1rem;
-  line-height: 1;
-  flex-shrink: 0;
-}
 
 .dir-section__title {
   font-family: var(--font-ui);
@@ -2675,7 +2672,7 @@ hr.divider {
   .sub-onward a { width: 100%; text-align: center; }
 }
 
-/* Trademark mark after the "My Town News" wordmark. Small, raised, and kept
+/* Trademark mark after the "MyTown.news" wordmark. Small, raised, and kept
    out of the line-height so the large headers do not grow taller. Sits inside
    the <em> around "News", so it always takes that word's colour (gold on the
    navy headers) and can never drift from it. Upright, not italic. */
@@ -3131,7 +3128,7 @@ hr.divider {
 
 
 /* ══ Edition banner, November 2026 ═════════════════════════════════════════
-   Each edition's masthead follows the homepage banner: "My Town News" and the
+   Each edition's masthead follows the homepage banner: "MyTown.news" and the
    edition name large and left-aligned, and, where we have one, a photo of
    the place occupying the right two-thirds and fading out toward the text.
    The photo box starts a third of the way across so its subject lands in the
@@ -3310,7 +3307,7 @@ hr.divider {
 .home-band__note { font-size: 0.8125rem; color: rgba(255,255,255,0.88); }
 
 /* ══ Banner titles, November 2026 ══════════════════════════════════════════
-   City and edition banners: "My Town News" a step smaller than the place,
+   City and edition banners: "MyTown.news" a step smaller than the place,
    on its own line with room beneath, both flush left. */
 .masthead__title--stack .masthead__brand,
 .masthead__title--stack .masthead__place { display: block; }
@@ -3540,23 +3537,123 @@ hr.divider {
   .masthead--city .masthead__art { left: 0; }
 }
 
-/* ══ Directory: reservations, November 2026 ════════════════════════════════
-   "Reservations" before "Visit website", on one line; both are text links. */
+/* ══ Directory: reservations, November 2026; icon since December 2026 ═════
+   "Visit website" first, as text; then the reservations calendar, an icon
+   link in the link gold (5.1:1 on white), with a 32px target. */
 .dir-entry__links {
   display: flex;
   flex-wrap: wrap;
-  gap: 2px var(--sp-4);
+  align-items: center;
+  gap: 2px var(--sp-3);
   margin-top: var(--sp-1);
 }
 .dir-entry__links .dir-entry__website { margin-top: 0; }
 .dir-entry__reserve {
-  font-family: var(--font-ui);
-  font-size: var(--text-xs);
-  font-weight: 800;
-  letter-spacing: 0.02em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin: -6px 0;
+  border-radius: 50%;
   color: var(--link);
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 3px;
 }
-.dir-entry__reserve:hover { color: var(--link-hover); }
+.dir-entry__reserve-icon { width: 20px; height: 20px; }
+.dir-entry__reserve:hover { color: var(--link-hover); background: var(--bg-light); }
+.dir-entry__reserve:focus-visible { outline: 2px solid var(--navy); outline-offset: 1px; }
+
+/* ══ Headline font, December 2026 ══════════════════════════════════════════
+   Source Serif 4 replaces Playfair Display. Playfair's very thick stems and
+   hairline strokes were hard to read on a small screen; Brian asked for
+   something more even but still elegant, in the spirit of the New York
+   Times headlines. Two choices keep it even:
+   - The optical size is held at 24, the sturdier text-and-subhead design,
+     instead of following the type size up to the 60 "Display" design, whose
+     contrast climbs back towards Playfair's. Fonts without an opsz axis
+     (Lora, Inter as loaded) ignore the setting.
+   - Only weights 400 to 700 are loaded, so the many headlines that ask for
+     900 render at 700 rather than in a black weight. */
+:where(*) { font-variation-settings: "opsz" 24; }
+
+
+/* ══ Wordmark, December 2026 ═══════════════════════════════════════════════
+   "MyTown.news™", from the {% wordmark %} shortcode in .eleventy.js. It was
+   "My Town News" with "News" in gold; now the name is one colour and only
+   the dot is gold, which is what splits "MyTown" from "news". Gold on the
+   navy headers and footer (5.5:1); the darker link gold on light
+   backgrounds, where plain gold would be too faint (2.7:1 on white). The ™
+   sits inside the wordmark, so it takes the name's colour. */
+.wordmark { white-space: nowrap; }
+.wordmark__dot { color: var(--gold); }
+.site-nav__label .wordmark__dot { color: var(--link); }
+
+/* ══ Edition banner spacing, December 2026 ═════════════════════════════════
+   "MyTown.news" sits closer above the edition name (it was 10–18px apart,
+   which read as two separate headings). */
+.masthead--edition .masthead__title--stack .masthead__brand {
+  line-height: 1;
+  margin-bottom: clamp(2px, 0.5vw, 6px);
+}
+
+/* ══ Headline descenders, December 2026 ════════════════════════════════════
+   The story headlines are line-clamped, which needs overflow:
+   hidden, and the clip falls at the bottom of the last line box. At the
+   tight headline line-heights (1.15–1.25) a descender hangs below that box,
+   so the last line lost the tail of its g, j, p, q and y ("Reeling" in
+   "Super El Niño Storm…", 20 November 2026). A little bottom padding moves
+   the clip edge below the descenders; the margin under the headline shrinks
+   by the same amount so the spacing does not change. 0.16em is less than the
+   gap above the next line's capitals, so a clamped fourth line never peeks
+   through. */
+.story-main h3,
+.story-side h3,
+.news-card h3 {
+  padding-bottom: 0.16em;
+  margin-bottom: calc(var(--sp-2) - 0.16em);
+}
+
+/* ══ Event kinds, December 2026 ════════════════════════════════════════════
+   One line icon per kind of event (lib/line-icons.js), between the date and
+   the name on the front of each card. A light blue that reads on the navy
+   band without competing with the gold date: 6.7:1 on the card. */
+.event-card__kind { display: block; margin: 2px 0 var(--sp-2); color: #a9bde0; line-height: 0; }
+.event-card__kind-icon { width: 30px; height: 30px; }
+
+/* ══ Directory sections and groups, December 2026 ══════════════════════════
+   Section icons: one-colour line drawings in navy instead of the emoji,
+   which every platform drew differently and in full colour.
+
+   Group labels ("Italian", "Asian", "Bookstores"…): a step larger, in
+   alternating navy and a lighter blue, each with a rule in its own colour
+   across the column, so each break between groups is easy to see. Text,
+   not filled pills, so they cannot be mistaken for the navy neighbourhood
+   badges on each listing. The lighter blue is 6.4:1 on white; the labels
+   were gold on white before, which is 2.7:1. */
+.dir-section__icon { display: inline-flex; flex-shrink: 0; color: var(--navy); }
+.dir-section__icon-svg { width: 22px; height: 22px; }
+.dir-group__heading,
+.dir-section__body .dir-group__heading {
+  font-size: 0.8125rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: var(--navy);
+  border-bottom: 2px solid currentColor;
+  padding-bottom: 5px;
+}
+
+/* Restaurant types get an icon beside the label (December 2026): the
+   alternating blues alone were too subtle to show where one type ends and
+   the next begins. The icon is navy, like the label; each group after the
+   first also gets more room above it. The alternating blue stays for the
+   other sections, whose groups have no icons yet. */
+.dir-group__heading--icon {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.875rem;
+}
+.dir-group__icon { width: 28px; height: 28px; flex-shrink: 0; }
+.dir-section__body .dir-group:nth-child(even) .dir-group__heading--icon { color: var(--navy); }
+.dir-section__body .dir-group + .dir-group .dir-group__heading--icon { margin-top: var(--sp-4); }
+.dir-group:nth-child(even) .dir-group__heading { color: #3d5f94; }
+

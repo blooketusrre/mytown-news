@@ -109,12 +109,18 @@ for (const c of clusters.filter((x) => x.live)) {
       `${c.slug}: link "${t.text.trim().slice(0, 40)}" would show ${got}, not ${wanted}`);
     checked++;
   }
-  // The wordmark specifically: "My Town" white, "News" the edition color.
+  // The wordmark specifically (December 2026): "MyTown.news" white, with
+  // only the dot in the gold, and the ™ in the white of the name.
   const html = buildEmailHtml(issue, c);
-  assert.ok(/<span style="color:#ffffff;">My Town <span style="color:/i.test(html), `${c.slug}: wordmark not pinned white`);
-  // The ™ sits inside "News", so it is always that word's color, not white.
-  assert.ok(/My Town <span style="color:[^"]+">News<sup[^>]*>&trade;<\/sup><\/span>/.test(html),
-    `${c.slug}: the ™ is not inside "News" — it would take the white of "My Town"`);
+  assert.ok(/<span style="color:#ffffff;">MyTown<span style="color:[^"]+">\.<\/span>news<sup[^>]*>&trade;<\/sup>/i.test(html),
+    `${c.slug}: wordmark is not white "MyTown" + gold dot + "news™"`);
+  // Naked mode (December 2026): exactly one unsubscribe link, as the tag
+  // Buttondown fills in, and no other template syntax left in the body.
+  assert.strictEqual((html.match(/href="\{\{ unsubscribe_url \}\}"/g) || []).length, 1,
+    `${c.slug}: the email must carry exactly one {{ unsubscribe_url }} link`);
+  assert.ok(!/MTN_UNSUBSCRIBE_URL/.test(html), `${c.slug}: the unsubscribe placeholder was not replaced`);
+  assert.strictEqual((html.match(/\{\{|\{%|\{#/g) || []).length, 1,
+    `${c.slug}: template syntax in the email other than the unsubscribe tag — Buttondown would read it as code`);
 }
 /* ── 3. The weather strip: between the stories and the events ────────── */
 {

@@ -1,6 +1,6 @@
 ---
 layout: base.njk
-pageTitle: "My Town News — Local News for Your Town, Every Friday"
+pageTitle: "MyTown.news — Local News for Your Town, Every Friday"
 pageDesc: "Independent local news, built around the events, people and places that make a community. Free, every Friday."
 ---
 
@@ -28,10 +28,10 @@ pageDesc: "Independent local news, built around the events, people and places th
 {# ── Header: the logo, the name and the navigation in one bar ───────────── #}
 <header class="home-header" role="banner">
   <div class="container home-header__inner">
-    <a class="home-brand" href="/" aria-label="My Town News home">
+    <a class="home-brand" href="/" aria-label="MyTown.news home">
       <span class="home-brand__mark">{% inlineMark %}</span>
       <span class="home-brand__text">
-        <span class="home-brand__name">My Town <em>News<sup class="tm" aria-label="trademark">™</sup></em></span>
+        <span class="home-brand__name">{% wordmark %}</span>
         <span class="home-brand__tag">Free &amp; Independent · Every Friday</span>
       </span>
     </a>
@@ -108,7 +108,7 @@ pageDesc: "Independent local news, built around the events, people and places th
 
       <aside class="home-cta" aria-labelledby="cta-heading">
         <svg class="home-cta__icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><circle cx="128" cy="78" r="26"/><circle cx="58" cy="106" r="21"/><circle cx="198" cy="106" r="21"/><path d="M84 206v-26a44 44 0 0 1 88 0v26"/><path d="M22 206v-18a36 36 0 0 1 58-28"/><path d="M234 206v-18a36 36 0 0 0-58-28"/></g></svg>
-        <h2 class="home-cta__title" id="cta-heading">Bring My Town News to your town</h2>
+        <h2 class="home-cta__title" id="cta-heading">Bring MyTown.news to your town</h2>
         <p class="home-cta__text">Interested in a local edition? We&rsquo;re always looking for new communities, local journalists and partners.</p>
         {# The contact section, not a mailto: link. On a computer with no mail
            app set up, a mailto: does nothing at all and the link looks dead

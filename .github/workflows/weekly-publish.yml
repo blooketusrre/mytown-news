@@ -1,4 +1,4 @@
-# My Town News — Weekly Content Pipeline
+# MyTown.news — Weekly Content Pipeline
 # Runs Friday morning Pacific, so issues land at the top of the day.
 #
 # Structure: one job per edition, in parallel.

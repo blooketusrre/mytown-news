@@ -32,7 +32,7 @@ module.exports = {
     clusterName: (data) => data.edition.name,
     // The layout accepts a null issue and renders "first issue coming Friday".
     issue:       (data) => data.issues[data.edition.slug] || null,
-    pageTitle:   (data) => `${data.edition.name} — My Town News`,
+    pageTitle:   (data) => `${data.edition.name} — MyTown.news`,
     pageDesc:    (data) =>
       `Weekly local news for ${nameList(data.edition.neighborhoods)}.`,
   },

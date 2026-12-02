@@ -1,4 +1,4 @@
-# My Town News — Quarterly Directory Refresh
+# MyTown.news — Quarterly Directory Refresh
 #
 # Regenerates the business directory for every live edition and splices it into
 # that edition's most recent issue file. The weekly job carries the directory
@@ -162,6 +162,14 @@ jobs:
             cp -r staging/src/content/. src/content/
           fi
           git status --short src/content/ || true
+
+      # Booking links for any restaurant the refresh added, read from its own
+      # website (December 2026; scripts/find-reservations.js). No model, so
+      # no cost against the API cap. A site that cannot be read is reported
+      # and skipped, never a reason to fail the refresh.
+      - name: Find reservations links
+        continue-on-error: true
+        run: node scripts/find-reservations.js
 
       - name: Build site
         run: npm run build:prod

@@ -1,0 +1,74 @@
+# MyTown.news — Find reservations links
+#
+# Reads each restaurant's own website for its booking page on OpenTable,
+# Resy, Tock, SevenRooms or Yelp Reservations, and saves it to the edition's
+# latest issue so the directory shows the calendar icon (December 2026).
+# See scripts/find-reservations.js.
+#
+# No model and no web search, so nothing is spent against the API cap: one
+# ordinary page request per restaurant, about 400 in all, a few minutes.
+#
+# Run by hand from the Actions tab. The quarterly directory refresh runs the
+# same script for the restaurants it adds.
+
+name: Find Reservations
+
+on:
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: 'One edition slug (leave blank for all)'
+        required: false
+        default: ''
+      dry_run:
+        description: 'Dry run: report what would be added, write nothing'
+        type: boolean
+        default: false
+      recheck:
+        description: 'Also re-read restaurants that already have a link'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# The same group as the weekly publish, so the two never write issue files
+# at the same time.
+concurrency:
+  group: weekly-publish-live
+  cancel-in-progress: false
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+
+      - name: Install
+        run: npm install
+
+      - name: Find booking links
+        env:
+          EDITION: ${{ github.event.inputs.edition }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: node scripts/find-reservations.js ${{ github.event.inputs.recheck == 'true' && '--recheck' || '' }}
+
+      - name: Build site
+        if: github.event.inputs.dry_run != 'true'
+        run: npm run build:prod
+
+      - name: Commit
+        if: github.event.inputs.dry_run != 'true'
+        run: |
+          git config user.name  "mytown-news-bot"
+          git config user.email "bot@mytown.news"
+          git add src/content/
+          git diff --cached --quiet || \
+            git commit -m "chore: add reservations links from restaurant websites"
+          git pull --rebase origin main
+          git push

@@ -75,19 +75,19 @@ PY
 
 ## The share card font
 
-`og-image.svg` sets the wordmark in **Playfair Display Bold** — the same
-family the site masthead loads from Google Fonts, so the share card and the
-site are typographically identical.
+`og-image.svg` sets the wordmark in **Source Serif 4 Bold** (Playfair Display
+until December 2026), the same family the site's headlines load from Google
+Fonts, so the share card and the site are typographically identical. The
+family name is quoted in the SVG: unquoted, "Source Serif 4" is not a valid
+CSS font name (it ends in a number), and every renderer falls back to a
+default serif without saying so.
 
-To regenerate, the font must be visible to fontconfig first:
-
-```bash
-cp PlayfairDisplay-Bold.ttf ~/.fonts/ && fc-cache -f
-```
-
-Then run the snippet above. If Playfair Display is missing, cairosvg falls
-back silently to Georgia or a default serif rather than erroring — so check
-the output rather than assuming it worked.
+`og-image.png` was last made on 1 December 2026 by drawing the SVG in Chrome
+with the font loaded from the `@fontsource/source-serif-4` npm package
+(SIL Open Font License), and taking a 1200×630 screenshot, since that
+package ships web fonts rather than the .ttf cairosvg needs. Either way,
+check the output: a missing font gives a plausible-looking card in the
+wrong face, not an error.
 
 ## After changing the share card
 
