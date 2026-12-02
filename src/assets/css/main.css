@@ -3640,5 +3640,20 @@ hr.divider {
   border-bottom: 2px solid currentColor;
   padding-bottom: 5px;
 }
+
+/* Restaurant types get an icon beside the label (December 2026): the
+   alternating blues alone were too subtle to show where one type ends and
+   the next begins. The icon is navy, like the label; each group after the
+   first also gets more room above it. The alternating blue stays for the
+   other sections, whose groups have no icons yet. */
+.dir-group__heading--icon {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.875rem;
+}
+.dir-group__icon { width: 28px; height: 28px; flex-shrink: 0; }
+.dir-section__body .dir-group:nth-child(even) .dir-group__heading--icon { color: var(--navy); }
+.dir-section__body .dir-group + .dir-group .dir-group__heading--icon { margin-top: var(--sp-4); }
 .dir-group:nth-child(even) .dir-group__heading { color: #3d5f94; }
 

@@ -40,10 +40,11 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addShortcode("weatherIcon", (cond) => weatherSvg(cond));
   // One-colour line icons (December 2026): event kinds, directory sections
   // and the reservations calendar. See lib/line-icons.js.
-  const { lineIconSvg, eventIconKey } = require("./lib/line-icons");
+  const { lineIconSvg, eventIconKey, cuisineIconKey } = require("./lib/line-icons");
   eleventyConfig.addShortcode("lineIcon", (name, cls) =>
     lineIconSvg(name, `class="${cls || "line-icon"}" aria-hidden="true" focusable="false"`));
   eleventyConfig.addFilter("eventIconKey", (ev) => eventIconKey(ev));
+  eleventyConfig.addFilter("cuisineIconKey", (g) => cuisineIconKey(g));
 
   // ── Filters ─────────────────────────────────────────────────────────
   eleventyConfig.addFilter("weekday_short", (iso) => {

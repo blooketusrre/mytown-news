@@ -501,7 +501,7 @@ layout: base.njk
               {% set restGroups = restList | groupBy("cuisineGroup") %}
               {% for groupName, entries in restGroups %}
               <div class="dir-group">
-                {% if groupName %}<h4 class="dir-group__heading">{{ groupName }}</h4>{% endif %}
+                {% if groupName %}<h4 class="dir-group__heading dir-group__heading--icon">{% set cuisineKey = groupName | cuisineIconKey %}{% lineIcon cuisineKey, "dir-group__icon" %}<span>{{ groupName }}</span></h4>{% endif %}
                 <div class="dir-group__entries">
                   {% for e in entries %}
                   <div class="dir-entry">
