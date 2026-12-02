@@ -501,7 +501,7 @@ layout: base.njk
               {% set restGroups = restList | groupBy("cuisineGroup") %}
               {% for groupName, entries in restGroups %}
               <div class="dir-group">
-                {% if groupName %}<h4 class="dir-group__heading dir-group__heading--icon">{% set cuisineKey = groupName | cuisineIconKey %}{% lineIcon cuisineKey, "dir-group__icon" %}<span>{{ groupName }}</span></h4>{% endif %}
+                {% if groupName %}<h4 class="dir-group__heading dir-group__heading--icon">{% set groupKey = groupName | groupIconKey("restaurants") %}{% lineIcon groupKey, "dir-group__icon" %}<span>{{ groupName }}</span></h4>{% endif %}
                 <div class="dir-group__entries">
                   {% for e in entries %}
                   <div class="dir-entry">
@@ -587,7 +587,7 @@ layout: base.njk
               {% set shopGroups = shopList | groupBy("shopGroup") %}
               {% for groupName, entries in shopGroups %}
               <div class="dir-group">
-                {% if groupName %}<h4 class="dir-group__heading">{{ groupName }}</h4>{% endif %}
+                {% if groupName %}<h4 class="dir-group__heading dir-group__heading--icon">{% set groupKey = groupName | groupIconKey("shops") %}{% lineIcon groupKey, "dir-group__icon" %}<span>{{ groupName }}</span></h4>{% endif %}
                 <div class="dir-group__entries">
                   {% for e in entries %}
                   <div class="dir-entry">
@@ -632,7 +632,7 @@ layout: base.njk
               {% set artGroups = artList | groupBy("venueGroup") %}
               {% for groupName, entries in artGroups %}
               <div class="dir-group">
-                {% if groupName %}<h4 class="dir-group__heading">{{ groupName }}</h4>{% endif %}
+                {% if groupName %}<h4 class="dir-group__heading dir-group__heading--icon">{% set groupKey = groupName | groupIconKey("artEntertainment") %}{% lineIcon groupKey, "dir-group__icon" %}<span>{{ groupName }}</span></h4>{% endif %}
                 <div class="dir-group__entries">
                   {% for e in entries %}
                   <div class="dir-entry">
@@ -677,7 +677,7 @@ layout: base.njk
               {% set gymGroups = gymList | groupBy("venueGroup") %}
               {% for groupName, entries in gymGroups %}
               <div class="dir-group">
-                {% if groupName %}<h4 class="dir-group__heading">{{ groupName }}</h4>{% endif %}
+                {% if groupName %}<h4 class="dir-group__heading dir-group__heading--icon">{% set groupKey = groupName | groupIconKey("gymsRecreation") %}{% lineIcon groupKey, "dir-group__icon" %}<span>{{ groupName }}</span></h4>{% endif %}
                 <div class="dir-group__entries">
                   {% for e in entries %}
                   <div class="dir-entry">

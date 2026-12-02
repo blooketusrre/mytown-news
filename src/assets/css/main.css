@@ -3624,11 +3624,9 @@ hr.divider {
    which every platform drew differently and in full colour.
 
    Group labels ("Italian", "Asian", "Bookstores"…): a step larger, in
-   alternating navy and a lighter blue, each with a rule in its own colour
-   across the column, so each break between groups is easy to see. Text,
-   not filled pills, so they cannot be mistaken for the navy neighbourhood
-   badges on each listing. The lighter blue is 6.4:1 on white; the labels
-   were gold on white before, which is 2.7:1. */
+   navy with a navy rule across the column. Text, not filled pills, so they
+   cannot be mistaken for the navy neighbourhood badges on each listing.
+   They were gold on white before, which is 2.7:1. */
 .dir-section__icon { display: inline-flex; flex-shrink: 0; color: var(--navy); }
 .dir-section__icon-svg { width: 22px; height: 22px; }
 .dir-group__heading,
@@ -3641,11 +3639,11 @@ hr.divider {
   padding-bottom: 5px;
 }
 
-/* Restaurant types get an icon beside the label (December 2026): the
-   alternating blues alone were too subtle to show where one type ends and
-   the next begins. The icon is navy, like the label; each group after the
-   first also gets more room above it. The alternating blue stays for the
-   other sections, whose groups have no icons yet. */
+/* Every group gets an icon beside its label (December 2026; restaurant
+   types first, then the shop, arts and recreation groups): the alternating
+   blues alone were too subtle to show where one group ends and the next
+   begins, so they are gone. The icon is navy, like the label; each group
+   after the first also gets more room above it. */
 .dir-group__heading--icon {
   display: flex;
   align-items: center;
@@ -3653,7 +3651,6 @@ hr.divider {
   font-size: 0.875rem;
 }
 .dir-group__icon { width: 28px; height: 28px; flex-shrink: 0; }
-.dir-section__body .dir-group:nth-child(even) .dir-group__heading--icon { color: var(--navy); }
 .dir-section__body .dir-group + .dir-group .dir-group__heading--icon { margin-top: var(--sp-4); }
-.dir-group:nth-child(even) .dir-group__heading { color: #3d5f94; }
+
 
