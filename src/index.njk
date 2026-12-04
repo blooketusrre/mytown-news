@@ -71,7 +71,10 @@ pageDesc: "Independent local news, built around the events, people and places th
       {% endfor %}
     </div>
     <div class="container home-banner__inner">
-      <h1 class="home-banner__title" id="home-banner-title">Your town. Your stories.<br>Your <em>community.</em></h1>
+      {# Each sentence is kept whole (December 2026), so on a phone the line
+         breaks between sentences, "Your town." / "Your stories." / "Your
+         community.", never inside one ("Your town. Your" / "stories."). #}
+      <h1 class="home-banner__title" id="home-banner-title"><span class="home-banner__phrase">Your town.</span> <span class="home-banner__phrase">Your stories.</span><br><span class="home-banner__phrase">Your <em>community.</em></span></h1>
       <p class="home-banner__sub">Independent local news, built around the events, people and places that make a community.</p>
     </div>
     <div class="home-banner__caption">

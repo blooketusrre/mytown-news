@@ -3657,3 +3657,14 @@ hr.divider {
 .dir-section__body .dir-group + .dir-group .dir-group__heading--icon { margin-top: var(--sp-4); }
 .dir-group:nth-child(even) .dir-group__heading { color: #3d5f94; }
 
+/* ══ Homepage headline on phones, December 2026 ════════════════════════════
+   Source Serif 4 is wider than Playfair Display was, so below about 460px
+   "Your town. Your stories." no longer fits on one line, and it broke
+   inside the second sentence: "Your town. Your" / "stories." (seen on the
+   designer's phone, 4 December 2026). Each sentence is now kept whole, so
+   the break falls between them and a phone shows three lines, one sentence
+   each. The smallest size comes down a little so "Your community." fits on
+   one line on a 320px screen. */
+.home-banner__phrase { white-space: nowrap; }
+.home-banner__title { font-size: clamp(2rem, 5vw, 3.9rem); }
+
