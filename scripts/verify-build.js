@@ -951,15 +951,11 @@ try {
     if (!/<a href="\$\{SITE_URL\}\/"[^>]*>MyTown<span[^>]*>\.<\/span>news/.test(gen)) {
       errors.push("the wordmark in the email footer is no longer a link to mytown.news");
     }
-    // Sent in Buttondown's "naked" mode (December 2026), so the email carries
-    // no Buttondown footer: the unsubscribe link is ours, and without it
-    // Buttondown refuses the email. scripts/test-email-links.js checks the
-    // built HTML of every edition for it too.
-    if (!/template: "naked"/.test(gen)) {
-      errors.push("the email is no longer sent in Buttondown's naked mode — its header would repeat the edition above our masthead");
-    }
-    if (!/\{\{ unsubscribe_url \}\}/.test(gen) || !/You can <a href="\$\{UNSUBSCRIBE_MARK\}"/.test(gen)) {
-      errors.push("the email footer has lost its unsubscribe link — required in naked mode, and by law");
+    // Not "naked" (4 December 2026): the Buttondown plan does not include
+    // that template, and Buttondown refused every edition's send until it was
+    // removed. Buttondown's own footer carries the unsubscribe link.
+    if (/template:\s*["']naked["']/.test(gen)) {
+      errors.push("the email asks for Buttondown's naked template, which the current plan refuses — no edition would send");
     }
   }
 

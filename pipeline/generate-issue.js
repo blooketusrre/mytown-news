@@ -1446,9 +1446,9 @@ function buildEmailHtml(issue, cluster) {
 <table width="100%" cellpadding="0" cellspacing="0" style="max-width:960px;width:100%;">
 
   <!-- Above the masthead, one line (December 2026): a right-aligned link
-       for anyone reading a forwarded copy. Buttondown's own header, which
-       repeated the edition name and date above our masthead, is gone: the
-       email is sent in Buttondown's "naked" mode (see sendClusterEmail). -->
+       for anyone reading a forwarded copy. Buttondown's own header still
+       sits above it: removing that needs the "naked" template, which the
+       current Buttondown plan does not include (see sendClusterEmail). -->
   <tr><td class="mtn-pad" align="right" style="padding:0 40px 8px;text-align:right;">
     <a href="${SITE_URL}/subscribe/?edition=${encodeURIComponent(cluster.slug)}" style="font-family:Arial,sans-serif;font-size:12px;font-weight:700;${ul}">Subscribe to the newsletter</a>
   </td></tr>
@@ -1522,18 +1522,13 @@ function buildEmailHtml(issue, cluster) {
        the button, then two lines of small print: heavy for the end of an
        email. Now the gold button alone, then a thin navy bar with the
        wordmark, linked to the home page (from the footer a reader is more
-       likely looking for the paper than for this issue), then the
-       unsubscribe line, small and centred. That line is ours, not
-       Buttondown's, because the email is sent "naked"; Buttondown requires
-       its unsubscribe_url tag in it and fills it in for each subscriber. -->
+       likely looking for the paper than for this issue). Buttondown's own
+       footer, with the unsubscribe link, follows it. -->
   <tr><td style="background:#ffffff;padding:28px 40px 32px;text-align:center;">
     <a href="${issueUrl}" style="display:inline-block;background:${onDark};color:#1a2744;font-family:Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;text-decoration:none;padding:13px 28px;border-radius:2px;">Open the full edition →</a>
   </td></tr>
   <tr><td bgcolor="#1a2744" style="background-color:#1a2744;padding:9px 40px;text-align:center;">
     <a href="${SITE_URL}/" style="font-family:Georgia,'Times New Roman',serif;font-size:13px;font-weight:700;color:#ffffff;text-decoration:none;">MyTown<span style="color:${onDark};">.</span>news<sup style="font-size:7px;line-height:0;vertical-align:super;font-weight:400;">&trade;</sup></a>
-  </td></tr>
-  <tr><td style="padding:14px 40px 4px;text-align:center;">
-    <p style="margin:0;font-family:Arial,sans-serif;font-size:10px;line-height:1.5;color:#6b6560;">You can <a href="${UNSUBSCRIBE_MARK}" style="color:#6b6560;text-decoration:underline;">unsubscribe</a> at any time.</p>
   </td></tr>
 
 </table>
@@ -1546,9 +1541,10 @@ function buildEmailHtml(issue, cluster) {
 
 /* Buttondown reads the body as a template, so "{{", "{%" and "{#" in a
  * story or event would be taken as template code: at best printed wrongly,
- * at worst a send that fails. Neutralise every one, then put back the one
- * tag we mean, the unsubscribe link, which "naked" mode requires
- * (December 2026). */
+ * at worst a send that fails. Neutralise every one (December 2026). The
+ * placeholder swap is for an unsubscribe link of our own, which the email
+ * would need in "naked" mode; with Buttondown's template it has none, and
+ * Buttondown's footer carries the link. */
 const UNSUBSCRIBE_MARK = "MTN_UNSUBSCRIBE_URL";
 function withUnsubscribeTag(html) {
   return String(html)
@@ -1648,11 +1644,14 @@ async function sendClusterEmail(cluster, issue, tagId) {
     console.warn(`  ⚠ ${sendAt.toISOString().replace(".000Z", "Z")} has passed — sending ${cluster.slug} immediately instead.`);
   }
 
-  // template "naked" (December 2026): Buttondown sends our HTML as it is,
-  // with no header or footer of its own. Its header repeated the edition's
-  // name and date above our masthead, and its footer could not be styled.
-  // Our footer carries the unsubscribe link Buttondown requires.
-  const payload = JSON.stringify({ subject, body, filters, template: "naked", ...scheduling });
+  // No "template" field: Buttondown's default template wraps the email,
+  // with its own header and its own footer and unsubscribe link. On
+  // 4 December 2026 the email was sent with template "naked" (no Buttondown
+  // header or footer), and Buttondown refused every edition: "Your current
+  // plan doesn't include the Naked email template." Nothing went out until
+  // it was removed. verify-build checks it stays out; only bring it back
+  // after upgrading the Buttondown plan, and with our own unsubscribe link.
+  const payload = JSON.stringify({ subject, body, filters, ...scheduling });
 
   return new Promise((resolve, reject) => {
     const req = https.request(
