@@ -1,0 +1,866 @@
+{
+  "clusterSlug": "midlothian-red-oak",
+  "clusterName": "Midlothian & Red Oak",
+  "weekOf": "2026-12-04",
+  "topStories": [
+    {
+      "headline": "Phoenix Firm Buys 306-Unit Red Oak Apartment Community in Off-Market Deal",
+      "dek": "Professional Equity Management acquired the townhome-style Emerson at Red Oak complex on December 3 in a transaction brokered by IPA on behalf of local seller CESM Real Estate.",
+      "body": "A Phoenix-based real estate investor has taken ownership of one of Red Oak's largest apartment communities in a deal that closed December 3. Professional Equity Management purchased Emerson at Red Oak, a 306-unit townhome-style complex located roughly 20 miles south of Dallas, from locally based CESM Real Estate. The sale price was not disclosed. The transaction was arranged by Institutional Property Advisors on behalf of the seller.\n\nBuilt in 2023, Emerson at Red Oak is a two-story community featuring a resort-style pool, fitness center, dog park, game room, and business center. Units average 904 square feet and include full-size washers and dryers, stainless-steel appliances, and built-in mudrooms.\n\nThe acquisition reflects continued investor appetite for the southern Dallas–Fort Worth suburbs, where population growth has pushed Red Oak's estimated headcount to roughly 20,400 — up from 14,222 in the 2020 census. No changes in management or day-to-day operations at the property were announced alongside the sale.",
+      "sourceUrl": "https://multifamilyaffordablehousing.com/phoenix-firm-acquires-emerson-at-red-oak-in-metro-dallas/",
+      "sourceName": "Multifamily & Affordable Housing Business",
+      "tags": [
+        "real estate",
+        "Red Oak",
+        "development",
+        "housing"
+      ]
+    },
+    {
+      "headline": "Christmas in Red Oak and Midlothian's Light-Up Parade Both Land This Saturday",
+      "dek": "December 5 brings back-to-back holiday events on opposite ends of the two cities — a free morning festival at Watkins Park in Red Oak and an evening glow parade through downtown Midlothian.",
+      "body": "Red Oak kicks off its holiday season Saturday morning with Christmas in Red Oak, running from 10 a.m. to 1 p.m. at Watkins Park. The city-organized event is free and open to all ages, with Santa photos, live music, holiday crafts, wreath-making, s'mores, hot chocolate, inflatables, and seasonal vendors. Organizers describe it as a gathering designed to bring neighbors and families together outdoors at the start of the holiday stretch.\n\nThat same evening, downtown Midlothian hosts the annual Christmas Glow Light-Up Parade at 6 p.m. The city had kept parade registration open through December 1, inviting groups and floats to participate in this year's glow-themed procession. The parade is part of a broader Merry and Bright: Pop-Up Edition series the City of Midlothian has announced for the full month of December, featuring rotating holiday shopping, dining, and entertainment stops at downtown venues.\n\nThe month's events continue the following weekend with an outdoor screening of Home Alone at Midlothian's Community Park on Friday, December 11, beginning at 6:30 p.m. Full pop-up event schedules are available on the city's website.",
+      "sourceUrl": "https://www.redoaktx.org/422/Christmas-in-Red-Oak",
+      "sourceName": "City of Red Oak",
+      "tags": [
+        "holiday",
+        "events",
+        "Red Oak",
+        "Midlothian",
+        "family"
+      ]
+    },
+    {
+      "headline": "Midlothian's Final Council Meeting of 2026 Moves to 5 p.m. on December 8",
+      "dek": "City Hall has flagged an early start for the sole December council session, with a posted notice that public hearings will not open at the standard 6 p.m. hour.",
+      "body": "Residents planning to attend or speak at December's Midlothian City Council meeting should note an earlier-than-usual start time. The December 8 session at City Hall Council Chambers, 215 N. 8th Street, begins at 5 p.m. — a full hour ahead of the customary 6 p.m. opening. A notice on the city's website states that public hearings will not open at the standard time.\n\nDecember 8 is the only regular council meeting on the books for the month. The city's standing policy cancels the second December meeting due to the holidays, making this the council's final regular gathering of 2026.\n\nCouncil heads into year-end following a heavy autumn agenda that included the November 3 defeat of a five-proposition, $192 million bond package — covering streets, parks, drainage, and a police substation — by margins exceeding 60 percent on each proposition. The Midlothian Mirror reported in mid-November that the council had begun charting a path forward after the full package was rejected by voters. No timeline for a return to the ballot has been confirmed publicly.",
+      "sourceUrl": "https://www.midlothian.tx.us/",
+      "sourceName": "City of Midlothian",
+      "tags": [
+        "city council",
+        "Midlothian",
+        "government",
+        "bond"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Christmas in Red Oak",
+      "startDate": "2026-12-05",
+      "date": "Saturday, December 5",
+      "time": "10:00 AM",
+      "location": "Watkins Park, Red Oak",
+      "description": "The city's free annual holiday celebration runs until 1 p.m. and features Santa photos, live music, wreath-making, crafts, s'mores, hot chocolate, inflatables, and local vendors. Open to all ages.",
+      "sourceUrl": "https://www.redoaktx.org/422/Christmas-in-Red-Oak",
+      "sourceName": "City of Red Oak"
+    },
+    {
+      "title": "Christmas Glow Light-Up Parade",
+      "startDate": "2026-12-05",
+      "date": "Saturday, December 5",
+      "time": "6:00 PM",
+      "location": "Downtown Midlothian",
+      "description": "Midlothian's annual holiday parade steps off at 6 p.m. through downtown under this year's Christmas Glow theme. Spectators are welcome along the route.",
+      "sourceUrl": "https://www.midlothian.tx.us/628/Special-Events",
+      "sourceName": "City of Midlothian"
+    },
+    {
+      "title": "Midlothian City Council Meeting — Early 5 p.m. Start",
+      "startDate": "2026-12-08",
+      "date": "Tuesday, December 8",
+      "time": "5:00 PM",
+      "location": "City Hall Council Chambers, 215 N. 8th St., Midlothian",
+      "description": "The final regular council meeting of 2026 begins one hour earlier than usual. The city notes that public hearings will not open at the standard 6 p.m. time.",
+      "sourceUrl": "https://www.midlothian.tx.us/",
+      "sourceName": "City of Midlothian"
+    },
+    {
+      "title": "Red Oak Library StoryTime & LEGO Robotics",
+      "startDate": "2026-12-08",
+      "date": "Tuesday, December 8",
+      "time": "",
+      "location": "Red Oak Public Library, Red Oak",
+      "description": "The Red Oak Public Library hosts its regular Tuesday StoryTime and LEGO Robotics sessions on December 8. Check the city website for exact times.",
+      "sourceUrl": "https://www.redoaktx.org/",
+      "sourceName": "City of Red Oak"
+    },
+    {
+      "title": "Merry Movie Night — Home Alone",
+      "startDate": "2026-12-11",
+      "date": "Friday, December 11",
+      "time": "6:30 PM",
+      "location": "Community Park, Midlothian",
+      "description": "The City of Midlothian hosts a free outdoor screening of Home Alone as part of the 2026 Merry and Bright holiday series. Bring chairs and blankets for the evening show.",
+      "sourceUrl": "https://www.midlothian.tx.us/",
+      "sourceName": "City of Midlothian"
+    },
+    {
+      "title": "Merry & Bright: Pop-Up Edition — Downtown Midlothian",
+      "startDate": "2026-12-05",
+      "date": "Through December",
+      "time": "Various times",
+      "location": "Downtown Midlothian",
+      "description": "A rotating series of festive pop-up shopping, dining, and entertainment events runs throughout December in downtown Midlothian. The full schedule is posted on the city's website.",
+      "sourceUrl": "https://www.midlothian.tx.us/",
+      "sourceName": "City of Midlothian"
+    }
+  ],
+  "moreNews": [
+    {
+      "headline": "Red Oak Industrial Development Corporation Holds Special Called Meeting",
+      "body": "The City of Red Oak Industrial Development Corporation convened a Special Called Meeting on Thursday, December 3, according to the city's official calendar. Specific agenda items were not detailed in publicly available postings. The IDC is the city body responsible for attracting and retaining business investment in Red Oak.",
+      "sourceUrl": "https://www.redoaktx.org/",
+      "sourceName": "City of Red Oak",
+      "tags": [
+        "Red Oak",
+        "economic development",
+        "government"
+      ]
+    },
+    {
+      "headline": "Red Oak ISD Named CTE District of Distinction for Second Consecutive Year",
+      "body": "Red Oak Independent School District has been designated a CTE District of Distinction by the Career and Technical Association of Texas — a recognition the district also earned in 2025. The honor is awarded to Texas school districts that demonstrate exemplary leadership, innovation, and commitment to student success through Career and Technical Education programs. The announcement appeared on the district's website this fall.",
+      "sourceUrl": "https://www.redoakisd.org/",
+      "sourceName": "Red Oak Independent School District",
+      "tags": [
+        "education",
+        "Red Oak ISD",
+        "CTE"
+      ]
+    },
+    {
+      "headline": "Midlothian's New Five-Year Utility Plan Set to Launch January 1",
+      "body": "A new five-year utility plan for the City of Midlothian is scheduled to take effect on January 1, 2027, according to the Midlothian Mirror's current front page. Full details of the plan were behind the Mirror's subscription wall; residents with questions can contact Midlothian City Hall at (972) 775-3481.",
+      "sourceUrl": "https://www.midlothianmirror.com/",
+      "sourceName": "Midlothian Mirror",
+      "tags": [
+        "utilities",
+        "Midlothian",
+        "infrastructure"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phoenix Firm Acquires Emerson at Red Oak in Metro Dallas",
+      "url": "https://multifamilyaffordablehousing.com/phoenix-firm-acquires-emerson-at-red-oak-in-metro-dallas/",
+      "publication": "Multifamily & Affordable Housing Business"
+    },
+    {
+      "title": "Christmas in Red Oak — December 5, 2026",
+      "url": "https://www.redoaktx.org/422/Christmas-in-Red-Oak",
+      "publication": "City of Red Oak"
+    },
+    {
+      "title": "Special Events — City of Midlothian Parks & Recreation",
+      "url": "https://www.midlothian.tx.us/628/Special-Events",
+      "publication": "City of Midlothian"
+    },
+    {
+      "title": "City of Midlothian Official Website",
+      "url": "https://www.midlothian.tx.us/",
+      "publication": "City of Midlothian"
+    },
+    {
+      "title": "City of Red Oak Official Website",
+      "url": "https://www.redoaktx.org/",
+      "publication": "City of Red Oak"
+    },
+    {
+      "title": "Red Oak Independent School District",
+      "url": "https://www.redoakisd.org/",
+      "publication": "Red Oak Independent School District"
+    },
+    {
+      "title": "Midlothian Mirror",
+      "url": "https://www.midlothianmirror.com/",
+      "publication": "Midlothian Mirror"
+    },
+    {
+      "title": "Midlothian voters reject $192 million bond proposal",
+      "url": "https://www.nbcdfw.com/news/politics/lone-star-politics/midlothian-asks-voters-to-consider-192m-bond-proposals-in-nov/4091701/",
+      "publication": "NBC DFW"
+    },
+    {
+      "title": "Texas Voters Reject Billions in New Property Taxes, Bond Debt",
+      "url": "https://texasscorecard.com/decisiontexas/texas-voters-reject-billions-in-new-property-taxes-bond-debt/",
+      "publication": "Texas Scorecard"
+    }
+  ],
+  "directory": {
+    "restaurants": [
+      {
+        "name": "The Porch Pour",
+        "cuisineGroup": "Seafood & American",
+        "type": "Farm-to-table restaurant & bar",
+        "description": "Farm-to-table American fare, craft cocktails, Texas beers, and fine wine served in a restored 1893 Victorian house on Founders Row.",
+        "address": "319 E Avenue G, Midlothian, TX 76065",
+        "phone": "(469) 672-6528",
+        "website": "https://theporchpour.com",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Wilson's Seafood & Grill",
+        "cuisineGroup": "Seafood & American",
+        "type": "Cajun/Creole seafood restaurant",
+        "description": "Cajun-influenced fresh seafood and Southern sides served inside a beautifully restored historic church building on Founders Row.",
+        "address": "322 E Avenue F, Midlothian, TX 76065",
+        "phone": "(469) 672-6133",
+        "website": "https://wilsonsseafood.com",
+        "neighborhood": "Midlothian",
+        "notable": "",
+        "reservations": "https://www.opentable.com/restref/client/"
+      },
+      {
+        "name": "Bearded Ax Brewery",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Craft brewery & gathering hall",
+        "description": "Family-owned craft brewery and full-service restaurant brewing beer on-site in the heart of downtown Midlothian, with a dog-friendly patio.",
+        "address": "301 W Main St, Ste 126, Midlothian, TX 76065",
+        "phone": "(972) 535-6960",
+        "website": "https://beardedaxbrewery.com",
+        "neighborhood": "Midlothian",
+        "notable": "New"
+      },
+      {
+        "name": "Twisted Sisters Tap House",
+        "cuisineGroup": "Pizza & Sandwiches",
+        "type": "Craft beer bar & brick-oven pizza",
+        "description": "Family-owned tap house specializing in artisan brick-oven pizzas and 30-plus rotating American craft beers in downtown Midlothian.",
+        "address": "138 N 8th St, Midlothian, TX 76065",
+        "phone": "(469) 672-6124",
+        "website": "https://twistedsisterstap.com",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Penn To Paper",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "Brunch & American bistro",
+        "description": "Popular brunch and all-day American bistro known for a covered patio with TVs and a standout beef brisket and bourbon selection.",
+        "address": "Midlothian, TX 76065",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Villa Italiana",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Family-owned Italian restaurant & pizzeria",
+        "description": "Long-standing family-owned Italian restaurant serving classic pasta, pizza, and Italian entrées in downtown Midlothian.",
+        "address": "202 W Main St, Midlothian, TX 76065",
+        "phone": "(972) 775-3892",
+        "website": "https://midlothianitalian.com",
+        "neighborhood": "Midlothian",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Mo and Hari's Neighborhood Bistro",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Neighborhood bistro",
+        "description": "Intimate neighborhood bistro off US-287 offering Italian-influenced American dishes and a rotating menu in a relaxed setting.",
+        "address": "Midlothian, TX 76065",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Ale's Kitchen",
+        "cuisineGroup": "Seafood & American",
+        "type": "American comfort food restaurant",
+        "description": "Contemporary comfort-food kitchen known for consistently well-executed homestyle American dishes and a welcoming atmosphere.",
+        "address": "Midlothian, TX 76065",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Mi Casa Mexican Cuisine",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Family-owned Mexican restaurant",
+        "description": "Family-owned Tex-Mex spot in downtown Midlothian serving authentic enchiladas, fajitas, and fresh guacamole at everyday prices.",
+        "address": "300 N 8th St, Ste 104, Midlothian, TX 76065",
+        "phone": "(214) 817-8072",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "It's Nacho Average Bar & Grill",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Bar & grill",
+        "description": "Casual bar and grill in Midlothian offering Tex-Mex plates, loaded nachos, and late-night service.",
+        "address": "Midlothian, TX 76065",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Eggsquisite Cafe",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "Breakfast & brunch café",
+        "description": "A highly rated all-day breakfast and brunch café drawing fans from across the Midlothian area for creative egg-forward dishes.",
+        "address": "Midlothian, TX 76065",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "HideOut Burgers",
+        "cuisineGroup": "Pizza & Sandwiches",
+        "type": "Burger joint",
+        "description": "Locally owned quick-service burger shop known for fresh-cut fries, house-made patties, and personable owners.",
+        "address": "100 N 8th St, Midlothian, TX 76065",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Fire-Spice Chicken & Cocktails",
+        "cuisineGroup": "Seafood & American",
+        "type": "Chicken & cocktail bar",
+        "description": "Trendy chicken-forward restaurant and cocktail bar that has quickly become one of Midlothian's most-talked-about new spots.",
+        "address": "Midlothian, TX 76065",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": "New"
+      },
+      {
+        "name": "Blue Mint Thai & Asian Cuisine",
+        "cuisineGroup": "Asian",
+        "type": "Thai & Asian restaurant",
+        "description": "Thai and pan-Asian restaurant in Midlothian serving traditional curries, noodle dishes, and stir-fries.",
+        "address": "Midlothian, TX 76065",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Veracruz Cafe",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Mexican café",
+        "description": "Casual Midlothian Mexican café known for fresh al pastor tacos, house salsas, and an approachable everyday menu.",
+        "address": "151 Walton Way, Ste 110, Midlothian, TX 76065",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Presto Continuous Italian",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian restaurant",
+        "description": "New Italian restaurant in Red Oak earning early praise for a thoughtfully designed interior and owner-driven passion for the cuisine.",
+        "address": "Red Oak, TX 75154",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Red Oak",
+        "notable": "New"
+      },
+      {
+        "name": "Zucchs",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian comfort restaurant",
+        "description": "Red Oak favorite known for fried zucchini, fresh-baked bread, and a lively atmosphere with live music on weekends.",
+        "address": "Red Oak, TX 75154",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Red Oak",
+        "notable": ""
+      },
+      {
+        "name": "Te'Jun The Texas Cajun",
+        "cuisineGroup": "Seafood & American",
+        "type": "Cajun seafood restaurant",
+        "description": "Red Oak Cajun boil house serving shrimp, crawfish, crab, fried alligator, and a well-regarded chicken Po'Boy.",
+        "address": "Red Oak, TX 75154",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Red Oak",
+        "notable": ""
+      },
+      {
+        "name": "The Lonestar Burger Bar",
+        "cuisineGroup": "Pizza & Sandwiches",
+        "type": "Burger bar",
+        "description": "Well-liked Red Oak burger bar with an extensive menu, beer and wine service, and a loyal neighborhood following.",
+        "address": "Red Oak, TX 75154",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Red Oak",
+        "notable": ""
+      },
+      {
+        "name": "Hugo's Mexican Grill and Cantina",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Mexican grill & cantina",
+        "description": "Lively Red Oak cantina earning consistent praise for bold, flavorful Mexican food, attentive service, and a festive atmosphere.",
+        "address": "Red Oak, TX 75154",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Red Oak",
+        "notable": ""
+      },
+      {
+        "name": "Fujiya Ramen Sushi Bar",
+        "cuisineGroup": "Asian",
+        "type": "Ramen & sushi bar",
+        "description": "Japanese ramen and sushi bar in Red Oak with a small cocktail bar and a relaxed sit-down atmosphere.",
+        "address": "Red Oak, TX 75154",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Red Oak",
+        "notable": ""
+      },
+      {
+        "name": "Best Thing Flopping",
+        "cuisineGroup": "Seafood & American",
+        "type": "Southern fried catfish restaurant",
+        "description": "Red Oak institution celebrated for superbly seasoned, flaky fried catfish that draws diners from across Ellis County.",
+        "address": "Red Oak, TX 75154",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Red Oak",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Pho Nhu Y Vietnamese Kitchen",
+        "cuisineGroup": "Asian",
+        "type": "Vietnamese restaurant",
+        "description": "Highly rated Vietnamese kitchen in Red Oak known for exceptional pho, smoked bánh mì, and standout service.",
+        "address": "Red Oak, TX 75154",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Red Oak",
+        "notable": ""
+      },
+      {
+        "name": "Wicked Good Chicken",
+        "cuisineGroup": "Seafood & American",
+        "type": "Chicken restaurant",
+        "description": "Fast-growing Red Oak chicken spot gaining a buzz for bold seasoning and a menu that keeps regulars coming back.",
+        "address": "Red Oak, TX 75154",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Red Oak",
+        "notable": ""
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Courtyard by Marriott Dallas Midlothian at Midlothian Conference Center",
+        "type": "Full-service hotel",
+        "description": "Three-star Marriott property adjacent to the Midlothian Conference Center, offering 102 rooms, an outdoor pool, restaurant, full bar, and fitness center.",
+        "address": "3 Community Circle Dr, Midlothian, TX 76065",
+        "phone": "(469) 672-8760",
+        "website": "https://www.marriott.com/en-us/hotels/dalcd-courtyard-dallas-midlothian-at-midlothian-conference-center/overview/",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Americas Best Value Inn Midlothian Cedar Hill",
+        "type": "Budget motel",
+        "description": "Budget-friendly 40-room motel on US-67 offering free Wi-Fi, complimentary continental breakfast, outdoor pool, and fitness center.",
+        "address": "220 N Highway 67, Midlothian, TX 76065",
+        "phone": "(972) 775-1891",
+        "website": "https://www.sonesta.com/americas-best-value-inn/tx/midlothian/americas-best-value-inn-midlothian-cedar-hill",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "La Quinta Inn & Suites by Wyndham Red Oak TX IH-35E",
+        "type": "Mid-scale hotel",
+        "description": "Contemporary three-star highway hotel with 85 rooms, outdoor pool, hot tub, fitness center, and complimentary breakfast, built in 2020.",
+        "address": "508 N I-35E, Red Oak, TX 75154",
+        "phone": "(469) 820-9800",
+        "website": "https://www.wyndhamhotels.com/laquinta/red-oak-texas/la-quinta-inn-and-suites-red-oak-tx-ih-35e/overview",
+        "neighborhood": "Red Oak",
+        "notable": "New"
+      },
+      {
+        "name": "Comfort Inn & Suites Red Oak – Dallas Area",
+        "type": "Mid-scale hotel",
+        "description": "Newly renovated 97-room hotel off I-35E offering free hot breakfast, free Wi-Fi, outdoor pool, and fitness room.",
+        "address": "404 North I-35 East, Red Oak, TX 75154",
+        "phone": "(972) 617-7797",
+        "website": "https://www.choicehotels.com/texas/red-oak/comfort-inn-hotels/tx950",
+        "neighborhood": "Red Oak",
+        "notable": ""
+      },
+      {
+        "name": "Motel 6 Red Oak, TX – Dallas",
+        "type": "Economy motel",
+        "description": "Economy motel on I-35 South offering straightforward rooms with free Wi-Fi and 24-hour front desk service.",
+        "address": "202 S Interstate 35 Service Rd, Red Oak, TX 75154",
+        "phone": "",
+        "website": "https://www.motel6.com",
+        "neighborhood": "Red Oak",
+        "notable": ""
+      }
+    ],
+    "shops": [
+      {
+        "name": "Pistols & Pearls",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Women's boutique",
+        "description": "Midlothian women's boutique carrying clothing, accessories, and gifts with a Western-influenced aesthetic.",
+        "address": "Midlothian, TX 76065",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Gemini Moon Boutique",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Women's clothing boutique",
+        "description": "Independently owned boutique in Midlothian offering trendy women's clothing curated by a hands-on owner.",
+        "address": "Midlothian, TX 76065",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Games Unplugged",
+        "shopGroup": "Art Supplies & Hobby",
+        "type": "Board game & hobby shop",
+        "description": "Well-organized Midlothian hobby shop stocking board games, tabletop games, and card games, with knowledgeable staff.",
+        "address": "Midlothian, TX 76065",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "The Outlet Thrift Store",
+        "shopGroup": "Home & Gifts",
+        "type": "Thrift store",
+        "description": "Highly regarded Midlothian thrift store stocking clothing, home décor, and collectibles at bargain prices.",
+        "address": "Midlothian, TX 76065",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Heaven's Attic",
+        "shopGroup": "Home & Gifts",
+        "type": "Upscale resale shop",
+        "description": "Midlothian upscale resale shop offering quality secondhand furniture, décor, and gifts where proceeds support a charitable mission.",
+        "address": "Midlothian, TX 76065",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "The Flower Shoppe By Jane",
+        "shopGroup": "Home & Gifts",
+        "type": "Florist & gift shop",
+        "description": "Local Midlothian florist carrying fresh arrangements alongside gift items and home décor.",
+        "address": "Midlothian, TX 76065",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Relic + Root",
+        "shopGroup": "Home & Gifts",
+        "type": "Antiques & home goods shop",
+        "description": "Midlothian shop blending antiques, vintage finds, and curated home goods in a browsable retail setting.",
+        "address": "Midlothian, TX 76065",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Tina's Southern Charm",
+        "shopGroup": "Home & Gifts",
+        "type": "Gift & décor boutique",
+        "description": "Ovilla-based Southern-themed gift and home décor boutique offering a curated selection of gifts and keepsakes.",
+        "address": "Ovilla, TX",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Ovilla",
+        "notable": ""
+      },
+      {
+        "name": "Ross Dress for Less",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Off-price department store",
+        "description": "National off-price retailer at Midlothian Towne Crossing offering discounted clothing, home goods, and accessories.",
+        "address": "2000 FM 663, Midlothian, TX 76065",
+        "phone": "(972) 775-5629",
+        "website": "https://www.rossstores.com",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Tom Thumb",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Full-service grocery store",
+        "description": "New 59,000-square-foot Tom Thumb supermarket at FM 1387 featuring a full deli, bakery, pharmacy with drive-thru, and an in-store Starbucks.",
+        "address": "FM 1387 & N Walnut Grove Rd, Midlothian, TX 76065",
+        "phone": "",
+        "website": "https://www.tomthumb.com",
+        "neighborhood": "Midlothian",
+        "notable": "New"
+      },
+      {
+        "name": "Walmart Supercenter",
+        "shopGroup": "Other",
+        "type": "Supercenter",
+        "description": "Full-service Walmart Supercenter on US-67 offering groceries, electronics, pharmacy, vision center, and garden center.",
+        "address": "400 N Highway 67, Midlothian, TX 76065",
+        "phone": "(972) 775-6755",
+        "website": "https://www.walmart.com/store/4279-midlothian-tx",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      }
+    ],
+    "artEntertainment": [
+      {
+        "name": "B&B Theatres Red Oak 12",
+        "venueGroup": "Cinema",
+        "type": "Luxury cinema & entertainment complex",
+        "description": "Twelve-screen luxury entertainment complex opened 2024 featuring 4DX, ScreenX, Grand Screen, B-Roll Bowling, the Outtakes Arcade, and outdoor pickleball courts.",
+        "address": "615 N Interstate 35 E Rd, Red Oak, TX 75154",
+        "phone": "(469) 373-7473",
+        "website": "https://www.bbtheatres.com/our-theatres/g01w1-bandb-red-oak-12/",
+        "neighborhood": "Red Oak",
+        "notable": "New"
+      },
+      {
+        "name": "Midlothian Conference Center",
+        "venueGroup": "Theater & Comedy",
+        "type": "Conference & event center",
+        "description": "City-owned 39,000-square-foot event facility accommodating groups from a handful to over 1,000, hosting civic luncheons, corporate events, and community gatherings.",
+        "address": "1 Community Circle Dr, Midlothian, TX 76065",
+        "phone": "(972) 775-7125",
+        "website": "https://www.midlothiancenter.com",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "The Oasis Bar and Grill",
+        "venueGroup": "Music Venues",
+        "type": "Bar & live music venue",
+        "description": "Cozy Midlothian bar with pool tables, a small dance floor, and a rotating calendar of live music performances throughout the year.",
+        "address": "Midlothian, TX 76065",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Union 28 Taphouse",
+        "venueGroup": "Music Venues",
+        "type": "Bar & music venue",
+        "description": "Late-night taphouse and music venue on Highlander Avenue hosting live performances and offering American bar food.",
+        "address": "651 Highlander Ave, Midlothian, TX 76065",
+        "phone": "(972) 928-6466",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Red Oak Opry",
+        "venueGroup": "Music Venues",
+        "type": "Classic country & gospel music show",
+        "description": "Monthly classic country and gospel music show held the second Saturday of each month at Lone Star Cowboy Church, bringing Ellis County together since 2008.",
+        "address": "1011 E Ovilla Rd, Red Oak, TX 75154",
+        "phone": "",
+        "website": "https://www.redoakopry.com",
+        "neighborhood": "Red Oak",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Galaxy Drive-In Theatre",
+        "venueGroup": "Cinema",
+        "type": "Drive-in movie theater",
+        "description": "Beloved Ellis County drive-in theater in nearby Ennis offering double features under the stars, a childhood staple for area families.",
+        "address": "Ennis, TX 75119",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Red Oak",
+        "notable": "Landmark"
+      }
+    ],
+    "gymsRecreation": [
+      {
+        "name": "Main Street Gym",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service gym",
+        "description": "State-of-the-art facility on E. Main Street offering personal training, unlimited fitness classes (spinning, yoga, kickboxing, Zumba), childcare, and massage therapy.",
+        "address": "1000 E Main St, Ste 205, Midlothian, TX 76065",
+        "phone": "(972) 544-4205",
+        "website": "",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Anytime Fitness",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "24-hour gym",
+        "description": "Twenty-four-hour access gym on FM 663 offering strength and cardio equipment, personalized fitness plans, and global network access.",
+        "address": "2410 FM 663, Ste 700, Midlothian, TX 76065",
+        "phone": "(945) 345-5855",
+        "website": "https://www.anytimefitness.com/locations/midlothian-texas-1293",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Crescent Yoga Studio & Eco-Boutique",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Yoga studio & eco-boutique",
+        "description": "Downtown Midlothian yoga studio open since 2010 offering a full class schedule of hatha, vinyasa, and heated yoga, plus Reiki, FAR infrared sauna, and an eco-friendly boutique.",
+        "address": "306 W Avenue F, Midlothian, TX 76065",
+        "phone": "(972) 971-9286",
+        "website": "https://crescentyogastudio.com",
+        "neighborhood": "Midlothian",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Club Pilates Midlothian South",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Reformer Pilates studio",
+        "description": "Boutique reformer Pilates studio in south Midlothian offering fusion classes for all ages and fitness levels using state-of-the-art equipment.",
+        "address": "320 Harvest Hill Dr, Ste 240, Midlothian, TX 76065",
+        "phone": "(469) 672-6154",
+        "website": "https://www.clubpilates.com/midlothiansouth",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "F45 Training Midlothian",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Functional group fitness studio",
+        "description": "Coach-led 45-minute group fitness studio combining strength, cardio, and functional training in a structured daily-changing class format, opened 2025.",
+        "address": "550 Hawkins Run Rd, Ste 400, Midlothian, TX 76065",
+        "phone": "(817) 928-3140",
+        "website": "https://f45training.com/studio/midlothiantx/",
+        "neighborhood": "Midlothian",
+        "notable": "New"
+      },
+      {
+        "name": "CrossFit Midlothian",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "CrossFit gym",
+        "description": "Community-driven CrossFit affiliate on FM 663 known for experienced coaching and a tight-knit membership that doubles as family.",
+        "address": "3271 FM 663, Ste C, Midlothian, TX 76065",
+        "phone": "(469) 214-6682",
+        "website": "https://www.crossfitmidlothian.com",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "HOTWORX Midlothian",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Infrared fitness studio",
+        "description": "Twenty-four-hour infrared fitness studio offering virtually instructed hot yoga, Pilates, cycling, and HIIT workouts in private heated sessions.",
+        "address": "Midlothian, TX 76065",
+        "phone": "",
+        "website": "https://www.hotworx.net",
+        "neighborhood": "Midlothian",
+        "notable": ""
+      },
+      {
+        "name": "Anytime Fitness Red Oak",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "24-hour gym",
+        "description": "Twenty-four-hour gym in Red Oak praised for a consistently clean facility and a welcoming atmosphere for members.",
+        "address": "Red Oak, TX 75154",
+        "phone": "",
+        "website": "https://www.anytimefitness.com",
+        "neighborhood": "Red Oak",
+        "notable": ""
+      },
+      {
+        "name": "Red Oak Base/Softball Complex – Mutz Park",
+        "venueGroup": "Sports & Courts",
+        "type": "Multi-field sports complex",
+        "description": "Municipal baseball and softball complex in Red Oak hosting youth tournaments and recreational leagues throughout the year.",
+        "address": "Mutz Park, Red Oak, TX 75154",
+        "phone": "",
+        "website": "https://www.redoaktx.org",
+        "neighborhood": "Red Oak",
+        "notable": ""
+      }
+    ]
+  },
+  "weather": {
+    "issuedOn": "2026-12-04",
+    "source": "National Weather Service",
+    "days": [
+      {
+        "date": "2026-12-04",
+        "high": 77,
+        "low": 60,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-05",
+        "high": 77,
+        "low": 59,
+        "summary": "Rain Showers",
+        "condition": "rain",
+        "precip": 79
+      },
+      {
+        "date": "2026-12-06",
+        "high": 68,
+        "low": 42,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 5
+      },
+      {
+        "date": "2026-12-07",
+        "high": 53,
+        "low": 35,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-08",
+        "high": 52,
+        "low": 37,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-09",
+        "high": 52,
+        "low": 33,
+        "summary": "Slight Chance Rain Showers then Partly Sunny",
+        "condition": "rain",
+        "precip": 16
+      },
+      {
+        "date": "2026-12-10",
+        "high": 57,
+        "low": 32,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      }
+    ]
+  }
+}

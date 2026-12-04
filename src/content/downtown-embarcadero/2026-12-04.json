@@ -1,0 +1,938 @@
+{
+  "clusterSlug": "downtown-embarcadero",
+  "clusterName": "Downtown & Embarcadero",
+  "weekOf": "2026-12-04",
+  "topStories": [
+    {
+      "headline": "Let's Glow SF Returns for Its Sixth Year, Lighting Up the Financial District and Embarcadero",
+      "dek": "The nation's largest free holiday projection arts festival kicked off Thursday night at the Ferry Building and runs through December 13.",
+      "body": "Downtown San Francisco's biggest holiday tradition is back. Let's Glow SF, presented by the Downtown SF Partnership — the community benefit district covering 43 blocks across the Financial District and Jackson Square Historic District — launched its sixth annual run on the evening of December 4 with a Countdown to Glow ceremony at Harry Bridges Plaza in front of the Ferry Building. The opening-night celebration ran from 6 to 7 p.m., followed by the first full projection show from 7 to 10 p.m.\n\nFrom December 5 through 13, animated light shows run nightly from 5:30 to 10 p.m. across a circuit of downtown landmarks. This year's projection sites include the Ferry Building on the Embarcadero, 101 California Street and the Pacific Exchange building at 301 Pine Street in the Financial District, the Hobart Building at 582 Market Street, and Yerba Buena Lane at Market. Works by 19 international artists and studios are featured across the ten-night run.\n\nAll shows are free and open to all ages. The Ferry Building, best viewed from Harry Bridges Plaza, is the visual centerpiece of the festival. Detailed maps and show times are available at the Downtown SF Partnership website.",
+      "sourceUrl": "https://downtownsf.org/",
+      "sourceName": "Downtown SF Partnership",
+      "tags": [
+        "Let's Glow SF",
+        "Financial District",
+        "Embarcadero",
+        "Jackson Square",
+        "holiday",
+        "free events"
+      ]
+    },
+    {
+      "headline": "Mayor Lurie Softens Downtown Construction Ban to Keep Holiday Shopping Unobstructed",
+      "dek": "San Francisco has revised its annual holiday construction moratorium, letting minor work and already-underway projects continue through year-end in Union Square and the Financial District.",
+      "body": "Mayor Daniel Lurie has adjusted San Francisco's longstanding holiday construction moratorium, allowing minor work — including installation of seasonal decorations — to proceed in Union Square, while permitting construction projects already underway to continue through the end of December elsewhere in the downtown core. The updated policy covers Union Square, Yerba Buena, and the Financial District.\n\nThe move is designed to let the city keep building during its busiest shopping weeks without erecting the barricades and noise that have historically driven away holiday foot traffic. The first real test of the revised policy is whether work crews and holiday crowds can share the sidewalks around Union Square's shopping streets without disrupting the season.\n\nThe change was discussed by the Mayor's office and PermitSF and reported by The San Francisco Standard. Observers are watching to see whether the adjustment holds through December, as Union Square hosts its largest slate of holiday programming in years, including the return of a real Christmas tree for the first time since 2010 and the new Winter Walk market on Maiden Lane.",
+      "sourceUrl": "https://newzino.com/story/san-francisco-sf-ends-its-war-on-christmas-decorations-202734",
+      "sourceName": "Newzino / SF Standard",
+      "tags": [
+        "Mayor Lurie",
+        "construction",
+        "Union Square",
+        "Financial District",
+        "policy"
+      ]
+    },
+    {
+      "headline": "Union Square's Winter Walk Opens Tuesday with a European-Style Market on Maiden Lane",
+      "dek": "Two blocks of Maiden Lane close to cars starting December 9, turning the historic alley into a pedestrian holiday market running daily through December 27.",
+      "body": "Winter Walk, presented by JPMorganChase with support from SF Travel and the Union Square Alliance, returns to Maiden Lane on Tuesday, December 9, reimagined this year as a European-style holiday market. Two blocks of the historic lane will be closed to vehicles and covered with turf, creating a walkable corridor of independent vendors, food and drink, live performances, and visits from Santa.\n\nThe market runs Monday through Wednesday from 11 a.m. to 7 p.m. and Thursday through Sunday from 11 a.m. to 8 p.m., staying open through Sunday, December 27 — closed on Christmas Day. Admission is free. The Patchwork Show, an independent-maker marketplace, is operating inside the market alongside other local vendors.\n\nWinter Walk is one piece of a broader holiday activation at Union Square this season. The square's real 60-foot white fir Christmas tree — the first live tree since 2010 — is already lit, and a 25-foot Chanukah menorah at the plaza is being lit each night December 4 through 11. Ice skating, the Macy's holiday windows, and the SF SPCA animal display round out the season through the end of December.",
+      "sourceUrl": "https://visitunionsquaresf.com/winter-walk",
+      "sourceName": "Visit Union Square SF",
+      "tags": [
+        "Winter Walk",
+        "Union Square",
+        "holiday market",
+        "Maiden Lane",
+        "JPMorganChase"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Let's Glow SF 2026 — Nightly Projection Shows",
+      "startDate": "2026-12-05",
+      "date": "Through December 13",
+      "time": "5:30 PM – 10:00 PM",
+      "location": "Ferry Building, 101 California St., 301 Pine St. & other Financial District landmarks",
+      "description": "Free nightly animated light projections on downtown buildings by 19 international artists. Opening night was December 4; nightly shows continue through December 13.",
+      "sourceUrl": "https://downtownsf.org/",
+      "sourceName": "Downtown SF Partnership"
+    },
+    {
+      "title": "Chanukah Menorah Nightly Lighting — Union Square",
+      "startDate": "2026-12-04",
+      "date": "Through December 11",
+      "time": "Various times",
+      "location": "Union Square, Geary & Powell Streets",
+      "description": "San Francisco's annual 25-foot Chanukah menorah at Union Square is lit each night of Hanukkah, December 4 through 11, 2026.",
+      "sourceUrl": "https://tripswithtykes.com/christmas-in-san-francisco/",
+      "sourceName": "Trips with Tykes"
+    },
+    {
+      "title": "Head West Final Marketplace of 2026 at the Ferry Building",
+      "startDate": "2026-12-06",
+      "date": "Sunday, December 6",
+      "time": "11:00 AM – 5:00 PM",
+      "location": "San Francisco Ferry Building, 1 Ferry Building, Embarcadero",
+      "description": "The last Head West marketplace of the year at the Ferry Building, featuring independent makers and designers. Free admission.",
+      "sourceUrl": "https://www.ferrybuildingmarketplace.com/events/",
+      "sourceName": "Ferry Building Marketplace"
+    },
+    {
+      "title": "Winter Walk — European-Style Holiday Market on Maiden Lane",
+      "startDate": "2026-12-09",
+      "date": "December 9 – 27",
+      "time": "11:00 AM – 7:00 PM (Mon–Wed); 11:00 AM – 8:00 PM (Thu–Sun)",
+      "location": "Maiden Lane, Union Square",
+      "description": "Two blocks of Maiden Lane close to traffic for a pedestrian holiday market with independent vendors, food, live performances, and Santa visits. Presented by JPMorganChase and the Union Square Alliance; closed Christmas Day.",
+      "sourceUrl": "https://visitunionsquaresf.com/winter-walk",
+      "sourceName": "Visit Union Square SF"
+    },
+    {
+      "title": "Pop-Ups on the Plaza: Black Holiday Market at the Ferry Building",
+      "startDate": "2026-12-12",
+      "date": "Saturday, December 12",
+      "time": "11:00 AM – 5:00 PM",
+      "location": "Ferry Building South Arcade, 1 Ferry Building, Embarcadero",
+      "description": "Foodwise and In the Black partner to transform the Ferry Building's south arcade into a holiday market featuring Bay Area Black-owned food makers and designers.",
+      "sourceUrl": "https://dothebay.com/p/outdoor-holiday-markets-in-the-bay-area-san-francisco-near-me",
+      "sourceName": "Do the Bay"
+    },
+    {
+      "title": "555 California Holiday Tree Lighting and Mercantile",
+      "startDate": "2026-12-06",
+      "date": "Saturday, December 6",
+      "time": "12:00 PM – 6:00 PM",
+      "location": "555 California Street, Financial District",
+      "description": "Sunset Mercantile hosts a day-long holiday market at 555 California alongside the building's annual holiday tree lighting. Free to attend.",
+      "sourceUrl": "https://missionlocal.org/2026/11/sf-holiday-markets-2026/",
+      "sourceName": "Mission Local"
+    },
+    {
+      "title": "New Year's Eve Fireworks at the Ferry Building",
+      "startDate": "2026-12-31",
+      "date": "Thursday, December 31",
+      "time": "11:59 PM",
+      "location": "Ferry Building, The Embarcadero (Mission to Folsom)",
+      "description": "San Francisco's free city-sponsored midnight fireworks show fires over the Bay from the Embarcadero south of the Ferry Building. Arrive by 11:30 p.m. for a good viewing spot.",
+      "sourceUrl": "https://projectsf.com/events/new-years-eve-fireworks-ferry-building/",
+      "sourceName": "Project SF"
+    }
+  ],
+  "moreNews": [
+    {
+      "headline": "SFMade Opens Permanent Union Square Storefront for Over 100 Local Makers",
+      "body": "SFMade, the nonprofit that promotes San Francisco manufacturing, opened its first permanent retail store on November 10, 2026 at 373 Geary Street at the base of the Handlery Hotel in Union Square. The shop stocks clothing, jewelry, home goods, shelf-stable foods, and prints by more than 100 local artisans — most of whom have no other brick-and-mortar presence. The store is backed in part by a $480,000 grant from JPMorganChase. Hours are Wednesday through Sunday, noon to 5 p.m.",
+      "sourceUrl": "https://sfstandard.com/2026/11/10/union-square-sfmade-local-makers-store/",
+      "sourceName": "SF Standard",
+      "tags": [
+        "SFMade",
+        "Union Square",
+        "retail",
+        "local makers"
+      ]
+    },
+    {
+      "headline": "Embarcadero Plaza Waterfront Park on Track to Break Ground This Month",
+      "body": "San Francisco's $40 million plan to transform Embarcadero Plaza and adjacent Sue Bierman Park into a unified 5-acre waterfront destination remains on schedule to begin construction in late 2026, according to the SF Recreation and Park Department. The Recreation and Park Commission unanimously approved the final concept design — by architecture firm HOK in partnership with BXP (Boston Properties) — on June 18, 2026. The project blends $18 million in public funding with $20 million in private contributions, including $10 million from the Crankstart Foundation. The planned park will be named Art Agnos Plaza on the southern half and Sue Bierman Commons on the northern half, honoring the former mayor who championed removal of the Embarcadero Freeway after the 1989 earthquake. Opening is targeted for late 2027 or early 2028.",
+      "sourceUrl": "https://sfrecpark.org/m/newsflash/Home/Detail/2942",
+      "sourceName": "SF Recreation and Parks Department",
+      "tags": [
+        "Embarcadero",
+        "waterfront park",
+        "Embarcadero Plaza",
+        "construction",
+        "SF Rec and Park"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Let's Glow SF 2026",
+      "url": "https://downtownsf.org/",
+      "publication": "Downtown SF Partnership"
+    },
+    {
+      "title": "San Francisco eases holiday construction ban downtown",
+      "url": "https://newzino.com/story/san-francisco-sf-ends-its-war-on-christmas-decorations-202734",
+      "publication": "Newzino / SF Standard"
+    },
+    {
+      "title": "Winter Walk Presented by JPMorganChase",
+      "url": "https://visitunionsquaresf.com/winter-walk",
+      "publication": "Visit Union Square SF"
+    },
+    {
+      "title": "Where to find San Francisco's holiday markets",
+      "url": "https://missionlocal.org/2026/11/sf-holiday-markets-2026/",
+      "publication": "Mission Local"
+    },
+    {
+      "title": "Holiday Markets in the Bay",
+      "url": "https://dothebay.com/p/outdoor-holiday-markets-in-the-bay-area-san-francisco-near-me",
+      "publication": "Do the Bay"
+    },
+    {
+      "title": "Let's Glow SF 2026 Opening Night",
+      "url": "https://sf.funcheap.com/lets-glow-sf/",
+      "publication": "Funcheap SF"
+    },
+    {
+      "title": "Let's Glow SF Festival Details",
+      "url": "https://www.eventbrite.com/e/lets-glow-sf-2026-countdown-to-glow-tickets-2004208910804",
+      "publication": "Eventbrite / Downtown SF Partnership"
+    },
+    {
+      "title": "Let's Glow SF Show Locations",
+      "url": "https://www.goldengatesign.com/blog/p.261029000/a-family-guide-to-san-franciscos-holiday-lights-2026/",
+      "publication": "Golden Gate Sign"
+    },
+    {
+      "title": "Ferry Building Events December 2026",
+      "url": "https://www.ferrybuildingmarketplace.com/events/",
+      "publication": "Ferry Building Marketplace"
+    },
+    {
+      "title": "New Year's Eve Fireworks at the Ferry Building",
+      "url": "https://projectsf.com/events/new-years-eve-fireworks-ferry-building/",
+      "publication": "Project SF"
+    },
+    {
+      "title": "Christmas in San Francisco 2026",
+      "url": "https://tripswithtykes.com/christmas-in-san-francisco/",
+      "publication": "Trips with Tykes"
+    },
+    {
+      "title": "Score one for the little guys: Union Square's big turnaround gets help from small makers",
+      "url": "https://sfstandard.com/2026/11/10/union-square-sfmade-local-makers-store/",
+      "publication": "SF Standard"
+    },
+    {
+      "title": "SFMade Opens Permanent Union Square Store",
+      "url": "https://sfist.com/2026/11/10/sfmade-opens-permanent-union-square-store-showcasing-over-100-local-makers/",
+      "publication": "SFist"
+    },
+    {
+      "title": "Vision for New 5-Acre Waterfront Park at Embarcadero Plaza Moves Forward",
+      "url": "https://sfrecpark.org/m/newsflash/Home/Detail/2942",
+      "publication": "SF Recreation and Parks Department"
+    },
+    {
+      "title": "Art Agnos paid for SF's waterfront with his mayorship. Now it will bear his name",
+      "url": "https://sfstandard.com/2026/08/28/art-agnos-embarcadero-park/",
+      "publication": "SF Standard"
+    }
+  ],
+  "directory": {
+    "restaurants": [
+      {
+        "name": "Wayfare Tavern",
+        "cuisineGroup": "Seafood & American",
+        "type": "American tavern",
+        "description": "Tyler Florence's relocated flagship—now in a grand four-room space at 201 Pine St—serves celebrated fried chicken, seasonal deviled eggs, and classic Victorian-era cocktails in a gold-leaf and tufted-leather setting.",
+        "address": "201 Pine St",
+        "phone": "415-772-9060",
+        "website": "https://www.wayfaretavern.com",
+        "neighborhood": "Financial District",
+        "notable": "",
+        "reservations": "https://www.opentable.com/wayfare-tavern-reservations-san-francisco?restref=45625&ot_source=Restaurant+website"
+      },
+      {
+        "name": "Tadich Grill",
+        "cuisineGroup": "Seafood & American",
+        "type": "Classic seafood restaurant",
+        "description": "California's oldest continuously operating restaurant, founded in 1849, still serving Croatian-style charcoal-broiled seafood and cioppino at its longtime California Street address.",
+        "address": "240 California St",
+        "phone": "415-391-1849",
+        "website": "https://www.tadichgrillsf.com",
+        "neighborhood": "Financial District",
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/restref/client/?rid=247870&restref=247870"
+      },
+      {
+        "name": "Perbacco",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Northern Italian restaurant",
+        "description": "Polished Piemontese and Ligurian cooking—agnolotti dal plin, pappardelle with short rib ragù, and an award-winning Italian wine list—in an upscale Financial District room.",
+        "address": "230 California St",
+        "phone": "415-955-0663",
+        "website": "https://www.perbaccosf.com",
+        "neighborhood": "Financial District",
+        "notable": ""
+      },
+      {
+        "name": "Benu",
+        "cuisineGroup": "Asian",
+        "type": "Asian-inspired tasting menu",
+        "description": "Chef Corey Lee's three-Michelin-star restaurant near the Financial District serves a precise tasting menu blending Asian, American, and French traditions, open Wednesday through Saturday.",
+        "address": "22 Hawthorne St",
+        "phone": "415-685-4860",
+        "website": "https://www.benusf.com",
+        "neighborhood": "Financial District",
+        "notable": "Landmark",
+        "reservations": "https://www.exploretock.com/benu"
+      },
+      {
+        "name": "Angler",
+        "cuisineGroup": "Seafood & American",
+        "type": "Live-fire seafood restaurant",
+        "description": "Michelin-starred Embarcadero waterfront restaurant from Saison Hospitality where every dish is touched by a 32-foot wood-burning hearth, serving premium seafood and steaks with bay views.",
+        "address": "132 The Embarcadero",
+        "phone": "415-872-9442",
+        "website": "https://www.anglerrestaurants.com",
+        "neighborhood": "Embarcadero",
+        "notable": ""
+      },
+      {
+        "name": "Hog Island Oyster Co.",
+        "cuisineGroup": "Seafood & American",
+        "type": "Oyster bar",
+        "description": "Beloved Ferry Building oyster counter and casual dine-in restaurant serving sustainably farmed Tomales Bay oysters, craft cocktails, and a seasonal seafood menu with views of the Bay Bridge.",
+        "address": "1 Ferry Building, Shop 11A",
+        "phone": "415-391-7117",
+        "website": "https://www.hogislandoysters.com",
+        "neighborhood": "Embarcadero",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Arquet",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Modern Mediterranean-California restaurant",
+        "description": "The Ferry Building's newest full-service restaurant from the team behind Sorrel, open Wednesday through Sunday for lunch and dinner in the historic space formerly occupied by The Slanted Door.",
+        "address": "1 Ferry Building",
+        "phone": "",
+        "website": "https://www.arquetsf.com",
+        "neighborhood": "Embarcadero",
+        "notable": "New"
+      },
+      {
+        "name": "Bon Delire",
+        "cuisineGroup": "Other",
+        "type": "French bistro",
+        "description": "Kais Bouzidi's Parisian-inspired waterfront bistro near the Ferry Building, serving classic French fare with waterfront atmosphere along the Embarcadero.",
+        "address": "1 Ferry Building, Shop 36",
+        "phone": "",
+        "website": "https://www.bondeliresf.com",
+        "neighborhood": "Embarcadero",
+        "notable": "",
+        "reservations": "https://www.opentable.com/r/bon-delire-reservations-san-francisco?restref=1328206&ot_source=Restaurant+website"
+      },
+      {
+        "name": "Waterbar",
+        "cuisineGroup": "Seafood & American",
+        "type": "Upscale seafood restaurant",
+        "description": "Embarcadero waterfront restaurant serving fresh oysters, seafood, and California cuisine with dramatic floor-to-ceiling aquarium installations and views of the Bay Bridge.",
+        "address": "399 The Embarcadero S",
+        "phone": "415-284-9922",
+        "website": "https://www.waterbarsf.com",
+        "neighborhood": "Embarcadero",
+        "notable": ""
+      },
+      {
+        "name": "The Garden Court Restaurant",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "Historic grand dining room",
+        "description": "San Francisco Landmark No. 18, this sky-lit dining room under Austrian crystal chandeliers inside the Palace Hotel serves elevated breakfasts and signature afternoon tea.",
+        "address": "2 New Montgomery St",
+        "phone": "415-546-5089",
+        "website": "https://www.gardencourtsf.com",
+        "neighborhood": "Financial District",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Sisterita",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "Casual all-day café",
+        "description": "Locally sourced, casual-dining café in the Financial District earning top neighborhood ratings on Yelp for breakfast and lunch.",
+        "address": "50 California St",
+        "phone": "",
+        "website": "https://www.sisteritasf.com",
+        "neighborhood": "Financial District",
+        "notable": ""
+      },
+      {
+        "name": "Wayfare Tavern Bar",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Cocktail bar",
+        "description": "The bar program at Wayfare Tavern's new Pine Street home features an expansive California-centric wine list alongside Victorian-era classic cocktails.",
+        "address": "201 Pine St",
+        "phone": "415-772-9060",
+        "website": "https://www.wayfaretavern.com",
+        "neighborhood": "Financial District",
+        "notable": "",
+        "reservations": "https://www.opentable.com/wayfare-tavern-reservations-san-francisco?restref=45625&ot_source=Restaurant+website"
+      },
+      {
+        "name": "Barbarossa Lounge",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Cocktail lounge",
+        "description": "Locally owned, walk-in-welcome cocktail lounge in the Financial District open late, known for a trendy, relaxed atmosphere.",
+        "address": "971 Kearny St",
+        "phone": "",
+        "website": "https://www.barbarossalounge.com",
+        "neighborhood": "Financial District",
+        "notable": "",
+        "reservations": "https://www.yelp.com/reservations/barbarossa-lounge-san-francisco/?from_reserve_now=1"
+      },
+      {
+        "name": "Kin Khao",
+        "cuisineGroup": "Asian",
+        "type": "Modern Thai restaurant",
+        "description": "Michelin Bib Gourmand Thai restaurant inside the Parc 55 hotel near Union Square, serving unique, deeply layered flavors that diverge from typical Thai restaurant menus.",
+        "address": "55 Cyril Magnin St",
+        "phone": "415-362-7456",
+        "website": "https://www.kinkhao.com",
+        "neighborhood": "Union Square",
+        "notable": "",
+        "reservations": "https://resy.com/cities/san-francisco-ca/venues/kin-khao"
+      },
+      {
+        "name": "Corzetti",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian restaurant",
+        "description": "Union Square Italian restaurant popular for its $20 rotating lunch specials and fresh ingredients, with strong reviews for service and value.",
+        "address": "161 Sutter St",
+        "phone": "",
+        "website": "https://www.corzettisf.com",
+        "neighborhood": "Union Square",
+        "notable": "",
+        "reservations": "https://www.opentable.com/restref/client/?restref=1316566&ot_source=Restaurant+website"
+      },
+      {
+        "name": "John's Grill",
+        "cuisineGroup": "Seafood & American",
+        "type": "Historic American restaurant",
+        "description": "A San Francisco institution open for over 116 years near Union Square, offering live music, classic American fare, and the setting immortalized in Dashiell Hammett's The Maltese Falcon.",
+        "address": "63 Ellis St",
+        "phone": "415-986-0069",
+        "website": "https://www.johnsgrill.com",
+        "neighborhood": "Union Square",
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/r/historic-johns-grill-reservations-san-francisco?restref=4546&ot_source=Restaurant+website"
+      },
+      {
+        "name": "HINODEYA Ramen Union Square",
+        "cuisineGroup": "Asian",
+        "type": "Ramen restaurant",
+        "description": "Casual, late-night ramen shop near Union Square with a broad menu and highly rated for quick, satisfying bowls.",
+        "address": "370 Jessie St",
+        "phone": "",
+        "website": "https://www.hinodeya.us",
+        "neighborhood": "Union Square",
+        "notable": ""
+      },
+      {
+        "name": "Nopa Fish",
+        "cuisineGroup": "Seafood & American",
+        "type": "Sustainable seafood market and café",
+        "description": "2025 Ferry Building newcomer operating as part casual restaurant, part retail fish market, featuring sustainably sourced California seafood in sandwiches, fish and chips, and seasonal small plates.",
+        "address": "1 Ferry Building",
+        "phone": "",
+        "website": "https://www.nopafish.com",
+        "neighborhood": "Embarcadero",
+        "notable": "New"
+      },
+      {
+        "name": "Parachute Bakery",
+        "cuisineGroup": "Bakeries & Desserts",
+        "type": "French patisserie",
+        "description": "Opened September 2025 in the Ferry Building by the culinary team behind Michelin-recognized Sorrel, offering melt-in-your-mouth pastries in one of the waterfront's most sought-after new spots.",
+        "address": "1 Ferry Building",
+        "phone": "",
+        "website": "https://www.parachutebakery.com",
+        "neighborhood": "Embarcadero",
+        "notable": "New"
+      },
+      {
+        "name": "Roli Roti Gourmet Rotisserie",
+        "cuisineGroup": "Seafood & American",
+        "type": "Rotisserie food stall",
+        "description": "Ferry Building market favorite serving slow-roasted Porchetta sandwiches, rotisserie chicken, and herb-roasted potatoes at the weekend farmers market and select weekday hours.",
+        "address": "1 Ferry Building",
+        "phone": "",
+        "website": "https://www.roliroti.com",
+        "neighborhood": "Embarcadero",
+        "notable": ""
+      }
+    ],
+    "hotels": [
+      {
+        "name": "The Westin St. Francis San Francisco on Union Square",
+        "type": "Historic grand hotel",
+        "description": "An iconic 1,195-room Union Square institution open since 1904, featuring turn-of-the-20th-century European elegance, Bourbon Steak restaurant, cable car access at the door, and a $45 million suite renovation.",
+        "address": "335 Powell St",
+        "phone": "415-397-7000",
+        "website": "https://www.marriott.com/sfouw",
+        "neighborhood": "Union Square",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Four Seasons Hotel San Francisco at Embarcadero",
+        "type": "Luxury high-rise hotel",
+        "description": "Michelin Two-Key hotel occupying floors 39–48 of a Financial District skyscraper, with sweeping Bay views, the Orafo restaurant, and a new seasonal sky-high pop-up bar on the 40th-floor terrace.",
+        "address": "222 Sansome St",
+        "phone": "415-276-9888",
+        "website": "https://www.fourseasons.com/embarcadero",
+        "neighborhood": "Financial District",
+        "notable": ""
+      },
+      {
+        "name": "Hyatt Regency San Francisco",
+        "type": "Convention hotel",
+        "description": "821-room waterfront hotel at Embarcadero Center featuring a signature 17-story atrium lobby, recently renovated guest rooms, and Eclipse Kitchen & Bar overlooking the Financial District.",
+        "address": "5 Embarcadero Center",
+        "phone": "415-788-1234",
+        "website": "https://www.hyatt.com/hyatt-regency/sfors",
+        "neighborhood": "Embarcadero",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Palace Hotel, a Luxury Collection Hotel",
+        "type": "Historic luxury hotel",
+        "description": "San Francisco landmark since 1909, with a sky-lit indoor pool, 556 rooms, and two iconic dining venues—the crystal-chandeliered Garden Court and the celebrated Pied Piper Bar.",
+        "address": "2 New Montgomery St",
+        "phone": "415-512-1111",
+        "website": "https://www.sfpalace.com",
+        "neighborhood": "Financial District",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Grand Hyatt San Francisco Union Square",
+        "type": "Full-service luxury hotel",
+        "description": "Situated directly on Union Square, this flagship hotel offers panoramic city views, easy cable car access, and proximity to Chinatown and the Financial District.",
+        "address": "345 Stockton St",
+        "phone": "415-398-1234",
+        "website": "https://www.hyatt.com/grand-hyatt/sfogf",
+        "neighborhood": "Union Square",
+        "notable": ""
+      },
+      {
+        "name": "Hilton San Francisco Financial District",
+        "type": "Full-service business hotel",
+        "description": "Well-located full-service hotel in the heart of the Financial District, popular with business travelers for its comfortable rooms, professional staff, and on-site bar.",
+        "address": "750 Kearny St",
+        "phone": "415-433-6600",
+        "website": "https://www.hilton.com/sfofdhf",
+        "neighborhood": "Financial District",
+        "notable": ""
+      },
+      {
+        "name": "Handlery Union Square Hotel",
+        "type": "Independent boutique hotel",
+        "description": "Family-owned and operated since 1948, this Union Square hotel on Sutter Street offers one of the few outdoor pools in the neighborhood and consistently strong service reviews.",
+        "address": "351 Geary St",
+        "phone": "415-781-7800",
+        "website": "https://www.handlery.com",
+        "neighborhood": "Union Square",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Beacon Grand, A Union Square Hotel",
+        "type": "Boutique hotel",
+        "description": "Highly rated Union Square boutique hotel earning top TripAdvisor value rankings with friendly staff and excellent city views.",
+        "address": "450 Powell St",
+        "phone": "415-986-0110",
+        "website": "https://www.beacongrand.com",
+        "neighborhood": "Union Square",
+        "notable": ""
+      },
+      {
+        "name": "Chancellor Hotel on Union Square",
+        "type": "Classic hotel",
+        "description": "Top-rated value hotel directly on Union Square, consistently ranked among the best values in San Francisco with highly praised location and staff.",
+        "address": "433 Powell St",
+        "phone": "415-362-2004",
+        "website": "https://www.chancellorhotel.com",
+        "neighborhood": "Union Square",
+        "notable": ""
+      }
+    ],
+    "shops": [
+      {
+        "name": "Britex Fabrics",
+        "shopGroup": "Art Supplies & Hobby",
+        "type": "Specialty fabric store",
+        "description": "A San Francisco institution since 1952, now at 117 Post Street, offering 8,000 square feet of hand-selected textiles, trims, and sewing supplies from around the world.",
+        "address": "117 Post St",
+        "phone": "415-392-2910",
+        "website": "https://www.britexfabrics.com",
+        "neighborhood": "Union Square",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Nintendo San Francisco",
+        "shopGroup": "Other",
+        "type": "Gaming and entertainment retail",
+        "description": "The brand's flagship San Francisco store, opened in May 2025 at 331 Powell Street, offering Nintendo games, merchandise, and interactive experiences near Union Square.",
+        "address": "331 Powell St",
+        "phone": "",
+        "website": "https://www.nintendo.com",
+        "neighborhood": "Union Square",
+        "notable": "New"
+      },
+      {
+        "name": "Macy's Union Square",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Department store",
+        "description": "San Francisco's flagship Macy's department store anchoring Union Square, open for full-service shopping across multiple floors of fashion, beauty, and home goods.",
+        "address": "170 O'Farrell St",
+        "phone": "415-397-3333",
+        "website": "https://www.macys.com",
+        "neighborhood": "Union Square",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Anine Bing",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Contemporary fashion boutique",
+        "description": "Danish-born designer Anine Bing's Jackson Square boutique, curated specifically for San Francisco's climate and style, offering women's clothing, shoes, bags, and accessories.",
+        "address": "412 Jackson St",
+        "phone": "",
+        "website": "https://www.aninebing.com",
+        "neighborhood": "Jackson Square",
+        "notable": ""
+      },
+      {
+        "name": "Isabel Marant",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Luxury fashion boutique",
+        "description": "Award-winning French designer Isabel Marant's Jackson Square boutique offering men's and women's clothing and accessories, worn by international style icons.",
+        "address": "455 Jackson St",
+        "phone": "",
+        "website": "https://www.isabelmarant.com",
+        "neighborhood": "Jackson Square",
+        "notable": ""
+      },
+      {
+        "name": "Filson",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Heritage outdoor clothing and gear",
+        "description": "Located in the historic Belli Building (built 1850) on Montgomery Street, Filson produces high-quality work and outdoor wear for both men and women.",
+        "address": "722 Montgomery St",
+        "phone": "",
+        "website": "https://www.filson.com",
+        "neighborhood": "Jackson Square",
+        "notable": ""
+      },
+      {
+        "name": "Shinola",
+        "shopGroup": "Home & Gifts",
+        "type": "Watches, leather goods, and lifestyle boutique",
+        "description": "Detroit-based boutique watchmaker and leather goods shop nestled in the charming Hotaling Place alleyway in the heart of Jackson Square.",
+        "address": "53 Hotaling Place",
+        "phone": "",
+        "website": "https://www.shinola.com",
+        "neighborhood": "Jackson Square",
+        "notable": ""
+      },
+      {
+        "name": "The Epicurean Trader",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Specialty food and wine shop",
+        "description": "Ferry Building specialty grocer and wine shop with a well-curated selection of artisan cheeses, charcuterie, local provisions, and natural wines, beloved by locals and commuters alike.",
+        "address": "1 Ferry Building, Shop 14",
+        "phone": "",
+        "website": "https://www.theepicureantrader.com",
+        "neighborhood": "Embarcadero",
+        "notable": ""
+      },
+      {
+        "name": "Ferry Plaza Wine Merchant",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Wine bar and bottle shop",
+        "description": "Nearly 3,000-square-foot wine bar, bottle shop, and cheese destination inside the Ferry Building, offering wines from around the world and daily by-the-glass pours.",
+        "address": "1 Ferry Building, Shop 23",
+        "phone": "415-391-9400",
+        "website": "https://www.fpwm.com",
+        "neighborhood": "Embarcadero",
+        "notable": ""
+      },
+      {
+        "name": "FASHIONPHILE",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Luxury resale boutique",
+        "description": "Union Square luxury resale boutique buying and selling authenticated pre-owned designer handbags, accessories, and jewelry.",
+        "address": "135 Maiden Lane",
+        "phone": "",
+        "website": "https://www.fashionphile.com",
+        "neighborhood": "Union Square",
+        "notable": ""
+      },
+      {
+        "name": "Recchiuti Confections",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Artisan chocolate shop",
+        "description": "San Francisco-born chocolatier with a Ferry Building location, handcrafting small-batch truffles and confections using premium cacao.",
+        "address": "1 Ferry Building, Shop 30",
+        "phone": "415-834-9494",
+        "website": "https://www.recchiuti.com",
+        "neighborhood": "Embarcadero",
+        "notable": "Landmark"
+      }
+    ],
+    "artEntertainment": [
+      {
+        "name": "Exploratorium",
+        "venueGroup": "Museums & Cultural",
+        "type": "Interactive science and art museum",
+        "description": "World-renowned hands-on museum at Pier 15 on the Embarcadero, with 650+ interactive exhibits blending science, art, and human perception, open Tuesday–Sunday with adults-only After Dark Thursdays.",
+        "address": "Pier 15, The Embarcadero",
+        "phone": "415-528-4444",
+        "website": "https://www.exploratorium.edu",
+        "neighborhood": "Embarcadero",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Gallery Japonesque",
+        "venueGroup": "Art Galleries",
+        "type": "Japanese contemporary art gallery",
+        "description": "Jackson Square gallery curated by Koichi Hara featuring Japanese artists from ancient to contemporary, with a focus on stone sculpture, mixed-media work, and lithographs.",
+        "address": "824 Montgomery St",
+        "phone": "415-391-8860",
+        "website": "https://www.japonesquegallery.com",
+        "neighborhood": "Jackson Square",
+        "notable": "Landmark"
+      },
+      {
+        "name": "San Francisco Arts Commission (SFAC) Galleries",
+        "venueGroup": "Art Galleries",
+        "type": "Public contemporary art galleries",
+        "description": "City-run galleries at three locations making contemporary Bay Area art accessible to broad audiences through curated exhibitions, with current shows running through January 2027.",
+        "address": "1 Dr. Carlton B. Goodlett Place (City Hall)",
+        "phone": "415-554-6080",
+        "website": "https://www.sf.gov/sfac-galleries",
+        "neighborhood": "Financial District",
+        "notable": ""
+      },
+      {
+        "name": "Ferry Building Marketplace",
+        "venueGroup": "Museums & Cultural",
+        "type": "Historic landmark food hall and market",
+        "description": "The Embarcadero's 1898 Beaux-Arts landmark houses around 50 artisan shops and restaurants and hosts the celebrated Ferry Plaza Farmers Market on Tuesdays, Thursdays, and Saturdays.",
+        "address": "1 The Embarcadero",
+        "phone": "",
+        "website": "https://www.ferrybuildingmarketplace.com",
+        "neighborhood": "Embarcadero",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Institute of Contemporary Art San Francisco",
+        "venueGroup": "Art Galleries",
+        "type": "Contemporary art museum",
+        "description": "Financial District contemporary art institution showcasing rotating exhibits of colorful and innovative works from local and international artists.",
+        "address": "900 Minnesota St",
+        "phone": "",
+        "website": "https://www.icasf.org",
+        "neighborhood": "Financial District",
+        "notable": ""
+      },
+      {
+        "name": "San Francisco Railway Museum",
+        "venueGroup": "Museums & Cultural",
+        "type": "Transit history museum",
+        "description": "Free museum in the Financial District dedicated to the history of San Francisco's streetcars, cable cars, and rail transportation, featuring interactive exhibits and historic artifacts.",
+        "address": "77 Steuart St",
+        "phone": "415-974-1948",
+        "website": "https://www.streetcar.org/museum",
+        "neighborhood": "Embarcadero",
+        "notable": ""
+      },
+      {
+        "name": "Museum of San Francisco",
+        "venueGroup": "Museums & Cultural",
+        "type": "City history museum",
+        "description": "Opened in 2019 by the San Francisco Historical Society and housed in the first San Francisco Mint building, this Financial District museum focuses on the city's rich and layered history.",
+        "address": "608 Commercial St",
+        "phone": "",
+        "website": "https://www.sfmuseum.org",
+        "neighborhood": "Financial District",
+        "notable": ""
+      },
+      {
+        "name": "Embarcadero Center Cinema",
+        "venueGroup": "Cinema",
+        "type": "Independent and art-house cinema",
+        "description": "Long-running Landmark Theatres cinema in Embarcadero Center 1, screening independent, foreign, and art-house films for Financial District audiences.",
+        "address": "1 Embarcadero Center, Promenade Level",
+        "phone": "415-352-0835",
+        "website": "https://www.landmarktheatres.com",
+        "neighborhood": "Embarcadero",
+        "notable": "Landmark"
+      }
+    ],
+    "gymsRecreation": [
+      {
+        "name": "Embarcadero YMCA",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service community gym and pool",
+        "description": "Established 1908 YMCA branch at 169 Steuart Street in the Financial District offering a full gym, indoor pool, group fitness classes, and cardio equipment, open Monday–Saturday.",
+        "address": "169 Steuart St",
+        "phone": "415-957-9622",
+        "website": "https://www.ymcasf.org/embarcadero",
+        "neighborhood": "Embarcadero",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Equinox Pine Street",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Premium fitness club",
+        "description": "High-end Equinox gym in the Financial District offering a full range of cardio, strength, and group fitness equipment in a clean, professionally staffed facility.",
+        "address": "301 Pine St",
+        "phone": "",
+        "website": "https://www.equinox.com",
+        "neighborhood": "Financial District",
+        "notable": ""
+      },
+      {
+        "name": "Equinox Sports Club San Francisco",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Premium multi-sport fitness club",
+        "description": "Full-service Union Square Equinox with extensive cardio equipment, weights, pools, and group fitness studios, catering to downtown professionals.",
+        "address": "747 Market St",
+        "phone": "",
+        "website": "https://www.equinox.com",
+        "neighborhood": "Union Square",
+        "notable": ""
+      },
+      {
+        "name": "FITNESS SF – Transbay",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service gym",
+        "description": "Well-reviewed Financial District gym near the Transbay Terminal with consistently clean equipment, extensive cardio machines, and a welcoming staff.",
+        "address": "35 Beale St",
+        "phone": "",
+        "website": "https://www.fitnesssf.com",
+        "neighborhood": "Financial District",
+        "notable": ""
+      },
+      {
+        "name": "FITNESS SF – Embarcadero",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service gym",
+        "description": "Embarcadero Center location of the locally owned FITNESS SF chain, with tons of equipment, clean facilities, and a top-rated manager team.",
+        "address": "Embarcadero Center",
+        "phone": "",
+        "website": "https://www.fitnesssf.com",
+        "neighborhood": "Embarcadero",
+        "notable": ""
+      },
+      {
+        "name": "CorePower Yoga – Fremont Street",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Hot yoga and sculpt studio",
+        "description": "Financial District yoga studio on Fremont Street near Salesforce Tower offering heated vinyasa, yoga sculpt, and functional strength classes timed to the downtown office schedule.",
+        "address": "45 Fremont St",
+        "phone": "",
+        "website": "https://www.corepoweryoga.com",
+        "neighborhood": "Financial District",
+        "notable": ""
+      },
+      {
+        "name": "Hot 8 Yoga",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Hot yoga studio",
+        "description": "LGBTQ-friendly hot yoga studio near Union Square, family-owned and highly rated for its notoriously heated rooms, welcoming community, and impeccably clean facilities.",
+        "address": "580 Market St",
+        "phone": "",
+        "website": "https://www.hot8yoga.com",
+        "neighborhood": "Union Square",
+        "notable": ""
+      },
+      {
+        "name": "Bay Club Financial District",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service athletic club",
+        "description": "Upscale Financial District athletic club offering outstanding service, top-quality gym equipment, and yoga studios including a space with Embarcadero views for sunrise sessions.",
+        "address": "One The Embarcadero",
+        "phone": "",
+        "website": "https://www.bayclubs.com",
+        "neighborhood": "Embarcadero",
+        "notable": ""
+      },
+      {
+        "name": "Embarcadero Plaza",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "Public urban plaza and park",
+        "description": "4.1-acre SF Rec & Parks plaza at Market Street and The Embarcadero, open year-round, featuring open space, public art, and winter ice skating.",
+        "address": "Market St & The Embarcadero",
+        "phone": "",
+        "website": "https://www.sfrecpark.org",
+        "neighborhood": "Embarcadero",
+        "notable": ""
+      },
+      {
+        "name": "Barry's FiDi",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "High-intensity interval training studio",
+        "description": "Financial District outpost of the internationally known Barry's bootcamp brand, offering treadmill-and-floor HIIT classes in a high-energy red-lit studio environment.",
+        "address": "535 Mission St",
+        "phone": "",
+        "website": "https://www.barrys.com",
+        "neighborhood": "Financial District",
+        "notable": ""
+      }
+    ]
+  },
+  "weather": {
+    "issuedOn": "2026-12-04",
+    "source": "National Weather Service",
+    "days": [
+      {
+        "date": "2026-12-04",
+        "high": 59,
+        "low": 50,
+        "summary": "Chance Light Rain then Sunny",
+        "condition": "rain",
+        "precip": 25
+      },
+      {
+        "date": "2026-12-05",
+        "high": 59,
+        "low": 50,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-06",
+        "high": 57,
+        "low": 48,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 14
+      },
+      {
+        "date": "2026-12-07",
+        "high": 59,
+        "low": 50,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 1
+      },
+      {
+        "date": "2026-12-08",
+        "high": 59,
+        "low": 49,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-09",
+        "high": 58,
+        "low": 50,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 3
+      },
+      {
+        "date": "2026-12-10",
+        "high": 60,
+        "low": 53,
+        "summary": "Chance Light Rain",
+        "condition": "rain",
+        "precip": 37
+      }
+    ]
+  }
+}

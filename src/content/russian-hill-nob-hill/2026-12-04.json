@@ -1,0 +1,928 @@
+{
+  "clusterSlug": "russian-hill-nob-hill",
+  "clusterName": "Russian Hill & Nob Hill",
+  "weekOf": "2026-12-04",
+  "topStories": [
+    {
+      "headline": "Grace Cathedral Hosts World Premiere of Ghost Ship Symphony, Marking Ten Years Since Oakland Fire",
+      "dek": "Composer and survivor Alexandrea Archuleta debuts her symphony at the Nob Hill cathedral tonight, ten years after the warehouse fire that killed 36 people.",
+      "body": "On the tenth anniversary of the Ghost Ship warehouse fire, Grace Cathedral at 1100 California Street becomes the site of a long-anticipated world premiere tonight. Composer Alexandrea Archuleta, who was scheduled to perform at Ghost Ship the night of December 2, 2016, and left the warehouse before the blaze broke out, has spent years transforming that grief into a full symphony. The work, organized by Vital Arts — an artist-support organization that also traces its origins to that tragedy — will be performed by the Ghost Ship Symphony ensemble beginning at 7 p.m., with doors opening at 6 p.m.\n\nThe premiere follows two days of public remembrance at the cathedral. Beginning on December 2, the official anniversary of the fire, artist Monica Canilao installed a community altar inside the nave; visitors were invited to add mementos and remembrances. The altar remains open through tonight's performance. Bay Area artists Lunaxix and Zachary James Watkins will open the evening with original work before the symphony takes the stage.\n\nFriends and family members of the 36 victims, including people traveling from out of town, are expected at the concert. Admission is ticketed through Vital Arts; the accessible entrance is via the glass doors on Taylor Street or from the cathedral garage. Grace Cathedral is an Episcopal landmark on Nob Hill that regularly hosts civic and cultural events of citywide significance.",
+      "sourceUrl": "https://www.kqed.org/arts/13995963/ghost-ship-symphony-at-grace-cathedral-honors-36-lives-lost-a-decade-ago",
+      "sourceName": "KQED Arts",
+      "tags": [
+        "Grace Cathedral",
+        "Nob Hill",
+        "music",
+        "memorial",
+        "Ghost Ship"
+      ]
+    },
+    {
+      "headline": "Chinatown Lights Up for Its First-Ever Holiday Lights Festival Saturday Evening",
+      "dek": "The Chinatown Merchants Association is staging the neighborhood's inaugural Holiday Lights Festival on December 6, with illuminations stretching from California Street to Broadway.",
+      "body": "San Francisco's Chinatown will mark a new tradition this Saturday when the Chinatown Merchants Association holds its first Holiday Lights Festival. The grand illumination ceremony is set for 6 p.m. on December 6, with light displays running the full length of the neighborhood from California Street to Broadway. Community leaders, local dignitaries, and residents are expected to gather for the official lighting.\n\nThe festival is designed to blend cultural tradition with a modern holiday atmosphere. The ceremony will feature cultural performances and traditional music alongside the lighting itself. The association is also running a companion Holiday Shopping Tour through Chinatown's alleys and side streets, directing visitors to local shops offering everything from traditional crafts to contemporary gifts.\n\nThe event is timed to build foot traffic during the holiday shopping season and to give the neighborhood — one of the oldest continuously occupied Chinatowns in the United States — a signature December gathering of its own.",
+      "sourceUrl": "https://gsmglobalnews.com/article/d20261127-sub7409-sfchinatownlights1.html",
+      "sourceName": "GSM Global News",
+      "tags": [
+        "Chinatown",
+        "holiday",
+        "lights festival",
+        "Chinatown Merchants Association"
+      ]
+    },
+    {
+      "headline": "Nob Hill Condo Prices Diverge From Russian Hill as Co-op Stock Weighs on the Market",
+      "dek": "New sales data shows Nob Hill condos trailing Russian Hill by roughly $133 per square foot in 2026, with real-estate analysts pointing to the neighborhood's unusually large share of cooperative-ownership buildings as the main driver.",
+      "body": "Across the first two quarters of 2026, closed condo sales tracked through the San Francisco MLS placed Russian Hill's median price per square foot at roughly $1,322 and Nob Hill's at approximately $1,189 — a gap of about $133 per foot on the same hill, separated only by a few blocks. Russian Hill's median sale price in the same window ran near $2.51 million, against Nob Hill's roughly $1.40 million.\n\nAnalysts writing about the divergence have largely pointed not to demand but to building type. Nob Hill carries a higher proportion of cooperative-ownership structures, which require buyers to go through a board approval process unfamiliar to most San Francisco buyers accustomed to straightforward condo transactions. That friction, they argue, suppresses per-foot values even when the underlying demand for the neighborhood is healthy. Recent Redfin listing data has shown Nob Hill condos drawing around one offer on average in recent months, while comparable Russian Hill listings drew closer to six.\n\nThe picture is more complicated at the high end: Sotheby's data for Q3 2026 put Nob Hill's median sale at $1.4 million, up 22 percent year-over-year, and 26 closings in the quarter — 37 percent more than Q3 2025 — suggesting that the market rebounded considerably from a soft first quarter. For buyers, the gap may represent an opportunity: Nob Hill condos have been selling at or very close to their asking prices, meaning there is less overbid pressure than in some competing neighborhoods.",
+      "sourceUrl": "https://sageteam.com/blog/while-the-rest-of-san-francisco-surged-in-2026-nob-hill-prices-fell-heres-the-real-reason",
+      "sourceName": "Sage Real Estate Team",
+      "tags": [
+        "Nob Hill",
+        "Russian Hill",
+        "real estate",
+        "housing",
+        "condos"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Polk Street Holiday Sip & Stroll",
+      "startDate": "2026-12-04",
+      "date": "Friday, December 4",
+      "time": "4:00 PM – 8:00 PM",
+      "location": "Polk Street between California and Broadway, Polk Gulch",
+      "description": "Participating businesses along Polk Street pour local wines and beers while shoppers browse boutiques and holiday lights. A single-night event organized by Discover Polk.",
+      "sourceUrl": "https://discoverpolk.org/",
+      "sourceName": "Discover Polk"
+    },
+    {
+      "title": "Ghost Ship Symphony — World Premiere at Grace Cathedral",
+      "startDate": "2026-12-04",
+      "date": "Friday, December 4",
+      "time": "7:00 PM (doors 6:00 PM)",
+      "location": "Grace Cathedral, 1100 California Street, Nob Hill",
+      "description": "The world premiere of composer and Ghost Ship fire survivor Alexandrea Archuleta's symphony, marking the tenth anniversary of the 2016 Oakland warehouse fire that killed 36 people. Organized by Vital Arts.",
+      "sourceUrl": "https://gracecathedral.org/calendar-events/ghost-ship-symphony/",
+      "sourceName": "Grace Cathedral"
+    },
+    {
+      "title": "San Francisco Chinatown Social Justice Walking Tour",
+      "startDate": "2026-12-05",
+      "date": "Saturday, December 5",
+      "time": "10:00 AM – 12:00 PM",
+      "location": "Corner of California St. and Grant Ave. (in front of Saint Mary's Cathedral), Chinatown",
+      "description": "A two-hour, 14-stop walking tour led by fourth-generation Chinatown resident and documentary filmmaker Josh Chuck, exploring the neighborhood's history of immigration, labor organizing, and community activism. Tickets $40; capped at 25 attendees.",
+      "sourceUrl": "https://gsmglobalnews.com/article/d20261127-sub7372-sftour1.html",
+      "sourceName": "GSM Global News"
+    },
+    {
+      "title": "Chinatown Holiday Lights Festival — Grand Illumination",
+      "startDate": "2026-12-06",
+      "date": "Sunday, December 6",
+      "time": "6:00 PM",
+      "location": "Chinatown, California Street to Broadway",
+      "description": "The Chinatown Merchants Association holds its first Holiday Lights Festival, with a grand illumination ceremony, cultural performances, traditional music, and a companion holiday shopping tour through Chinatown's alleys and streets.",
+      "sourceUrl": "https://gsmglobalnews.com/article/d20261127-sub7409-sfchinatownlights1.html",
+      "sourceName": "GSM Global News"
+    },
+    {
+      "title": "21st Annual Rainbow World Tree of Hope Lighting at Grace Cathedral",
+      "startDate": "2026-12-07",
+      "date": "Monday, December 7",
+      "time": "6:30 PM – 8:00 PM",
+      "location": "Grace Cathedral, 1100 California Street, Nob Hill",
+      "description": "The annual free lighting of a holiday tree adorned with more than 20,000 hand-folded origami cranes and stars, each carrying a wish for the world's future. Features the San Francisco Boys Chorus, the Queer Chorus of San Francisco, soprano Leberta Lorál, and emcee Donna Sachet. Organized by Rainbow World Fund.",
+      "sourceUrl": "https://sfnewstoday.com/news/grace-cathedral-world-tree-of-hope-december-7-2026/",
+      "sourceName": "SF News Today"
+    },
+    {
+      "title": "District 3 Chinatown Family Summit",
+      "startDate": "2026-12-12",
+      "date": "Saturday, December 12",
+      "time": "11:00 AM – 1:30 PM",
+      "location": "Betty Ann Ong Recreation Center, 1199 Mason Street, Chinatown/Nob Hill",
+      "description": "A free citywide community needs assessment forum for residents of Chinatown, Nob Hill, Russian Hill, Polk Gulch, and other District 3 neighborhoods. Free meals, childcare, and interpretation provided; interpretation must be requested 48 hours in advance.",
+      "sourceUrl": "https://www.sf.gov/event-20261212-district-3-family-summit",
+      "sourceName": "SF.gov"
+    }
+  ],
+  "moreNews": [
+    {
+      "headline": "FITNESS SF Opens New Polk Gulch Gym in Former Lombardi Sports Building",
+      "body": "FITNESS SF Polk opened November 1 in the long-vacant Lombardi Sports building at Polk and Jackson streets, bringing a full-service gym to the Polk Gulch and Russian Hill corridor for the first time in years. The facility targets residents of Russian Hill, Nob Hill, and the Polk Street corridor and includes group fitness classes, red-light therapy, and a traditional dry sauna. The gym was originally targeting a September 2026 opening but opened approximately five weeks later than planned.",
+      "sourceUrl": "https://experience.fitnesssf.com/why-polk-street-needs-fitness-sf",
+      "sourceName": "FITNESS SF",
+      "tags": [
+        "Polk Gulch",
+        "Russian Hill",
+        "business opening",
+        "fitness"
+      ]
+    },
+    {
+      "headline": "Five Food and Drink Projects in the Pipeline on Polk Street's Russian Hill Stretch",
+      "body": "As of early November, five food and drink businesses have been announced for the Russian Hill and Polk Gulch portion of Polk Street, according to reporting by Hoodline and food writer Jeff Marples. The mix includes a bakery, a bagel shop (Bageletto, taking over a former chain coffee address), a coffee counter, a hand-roll counter (Handroll Hawker at 2360 Polk), and an evening bar project called Jupiter Room moving into the former Lord Stanley space at 2065 Polk. A separate proposal by nightlife operator Nate Valentine to combine two addresses at 2155–2157 Polk into a larger bar was reported by Hoodline on October 28 but has no confirmed timeline or name.",
+      "sourceUrl": "https://rayrealtor.com/blog/polk-streets-fall-openings-lean-toward-daytime-which-ones-can-you-actually-walk-into-this-november",
+      "sourceName": "Ray Realtor / Hoodline",
+      "tags": [
+        "Polk Gulch",
+        "Russian Hill",
+        "restaurants",
+        "business"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ghost Ship Symphony at Grace Cathedral Honors 36 Lives Lost a Decade Ago",
+      "url": "https://www.kqed.org/arts/13995963/ghost-ship-symphony-at-grace-cathedral-honors-36-lives-lost-a-decade-ago",
+      "publication": "KQED Arts"
+    },
+    {
+      "title": "Ghost Ship Symphony — Event Details",
+      "url": "https://gracecathedral.org/calendar-events/ghost-ship-symphony/",
+      "publication": "Grace Cathedral"
+    },
+    {
+      "title": "Ghost Ship Symphony — Vital Arts Ticketing",
+      "url": "https://vitalarts.networkforgood.com/events/104584-ghost-ship-symphony-and-no-one-died-thus-we-began-to-see-in-the-dark",
+      "publication": "Vital Arts"
+    },
+    {
+      "title": "Grace Cathedral Unveils Ghost Ship Memorial Altar",
+      "url": "https://wisevoter.com/world/us/ca/san-francisco/2026/12/03/grace-cathedral-ghost-ship-fire-memorial-altar",
+      "publication": "Wisevoter"
+    },
+    {
+      "title": "San Francisco Chinatown to Light First Holiday Lights Festival on December 6",
+      "url": "https://gsmglobalnews.com/article/d20261127-sub7409-sfchinatownlights1.html",
+      "publication": "GSM Global News"
+    },
+    {
+      "title": "San Francisco Chinatown Social Justice Walking Tour on December 5",
+      "url": "https://gsmglobalnews.com/article/d20261127-sub7372-sftour1.html",
+      "publication": "GSM Global News"
+    },
+    {
+      "title": "While the Rest of San Francisco Surged in 2026, Nob Hill Prices Fell",
+      "url": "https://sageteam.com/blog/while-the-rest-of-san-francisco-surged-in-2026-nob-hill-prices-fell-heres-the-real-reason",
+      "publication": "Sage Real Estate Team"
+    },
+    {
+      "title": "Nob Hill — San Francisco Q3 2026 Market Data",
+      "url": "https://marketupdates.sothebysrealty.com/marketupdate/goldengatesir/san_francisco/nob_hill",
+      "publication": "Sotheby's International Realty"
+    },
+    {
+      "title": "2026 Polk Street Holiday Sip & Stroll",
+      "url": "https://discoverpolk.org/",
+      "publication": "Discover Polk"
+    },
+    {
+      "title": "District 3 Chinatown Family Summit",
+      "url": "https://www.sf.gov/event-20261212-district-3-family-summit",
+      "publication": "SF.gov"
+    },
+    {
+      "title": "Chinatown Family Summit Set for Dec. 12 in San Francisco",
+      "url": "https://gsmglobalnews.com/article/d20261129-sub8542-sfsummit1.html",
+      "publication": "GSM Global News"
+    },
+    {
+      "title": "Grace Cathedral's World Tree of Hope Celebration Is Dec. 7",
+      "url": "https://sfnewstoday.com/news/grace-cathedral-world-tree-of-hope-december-7-2026/",
+      "publication": "SF News Today"
+    },
+    {
+      "title": "10 SF Holiday Light Displays to Attend This December",
+      "url": "https://www.sfexaminer.com/news/community/holiday-light-shows-in-sf-displays-ceremonies-to-attend/article_92fb1e02-a128-43d9-baec-ad08137757ed.html",
+      "publication": "San Francisco Examiner"
+    },
+    {
+      "title": "Polk Street's Fall Openings Lean Toward Daytime",
+      "url": "https://rayrealtor.com/blog/polk-streets-fall-openings-lean-toward-daytime-which-ones-can-you-actually-walk-into-this-november",
+      "publication": "Ray Realtor"
+    },
+    {
+      "title": "FITNESS SF Polk Community Updates",
+      "url": "https://experience.fitnesssf.com/why-polk-street-needs-fitness-sf",
+      "publication": "FITNESS SF"
+    }
+  ],
+  "directory": {
+    "restaurants": [
+      {
+        "name": "Nisei",
+        "cuisineGroup": "Asian",
+        "type": "Japanese-American tasting menu",
+        "description": "Michelin-starred restaurant from chef David Yoshimura serving refined Japanese-American seasonal tasting menus on Polk Street.",
+        "address": "2316 Polk St",
+        "phone": "415-827-6898",
+        "website": "https://www.restaurantnisei.com",
+        "neighborhood": "Russian Hill",
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/r/nisei-san-francisco"
+      },
+      {
+        "name": "Seven Hills",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian bistro",
+        "description": "Beloved neighborhood bistro on Hyde Street serving house-made pasta and farm-to-table Roman fare in an intimate setting.",
+        "address": "1896 Hyde St",
+        "phone": "415-775-1550",
+        "website": "https://www.sevenhillssf.com",
+        "neighborhood": "Russian Hill",
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/lists/top-100-2019"
+      },
+      {
+        "name": "Frascati",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian-Mediterranean bistro",
+        "description": "Cozy Hyde Street stalwart offering unpretentious Italian and New American cooking beside the Powell-Hyde cable car line.",
+        "address": "1901 Hyde St",
+        "phone": "415-928-1406",
+        "website": "https://www.frascatisf.com",
+        "neighborhood": "Russian Hill",
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/restref/client/?rid=1198&restref=1198"
+      },
+      {
+        "name": "Trattoria Contadina",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Old-school Italian trattoria",
+        "description": "Three-generation family-run Italian landmark on Mason Street with generous pasta portions and classic red-sauce cooking since 1984.",
+        "address": "1800 Mason St",
+        "phone": "415-982-5728",
+        "website": "https://www.trattoriacontadina.com",
+        "neighborhood": "Russian Hill",
+        "notable": "Landmark",
+        "reservations": "https://resy.com/cities/sf/trattoria-contadina"
+      },
+      {
+        "name": "Piccolo Forno",
+        "cuisineGroup": "Pizza & Sandwiches",
+        "type": "Italian pizzeria and trattoria",
+        "description": "Family-run Columbus Avenue spot turning out excellent Roman-style pizza by the slice, house-made pasta, and espresso.",
+        "address": "725 Columbus Ave",
+        "phone": "415-757-0087",
+        "website": "https://www.piccolo-forno.com",
+        "neighborhood": "Russian Hill",
+        "notable": ""
+      },
+      {
+        "name": "Macondray",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Cocktail bar with food",
+        "description": "Plant-filled mezcal and cocktail bar on Polk Street serving lobster rolls, deviled eggs, and burgers with strong happy-hour oyster deals.",
+        "address": "1771 Polk St",
+        "phone": "415-359-1800",
+        "website": "https://www.macondraysf.com",
+        "neighborhood": "Russian Hill",
+        "notable": ""
+      },
+      {
+        "name": "Abrazo",
+        "cuisineGroup": "Other",
+        "type": "Contemporary American dinner restaurant",
+        "description": "Warm, intimate Russian Hill dinner spot with a seasonally focused menu and cozy ambiance suited to date nights.",
+        "address": "1640 Hyde St",
+        "phone": "415-800-7103",
+        "website": "https://www.abrazosf.com",
+        "neighborhood": "Russian Hill",
+        "notable": ""
+      },
+      {
+        "name": "Grubstake Diner",
+        "cuisineGroup": "Seafood & American",
+        "type": "Late-night American diner",
+        "description": "Iconic railroad-car diner on Pine Street serving burgers, breakfast plates, and shakes until 4 a.m., a beloved Polk Gulch institution since the 1960s.",
+        "address": "1525 Pine St",
+        "phone": "415-228-8420",
+        "website": "https://www.grubstakediner.com",
+        "neighborhood": "Polk Gulch",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Sorella",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian restaurant",
+        "description": "Nob Hill Italian with solid house-made pastas, a cozy room, and a loyal neighborhood following.",
+        "address": "1791 Polk St",
+        "phone": "415-440-5415",
+        "website": "https://www.sorellasf.com",
+        "neighborhood": "Polk Gulch",
+        "notable": "",
+        "reservations": "https://www.opentable.com/r/sorella-reservations-san-francisco?ot_source=Restaurant+website&restref=106030"
+      },
+      {
+        "name": "Dunya Bistro",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Mediterranean bistro and wine bar",
+        "description": "Cozy Polk Street neighborhood gem serving Mediterranean fare alongside a well-chosen wine list.",
+        "address": "1030 Polk St",
+        "phone": "415-885-2510",
+        "website": "https://www.dunyabistro.com",
+        "neighborhood": "Polk Gulch",
+        "notable": ""
+      },
+      {
+        "name": "Amélie",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "French wine bar",
+        "description": "Warm Polk Street wine bar with a Franco-inspired atmosphere, happy-hour deals, and a vegetarian-friendly menu.",
+        "address": "1754 Polk St",
+        "phone": "415-292-6916",
+        "website": "https://www.ameliesf.com",
+        "neighborhood": "Polk Gulch",
+        "notable": "Landmark"
+      },
+      {
+        "name": "RobberBaron",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Neighborhood wine bar",
+        "description": "Unpretentious Polk Street wine bar with an excellent selection and a true neighborhood-gem atmosphere.",
+        "address": "1754 Polk St",
+        "phone": "415-655-9700",
+        "website": "https://www.robberbaronsf.com",
+        "neighborhood": "Polk Gulch",
+        "notable": ""
+      },
+      {
+        "name": "Nob Hill Cafe",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Neighborhood Italian restaurant",
+        "description": "Casual California Street Italian with house-made tiramisu and a loyal neighborhood clientele; walk-ins welcome.",
+        "address": "1152 Taylor St",
+        "phone": "415-776-6500",
+        "website": "https://www.nobhillcafe.com",
+        "neighborhood": "Nob Hill",
+        "notable": ""
+      },
+      {
+        "name": "The Big Four",
+        "cuisineGroup": "Seafood & American",
+        "type": "Classic American steakhouse",
+        "description": "Storied wood-paneled restaurant inside the newly reopened Huntington Hotel, serving beloved classics including its famous chicken pot pie since March 2026.",
+        "address": "1075 California St",
+        "phone": "415-771-1140",
+        "website": "https://www.thehuntington.com/dining",
+        "neighborhood": "Nob Hill",
+        "notable": "New"
+      },
+      {
+        "name": "Tonga Room & Hurricane Bar",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Tiki bar and Polynesian restaurant",
+        "description": "San Francisco institution since 1945 inside the Fairmont Hotel, featuring an indoor lagoon, choreographed rainstorms, and classic tiki cocktails.",
+        "address": "950 Mason St",
+        "phone": "415-772-5278",
+        "website": "https://www.tongaroom.com",
+        "neighborhood": "Nob Hill",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Tahona Mercado",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Mexican market and taqueria",
+        "description": "Nob Hill bottle shop and market with exceptional tacos and a well-curated mezcal and spirits selection.",
+        "address": "1561 Polk St",
+        "phone": "415-702-6080",
+        "website": "https://www.tahonamercado.com",
+        "neighborhood": "Nob Hill",
+        "notable": "",
+        "reservations": "https://resy.com/cities/san-francisco-ca/venues/tahona-mercado"
+      },
+      {
+        "name": "Cordon Bleu",
+        "cuisineGroup": "Asian",
+        "type": "Vietnamese restaurant",
+        "description": "Tiny, no-frills Nob Hill Vietnamese spot known for fast, filling, and affordable lunches and dinners.",
+        "address": "1574 California St",
+        "phone": "415-673-5637",
+        "website": "https://www.cordonbleusf.com",
+        "neighborhood": "Nob Hill",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Ben Thai Cafe",
+        "cuisineGroup": "Asian",
+        "type": "Thai restaurant",
+        "description": "Popular Lower Nob Hill Thai with strong happy-hour specials, standout murder wings, and a casual dining atmosphere.",
+        "address": "1167 Post St",
+        "phone": "415-440-7180",
+        "website": "https://www.benthaisf.com",
+        "neighborhood": "Nob Hill",
+        "notable": ""
+      },
+      {
+        "name": "Mister Jiu's",
+        "cuisineGroup": "Asian",
+        "type": "Contemporary Cantonese restaurant",
+        "description": "Michelin-starred restaurant by chef Brandon Jew serving modern Cantonese cuisine with California twists from a historic Waverly Place address.",
+        "address": "28 Waverly Pl",
+        "phone": "415-857-9688",
+        "website": "https://www.misterjius.com",
+        "neighborhood": "Chinatown",
+        "notable": "Landmark",
+        "reservations": "https://www.exploretock.com/mister-jius/"
+      },
+      {
+        "name": "Four Kings",
+        "cuisineGroup": "Asian",
+        "type": "Cantonese restaurant",
+        "description": "Buzzy Chinatown counter-service spot from Mister Jiu's alums serving wok-fired Cantonese classics to nightly lines since opening in 2024.",
+        "address": "710 Commercial St",
+        "phone": "415-800-8988",
+        "website": "https://www.itsfourkings.com",
+        "neighborhood": "Chinatown",
+        "notable": "New",
+        "reservations": "https://www.opentable.com/r/four-kings-san-francisco"
+      },
+      {
+        "name": "Z&Y Restaurant",
+        "cuisineGroup": "Asian",
+        "type": "Sichuan restaurant",
+        "description": "Chinatown Michelin-recommended Sichuan institution famous for fiery dishes and one of the longest lines on Jackson Street.",
+        "address": "655 Jackson St",
+        "phone": "415-981-8988",
+        "website": "https://www.zandyrestaurant.com",
+        "neighborhood": "Chinatown",
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/restref/client/?rid=112069&restref=112069"
+      },
+      {
+        "name": "Z&Y Peking Duck",
+        "cuisineGroup": "Asian",
+        "type": "Peking duck restaurant",
+        "description": "Sibling to Z&Y Restaurant, dedicated to expertly roasted Peking duck served whole or by course with traditional accompaniments.",
+        "address": "606 Jackson St",
+        "phone": "415-986-0200",
+        "website": "https://www.zandypeking.com",
+        "neighborhood": "Chinatown",
+        "notable": ""
+      },
+      {
+        "name": "Hon's Wun-Tun House",
+        "cuisineGroup": "Asian",
+        "type": "Cantonese noodle house",
+        "description": "Chinatown staple open from 9 a.m. for delicious wonton noodle soup and classic Cantonese rice plates at value prices.",
+        "address": "648 Kearny St",
+        "phone": "415-433-3966",
+        "website": "https://www.honswuntunhouse.com",
+        "neighborhood": "Chinatown",
+        "notable": "Landmark"
+      },
+      {
+        "name": "R&G Lounge",
+        "cuisineGroup": "Asian",
+        "type": "Cantonese seafood restaurant",
+        "description": "Multi-level Chinatown institution celebrated for Cantonese seafood, garlic noodles, and lobster with sticky fried rice.",
+        "address": "631 Kearny St",
+        "phone": "415-982-7877",
+        "website": "https://www.rnglounge.com",
+        "neighborhood": "Chinatown",
+        "notable": "Landmark"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Fairmont San Francisco",
+        "type": "Historic luxury hotel",
+        "description": "San Francisco's grandest landmark hotel atop Nob Hill, open since 1907, offering 591 rooms, panoramic bay views, and home to the Tonga Room & Hurricane Bar.",
+        "address": "950 Mason St",
+        "phone": "415-772-5000",
+        "website": "https://www.fairmont.com/san-francisco",
+        "neighborhood": "Nob Hill",
+        "notable": "Landmark"
+      },
+      {
+        "name": "InterContinental Mark Hopkins San Francisco",
+        "type": "Historic luxury hotel",
+        "description": "Landmark Nob Hill hotel celebrating its centennial in 2026, featuring 380 rooms, the Top of the Mark rooftop bar, and sweeping city views from one Nob Hill.",
+        "address": "999 California St",
+        "phone": "415-392-3434",
+        "website": "https://www.intercontinentalmarkhopkins.com",
+        "neighborhood": "Nob Hill",
+        "notable": "Landmark"
+      },
+      {
+        "name": "The Ritz-Carlton, San Francisco",
+        "type": "Luxury hotel",
+        "description": "AAA Five Diamond hotel in a landmark 1909 Neoclassical building on Nob Hill, home to the newly debuting Bruma cocktail lounge opening October 12, 2026.",
+        "address": "600 Stockton St",
+        "phone": "415-296-7465",
+        "website": "https://www.ritzcarlton.com/sanfrancisco",
+        "neighborhood": "Nob Hill",
+        "notable": "Landmark"
+      },
+      {
+        "name": "The Huntington Hotel",
+        "type": "Boutique luxury hotel",
+        "description": "Iconic 100-year-old Nob Hill landmark reopened in March 2026 after a major Ken Fulk–led renovation, with 143 rooms, the revived Big Four restaurant, Arabella's bar, and a three-level Nob Hill Spa.",
+        "address": "1075 California St",
+        "phone": "415-474-5400",
+        "website": "https://www.thehuntington.com",
+        "neighborhood": "Nob Hill",
+        "notable": "New"
+      },
+      {
+        "name": "Stanford Court San Francisco",
+        "type": "Full-service hotel",
+        "description": "Well-appointed four-star hotel at the crest of Nob Hill on California Street, steps from the cable car and Grace Cathedral.",
+        "address": "905 California St",
+        "phone": "415-989-3500",
+        "website": "https://www.stanfordcourt.com",
+        "neighborhood": "Nob Hill",
+        "notable": ""
+      },
+      {
+        "name": "Nob Hill Hotel",
+        "type": "Boutique hotel",
+        "description": "Intimate 52-room Victorian-style boutique hotel on Hyde Street with ornate décor in the heart of the Nob Hill neighborhood.",
+        "address": "835 Hyde St",
+        "phone": "415-885-2987",
+        "website": "https://www.nobhillhotel.com",
+        "neighborhood": "Nob Hill",
+        "notable": ""
+      }
+    ],
+    "shops": [
+      {
+        "name": "Russian Hill Bookstore",
+        "shopGroup": "Books & Literature",
+        "type": "Independent bookstore",
+        "description": "Indie bookstore on Polk Street since 1974 stocking new, used, and rare books alongside stationery, greeting cards, and gifts from local artists.",
+        "address": "2162 Polk St",
+        "phone": "415-929-0997",
+        "website": "https://www.russianhillbookstore.com",
+        "neighborhood": "Polk Gulch",
+        "notable": "Landmark"
+      },
+      {
+        "name": "On Waverly",
+        "shopGroup": "Books & Literature",
+        "type": "Asian and Asian-American bookstore",
+        "description": "Chinatown bookshop specializing in Asian and Asian-American literature, art books, gifts, and ceramics.",
+        "address": "826 Washington St",
+        "phone": "415-982-6500",
+        "website": "https://www.onwaverlybooks.com",
+        "neighborhood": "Chinatown",
+        "notable": ""
+      },
+      {
+        "name": "Lola",
+        "shopGroup": "Home & Gifts",
+        "type": "Gift and novelty shop",
+        "description": "Cheerful Polk Street shop stocking funny greeting cards, quirky socks, small gifts, and locally made accessories.",
+        "address": "2162 Polk St",
+        "phone": "415-474-5652",
+        "website": "https://www.shoplolasf.com",
+        "neighborhood": "Polk Gulch",
+        "notable": ""
+      },
+      {
+        "name": "Cheese Plus",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Specialty cheese and provisions shop",
+        "description": "Russian Hill cheese store and sandwich window with a curated selection of artisan cheeses, charcuterie, pantry items, and made-to-order sandwiches.",
+        "address": "2001 Polk St",
+        "phone": "415-921-2001",
+        "website": "https://www.cheeseplus.com",
+        "neighborhood": "Russian Hill",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Picnic SF",
+        "shopGroup": "Home & Gifts",
+        "type": "Local gift and lifestyle boutique",
+        "description": "Polk Street boutique curating a wide selection of locally made gifts, homeware, clothing, and apparel from Bay Area artists.",
+        "address": "1808 Polk St",
+        "phone": "415-800-7768",
+        "website": "https://www.picnicsf.com",
+        "neighborhood": "Russian Hill",
+        "notable": ""
+      },
+      {
+        "name": "Upcider",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Craft cider bar and bottle shop",
+        "description": "Polk Gulch spot with a second-floor bar area overlooking the street, dedicated to craft cider on tap and an extensive bottle selection.",
+        "address": "1160 Polk St",
+        "phone": "415-896-6300",
+        "website": "https://www.upcidersf.com",
+        "neighborhood": "Polk Gulch",
+        "notable": ""
+      },
+      {
+        "name": "Sino-American Books & Arts",
+        "shopGroup": "Books & Literature",
+        "type": "Chinese-language bookstore",
+        "description": "Long-established Chinatown shop carrying Chinese-language books, art supplies, calligraphy materials, and cultural gifts.",
+        "address": "751 Jackson St",
+        "phone": "415-982-8815",
+        "website": "",
+        "neighborhood": "Chinatown",
+        "notable": "Landmark"
+      },
+      {
+        "name": "The Wok Shop",
+        "shopGroup": "Home & Gifts",
+        "type": "Asian cookware and kitchen supply store",
+        "description": "Chinatown institution stocking a vast selection of woks, clay pots, bamboo steamers, and Chinese kitchen equipment since 1969.",
+        "address": "718 Grant Ave",
+        "phone": "415-989-3797",
+        "website": "https://www.wokshop.com",
+        "neighborhood": "Chinatown",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Ten Ren Tea",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Specialty tea shop",
+        "description": "Chinatown outpost of the renowned Taiwanese tea brand, offering a wide range of loose-leaf oolong, green, and specialty teas.",
+        "address": "949 Grant Ave",
+        "phone": "415-362-0656",
+        "website": "https://www.tenren.com",
+        "neighborhood": "Chinatown",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Harper & Rye",
+        "shopGroup": "Bars & Wine Bars",
+        "type": "Cocktail bar",
+        "description": "Spacious Polk Gulch cocktail bar with an old-fashioned woody feel and a well-stocked back bar ideal for first dates or group gatherings.",
+        "address": "1695 Polk St",
+        "phone": "415-562-7493",
+        "website": "https://www.harperandrye.com",
+        "neighborhood": "Polk Gulch",
+        "notable": ""
+      }
+    ],
+    "artEntertainment": [
+      {
+        "name": "Grace Cathedral",
+        "venueGroup": "Museums & Cultural",
+        "type": "Gothic Episcopal cathedral",
+        "description": "Nob Hill's landmark French Gothic cathedral famed for its stained glass, two indoor and outdoor labyrinths, and year-round arts and cultural programming.",
+        "address": "1100 California St",
+        "phone": "415-749-6300",
+        "website": "https://www.gracecathedral.org",
+        "neighborhood": "Nob Hill",
+        "notable": "Landmark"
+      },
+      {
+        "name": "The Masonic (SF Masonic Auditorium)",
+        "venueGroup": "Music Venues",
+        "type": "Concert and event venue",
+        "description": "3,481-seat Nob Hill auditorium operated by Live Nation, hosting major touring acts including Danny Elfman, The Chicks, and Rise Against in October 2026.",
+        "address": "1111 California St",
+        "phone": "415-776-4702",
+        "website": "https://www.sfmasonic.com",
+        "neighborhood": "Nob Hill",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Cable Car Museum",
+        "venueGroup": "Museums & Cultural",
+        "type": "Transportation museum",
+        "description": "Free Nob Hill museum housed in the working cable car powerhouse at Mason and Washington, with antique cars, underground cable viewing, and exhibits on the world's last manually operated cable car system.",
+        "address": "1201 Mason St",
+        "phone": "415-474-1887",
+        "website": "https://www.cablecarmuseum.org",
+        "neighborhood": "Nob Hill",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Chinese Historical Society of America",
+        "venueGroup": "Museums & Cultural",
+        "type": "History museum",
+        "description": "The oldest institution in the country dedicated to Chinese American history, housed in the landmark Julia Morgan–designed Chinatown YWCA building at 965 Clay Street; currently featuring a Bruce Lee exhibit.",
+        "address": "965 Clay St",
+        "phone": "415-391-1188",
+        "website": "https://www.chsa.org",
+        "neighborhood": "Chinatown",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Chinese Culture Center of San Francisco",
+        "venueGroup": "Museums & Cultural",
+        "type": "Cultural center and art gallery",
+        "description": "Chinatown cultural center on the third floor of the Hilton San Francisco Union Square offering rotating art exhibitions and educational programs on Chinese and Chinese-American culture.",
+        "address": "750 Kearny St, 3rd Floor",
+        "phone": "415-986-1822",
+        "website": "https://www.cccsf.us",
+        "neighborhood": "Chinatown",
+        "notable": ""
+      },
+      {
+        "name": "Gefen Gallery",
+        "venueGroup": "Art Galleries",
+        "type": "Contemporary art gallery",
+        "description": "Nob Hill gallery showcasing exclusive work from internationally acclaimed and emerging contemporary artists across multiple exhibition rooms.",
+        "address": "77 Geary St",
+        "phone": "415-984-0090",
+        "website": "https://www.gefinegalleries.com",
+        "neighborhood": "Nob Hill",
+        "notable": ""
+      },
+      {
+        "name": "Top of the Mark",
+        "venueGroup": "Music Venues",
+        "type": "Rooftop cocktail lounge",
+        "description": "Legendary 19th-floor cocktail lounge atop the InterContinental Mark Hopkins celebrating its centennial with a revived 100-Martini program and sweeping views of the Golden Gate, Alcatraz, and downtown.",
+        "address": "999 California St",
+        "phone": "415-392-3434",
+        "website": "https://www.topofthemark.com",
+        "neighborhood": "Nob Hill",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Pacific Heritage Museum",
+        "venueGroup": "Museums & Cultural",
+        "type": "History and art museum",
+        "description": "Free Chinatown museum in the historic U.S. Sub-Treasury building presenting rotating exhibits on the art and culture of Pacific Rim nations.",
+        "address": "608 Commercial St",
+        "phone": "415-399-1124",
+        "website": "https://www.bankofthewest.com/pacificheritagemuseum",
+        "neighborhood": "Chinatown",
+        "notable": ""
+      }
+    ],
+    "gymsRecreation": [
+      {
+        "name": "Crunch Fitness – Polk St",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service gym",
+        "description": "Full-service gym on Polk Street in Russian Hill offering strength equipment, cardio machines, cycling classes, and a range of group fitness programs.",
+        "address": "2330 Polk St",
+        "phone": "415-409-3610",
+        "website": "https://www.crunch.com",
+        "neighborhood": "Russian Hill",
+        "notable": ""
+      },
+      {
+        "name": "Mighty Pilates Russian Hill",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Reformer Pilates studio",
+        "description": "Women-owned Polk Street Pilates studio offering reformer-based group classes including Power Re:Form and Booty & Core, with recent sessions in June 2026.",
+        "address": "2022 Polk St",
+        "phone": "415-725-0577",
+        "website": "https://www.mightypilates.com",
+        "neighborhood": "Polk Gulch",
+        "notable": ""
+      },
+      {
+        "name": "Nob Hill Yoga",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Yoga and Pilates studio",
+        "description": "Intimate Nob Hill studio with highly rated full-body flow and Pilates classes and a welcoming, neighborhood-focused community.",
+        "address": "1106 Pacific Ave",
+        "phone": "415-674-2478",
+        "website": "https://www.nobhillyoga.com",
+        "neighborhood": "Nob Hill",
+        "notable": ""
+      },
+      {
+        "name": "Live Fit Gym – Polk Street",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service neighborhood gym",
+        "description": "Family-owned gym on Polk Street in the Polk Gulch corridor offering certified personal training, squat racks, TRX, boxing, yoga, HIIT, and Pilates classes.",
+        "address": "1455 Polk St",
+        "phone": "415-829-5480",
+        "website": "https://www.livefitgym.com",
+        "neighborhood": "Polk Gulch",
+        "notable": ""
+      },
+      {
+        "name": "Orangetheory Fitness Russian Hill",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Heart-rate-based interval training studio",
+        "description": "Science-backed group fitness studio in Russian Hill blending treadmill, rowing, and weight-floor intervals into coach-led 60-minute sessions.",
+        "address": "2200 Polk St",
+        "phone": "415-889-9064",
+        "website": "https://www.orangetheory.com",
+        "neighborhood": "Russian Hill",
+        "notable": ""
+      },
+      {
+        "name": "MoveSF",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Boutique fitness studio",
+        "description": "Highly rated Nob Hill boutique gym offering varied group fitness classes with an emphasis on community and personalized coaching.",
+        "address": "1354 Bush St",
+        "phone": "415-673-6683",
+        "website": "https://www.movesf.com",
+        "neighborhood": "Nob Hill",
+        "notable": ""
+      },
+      {
+        "name": "Alice Marble Tennis Courts",
+        "venueGroup": "Sports & Courts",
+        "type": "Public tennis courts",
+        "description": "Four free public tennis courts atop Russian Hill with panoramic views of the Golden Gate Bridge and the Bay, operated by SF Rec & Park.",
+        "address": "1000 Macondray Ln",
+        "phone": "415-831-2700",
+        "website": "https://www.sfrecpark.org",
+        "neighborhood": "Russian Hill",
+        "notable": ""
+      },
+      {
+        "name": "Ina Coolbrith Park",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "Neighborhood park",
+        "description": "Terraced Russian Hill hilltop park with spectacular views of the Bay, Telegraph Hill, and Coit Tower — a favorite spot for morning walks and picnics.",
+        "address": "Taylor St & Vallejo St",
+        "phone": "415-831-2700",
+        "website": "https://www.sfrecpark.org",
+        "neighborhood": "Russian Hill",
+        "notable": ""
+      },
+      {
+        "name": "Huntington Park",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "Public park",
+        "description": "Serene Nob Hill square at the top of California Street, anchored by the Fountain of the Tortoises and surrounded by Grace Cathedral and the city's grandest hotels.",
+        "address": "1 Taylor St",
+        "phone": "415-831-2700",
+        "website": "https://www.sfrecpark.org",
+        "neighborhood": "Nob Hill",
+        "notable": ""
+      },
+      {
+        "name": "Nob Hill Spa",
+        "venueGroup": "Pools & Aquatics",
+        "type": "Luxury spa with pool",
+        "description": "Newly renovated three-level destination spa inside the Huntington Hotel, featuring an indoor pool with city views, 12 treatment rooms, saunas, steam rooms, and a fitness center.",
+        "address": "1075 California St",
+        "phone": "415-345-2888",
+        "website": "https://www.thehuntington.com/nob-hill-spa",
+        "neighborhood": "Nob Hill",
+        "notable": "New"
+      }
+    ]
+  },
+  "weather": {
+    "issuedOn": "2026-12-04",
+    "source": "National Weather Service",
+    "days": [
+      {
+        "date": "2026-12-04",
+        "high": 58,
+        "low": 47,
+        "summary": "Chance Light Rain then Sunny",
+        "condition": "rain",
+        "precip": 28
+      },
+      {
+        "date": "2026-12-05",
+        "high": 57,
+        "low": 47,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-06",
+        "high": 54,
+        "low": 45,
+        "summary": "Slight Chance Light Rain",
+        "condition": "rain",
+        "precip": 15
+      },
+      {
+        "date": "2026-12-07",
+        "high": 58,
+        "low": 48,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 1
+      },
+      {
+        "date": "2026-12-08",
+        "high": 58,
+        "low": 48,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-09",
+        "high": 58,
+        "low": 49,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 3
+      },
+      {
+        "date": "2026-12-10",
+        "high": 60,
+        "low": 51,
+        "summary": "Chance Light Rain",
+        "condition": "rain",
+        "precip": 38
+      }
+    ]
+  }
+}

@@ -1,0 +1,731 @@
+{
+  "clusterSlug": "ennis",
+  "clusterName": "Ennis",
+  "weekOf": "2026-12-04",
+  "topStories": [
+    {
+      "headline": "Prosecutors File Multiple Charges Against Ellis County Commissioner Matt Zajic",
+      "dek": "Rockwall County prosecutors are pressing forward with misdemeanor and felony charges against Precinct 2 Commissioner Matt Zajic, stemming from an incident at the Ennis Walmart in June.",
+      "body": "Prosecutors moved this week to formally file multiple charges against Ellis County Precinct 2 Commissioner Matt Zajic, according to a report published December 2 by the Waxahachie Daily Light. The charges are connected to a shoplifting incident at the Ennis Walmart on the evening of June 11, 2026, when Zajic was first arrested by the Ennis Police Department on a Class B misdemeanor theft charge.\n\nThe case escalated significantly when Zajic was indicted on November 18 by Rockwall District Attorney Kenda Culpepper on multiple misdemeanor charges and an additional felony count, as reported by the Ennis Daily News. Each charge in the indictment traces back to the same June incident at the Walmart.\n\nZajic was appointed to the Precinct 2 seat in May after the departure of former Commissioner Lane Grayson, and had won a runoff election earlier in the spring. He was sworn in on May 27 and would normally have waited until after the November general election to take office, but was appointed to fill the unexpired term. His seat gives him a voice in overseeing a county budget exceeding $200 million.\n\nZajic has not publicly commented on the charges. The case continues to draw scrutiny across Ellis County as residents and fellow commissioners watch how the legal proceedings unfold heading into the new year.",
+      "sourceUrl": "https://www.waxahachietx.com/2026/12/02/news/h1-prosecutor-files-multiple-charges-against-county-commissioner-h1/",
+      "sourceName": "Waxahachie Daily Light",
+      "tags": [
+        "Ellis County",
+        "government",
+        "crime",
+        "commissioners court"
+      ]
+    },
+    {
+      "headline": "Ennis Public Theatre Brings Holiday Chaos to Downtown With 'The Best Christmas Pageant Ever'",
+      "dek": "The beloved family comedy runs December 4–13 at EPT's historic downtown venue on North Dallas Street.",
+      "body": "Ennis Public Theatre is staging 'The Best Christmas Pageant Ever,' the classic holiday comedy adapted from Barbara Robinson's book, with performances running December 4 through 13, 2026. The show features evening performances on December 4, 5, 10, and 11 at 7:30 p.m., and matinees on December 6, 12, and 13 at 2:30 p.m. The theatre is located at 113 N. Dallas St. in downtown Ennis.\n\nThe production tells the story of the Herdman children — the most feared and unruly kids in town — who bully their way into the lead roles of a church Christmas pageant and upend everything anyone thought they knew about the holiday tradition. The comedy is recommended for audiences of all ages.\n\nTickets are priced at $16 for adults and $13 for seniors, military, and students. Tickets can be purchased online through Tickets to the City or at the box office by calling (972) 878-7529. The online box office closes two hours before curtain. EPT has enjoyed a banner year in 2026, with nearly every production selling out.\n\nThe theatre is also one of two downtown Ennis venues presenting live holiday programming this month, alongside Theatre Rocks, which is staging 'Georgiana and Kitty: Christmas at Pemberley' through December 19 at 505 NW Main St.",
+      "sourceUrl": "https://buy.ticketstothecity.com/purchase.php?date_id=73152&section_id=17372",
+      "sourceName": "Tickets to the City / Ennis Public Theatre",
+      "tags": [
+        "arts",
+        "theatre",
+        "holiday",
+        "downtown Ennis"
+      ]
+    },
+    {
+      "headline": "H-E-B Announces Plans to Replace Ennis Store With 112,000-Square-Foot Supermarket",
+      "dek": "The San Antonio-based grocer will build a new location at North Sonoma Trail and East Ennis Avenue, more than doubling the size of the downtown store it has operated since 1972.",
+      "body": "H-E-B confirmed in late October plans to replace its downtown Ennis store at 101 S. Clay St. with a new 112,000-square-foot location at the corner of North Sonoma Trail and East Ennis Avenue. The investment is valued at approximately $38.2 million, according to reporting by MySanAntonio.com published November 19.\n\nThe new store will be more than twice the size of the existing location, which H-E-B has operated in Ennis since 1972. Construction is expected to begin in mid-2027, with the new store projected to open in late 2028. The current downtown location will remain open and fully operational until the new store is ready.\n\nAmong the planned features are a full-service pharmacy with a drive-through, curbside pickup, home delivery, South Flo Pizza, and a bakery offering handmade artisan breads and warm tortillas made in-store daily. H-E-B said store partners will have the opportunity to transition to the new location, with additional job postings going live on the company's careers page as positions become available.\n\nEnnis has seen rapid population growth, reaching approximately 26,000 residents as of mid-2025, up more than 25 percent from the 2020 census. No decision has been announced for the existing downtown property once it closes.",
+      "sourceUrl": "https://www.mysanantonio.com/business/article/heb-ennis-texas-22539645.php",
+      "sourceName": "MySA / San Antonio Express-News",
+      "tags": [
+        "business",
+        "retail",
+        "development",
+        "Ennis"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Ennis Public Theatre: The Best Christmas Pageant Ever",
+      "startDate": "2026-12-04",
+      "date": "Thursday, December 4 – Sunday, December 13",
+      "time": "7:30 PM (Thu–Fri evenings); 2:30 PM (Sat–Sun matinees)",
+      "location": "Ennis Public Theatre, 113 N. Dallas St., Downtown Ennis",
+      "description": "Ennis Public Theatre presents this all-ages holiday comedy through December 13. Tickets are $16 for adults and $13 for seniors, students, and military; call (972) 878-7529 or book online.",
+      "sourceUrl": "https://buy.ticketstothecity.com/purchase.php?date_id=73152&section_id=17372",
+      "sourceName": "Ennis Public Theatre / Tickets to the City"
+    },
+    {
+      "title": "Ennis Holiday Movie Night — The Polar Express",
+      "startDate": "2026-12-05",
+      "date": "Saturday, December 5",
+      "time": "7:15 PM",
+      "location": "Minnie McDowal Park, Downtown Ennis",
+      "description": "Free outdoor screening of The Polar Express at Minnie McDowal Park in Downtown Ennis, part of the Lights of Ennis holiday series.",
+      "sourceUrl": "https://www.visitennistexas.com/lightsofennis",
+      "sourceName": "Visit Ennis Texas"
+    },
+    {
+      "title": "Lucky's C.C. Car Show",
+      "startDate": "2026-12-05",
+      "date": "Saturday, December 5",
+      "time": "",
+      "location": "Downtown Ennis, 201 NW Main St.",
+      "description": "Cars, trucks, hot rods, rat rods, customs, lowriders, and motorcycles on display for a good cause. Bring an unwrapped toy, enjoy live music, and browse food truck options.",
+      "sourceUrl": "https://texashighways.com/events/results/?city=ENNIS",
+      "sourceName": "Texas Highways"
+    },
+    {
+      "title": "Subiefest Texas 2026 at Texas Motorplex",
+      "startDate": "2026-12-12",
+      "date": "Saturday, December 12",
+      "time": "10:00 AM – 5:00 PM",
+      "location": "Texas Motorplex, Ennis",
+      "description": "The biggest Subaru enthusiast festival in Texas returns to the Motorplex with an all-Subaru car show, autocross, a new quarter-mile drag racing bracket, vendor booths, and giveaways.",
+      "sourceUrl": "https://www.subiefest.com/texas/",
+      "sourceName": "Subiefest Texas"
+    },
+    {
+      "title": "Christmas Candlelight String Quartet",
+      "startDate": "2026-12-12",
+      "date": "Saturday, December 12",
+      "time": "7:00 PM – 8:30 PM",
+      "location": "Minnie McDowal Park, Downtown Ennis",
+      "description": "A free outdoor holiday concert featuring live string quartet music in a festive downtown setting, part of the Lights of Ennis series.",
+      "sourceUrl": "https://www.visitennistexas.com/lightsofennis",
+      "sourceName": "Visit Ennis Texas"
+    },
+    {
+      "title": "District 8 Farm & Ranch Seminar — Ellis County",
+      "startDate": "2026-12-10",
+      "date": "Thursday, December 10",
+      "time": "Various times",
+      "location": "Texas A&M AgriLife Extension, 2675 W. US-HWY 287 BUS, Waxahachie",
+      "description": "In-person pesticide CEU seminar offering eight hours of certification credits across General, IPM, and Laws & Regulations categories. Registration fee is $60; RSVP by December 7 at (972) 825-5175.",
+      "sourceUrl": "https://agrilifeextension.tamu.edu/counties/ellis-county/",
+      "sourceName": "Texas A&M AgriLife Extension, Ellis County"
+    },
+    {
+      "title": "Teen Holiday Houses at Ennis Public Library",
+      "startDate": "2026-12-21",
+      "date": "Monday, December 21",
+      "time": "3:00 PM – 4:00 PM",
+      "location": "Ennis Public Library, 501 W. Ennis Ave.",
+      "description": "Teens in grades 6–12 are invited to build graham cracker holiday houses at the library. The free event is sponsored by Friends of the Ennis Public Library; registration required — call (972) 875-5360.",
+      "sourceUrl": "https://www.ennistx.gov/events/103120/",
+      "sourceName": "City of Ennis"
+    },
+    {
+      "title": "Ennis ISD Winter Break",
+      "startDate": "2026-12-21",
+      "date": "Monday, December 21 – Friday, January 1",
+      "time": "",
+      "location": "Ennis Independent School District",
+      "description": "All Ennis ISD campuses are closed for the winter holiday break. Students return in January 2027. An early release day precedes the break on Friday, December 18.",
+      "sourceUrl": "https://www.ennis.k12.tx.us/?vm=r",
+      "sourceName": "Ennis ISD"
+    }
+  ],
+  "moreNews": [
+    {
+      "headline": "Ellis County Burn Ban Has Been Lifted",
+      "body": "Ellis County is no longer under a burn ban, according to a current notice posted on the county's official alerts page. The notice, listed as effective immediately, replaces an earlier ban that had been in place. Residents with questions about outdoor burning rules should check with the Ellis County government website for updated conditions.",
+      "sourceUrl": "https://www.elliscountytx.gov/civicalerts.aspx?ARC=L&What=1&CC=0",
+      "sourceName": "Ellis County, TX — CivicEngage",
+      "tags": [
+        "Ellis County",
+        "public safety"
+      ]
+    },
+    {
+      "headline": "Ennis ISD Names Trent Dowd Deputy Superintendent",
+      "body": "Ennis ISD announced that Trent Dowd has been named the district's new Deputy Superintendent, as highlighted on the district's homepage in recent weeks. Dowd brings more than 20 years of experience in education to the role. The appointment comes as the district continues to build out its central office leadership team under Interim Superintendent Keith Boles.",
+      "sourceUrl": "https://www.ennis.k12.tx.us/?vm=r",
+      "sourceName": "Ennis ISD",
+      "tags": [
+        "Ennis ISD",
+        "education",
+        "administration"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prosecutor files multiple charges against county commissioner",
+      "url": "https://www.waxahachietx.com/2026/12/02/news/h1-prosecutor-files-multiple-charges-against-county-commissioner-h1/",
+      "publication": "Waxahachie Daily Light"
+    },
+    {
+      "title": "Felony charges added to Zajic list",
+      "url": "https://www.ennisdailynews.com/",
+      "publication": "Ennis Daily News"
+    },
+    {
+      "title": "Commissioner Matt Zajic arrested on theft charge",
+      "url": "https://www.waxahachiesun.com/news/commissioner-matt-zajic-arrested-on-theft-charge/article_1c7de7e5-968a-4148-94fe-e4090d224bfe.html",
+      "publication": "Waxahachie Sun"
+    },
+    {
+      "title": "The Best Christmas Pageant Ever — ticket page",
+      "url": "https://buy.ticketstothecity.com/purchase.php?date_id=73152&section_id=17372",
+      "publication": "Tickets to the City / Ennis Public Theatre"
+    },
+    {
+      "title": "H-E-B plans a new, larger store in this Texas town after 50 years",
+      "url": "https://www.mysanantonio.com/business/article/heb-ennis-texas-22539645.php",
+      "publication": "MySA / San Antonio Express-News"
+    },
+    {
+      "title": "H-E-B Reveals Plans For Larger Store In Ennis, Texas",
+      "url": "https://theshelbyreport.com/2026/10/27/h-e-b-reveals-plans-for-larger-store-in-ennis-texas/",
+      "publication": "The Shelby Report"
+    },
+    {
+      "title": "H-E-B plans to bring bigger store to North Texas city",
+      "url": "https://www.yahoo.com/news/articles/h-e-b-plans-bring-202146570.html",
+      "publication": "Yahoo News / Dallas Morning News"
+    },
+    {
+      "title": "Lights of Ennis — Holiday Events",
+      "url": "https://www.visitennistexas.com/lightsofennis",
+      "publication": "Visit Ennis Texas"
+    },
+    {
+      "title": "Subiefest Texas 2026",
+      "url": "https://www.subiefest.com/texas/",
+      "publication": "Subiefest Texas"
+    },
+    {
+      "title": "Lucky's C.C. Car Show / Upcoming Events in Ennis",
+      "url": "https://texashighways.com/events/results/?city=ENNIS",
+      "publication": "Texas Highways"
+    },
+    {
+      "title": "District 8 Farm & Ranch Seminar — December 10, 2026",
+      "url": "https://agrilifeextension.tamu.edu/counties/ellis-county/",
+      "publication": "Texas A&M AgriLife Extension, Ellis County"
+    },
+    {
+      "title": "Teen Activity: Holiday Houses",
+      "url": "https://www.ennistx.gov/events/103120/",
+      "publication": "City of Ennis"
+    },
+    {
+      "title": "Ennis ISD — District Headlines",
+      "url": "https://www.ennis.k12.tx.us/?vm=r",
+      "publication": "Ennis ISD"
+    },
+    {
+      "title": "Ellis County Alerts — Burn Ban Status",
+      "url": "https://www.elliscountytx.gov/civicalerts.aspx?ARC=L&What=1&CC=0",
+      "publication": "Ellis County, TX"
+    }
+  ],
+  "directory": {
+    "restaurants": [
+      {
+        "name": "Bubba's BBQ & Steakhouse",
+        "cuisineGroup": "Seafood & American",
+        "type": "Barbecue and steakhouse",
+        "description": "Family-owned Texas BBQ landmark established in 1988, serving hand-cut steaks, brisket, prime rib, and a full salad bar just off I-45.",
+        "address": "210 S Interstate Hwy 45, Ennis, TX 75119",
+        "phone": "(972) 875-0036",
+        "website": "https://bubbasbbqandsteakhouse.com",
+        "neighborhood": "Ennis",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Fern In The Wild",
+        "cuisineGroup": "Seafood & American",
+        "type": "Modern American restaurant and retail",
+        "description": "Contemporary farm-to-table restaurant and retail shop in historic downtown Ennis, serving lunch, dinner, brunch, craft cocktails, and specialty coffees.",
+        "address": "211 W Knox St, Ennis, TX 75119",
+        "phone": "(972) 878-6868",
+        "website": "https://ferninthewild.com",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Ruston Cattle Company",
+        "cuisineGroup": "Seafood & American",
+        "type": "Steakhouse",
+        "description": "Upscale steakhouse known for locally raised Wagyu, irresistible sides, and a whiskey-focused bar, open for dinner Tuesday through Sunday.",
+        "address": "3701 N I-45 Frontage Rd, Ennis, TX 75119",
+        "phone": "(469) 218-6280",
+        "website": "https://rustoncattlecompany.com",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Ashleigh's Downtown Kitchen + Bar",
+        "cuisineGroup": "Pizza & Sandwiches",
+        "type": "Pizzeria and full bar",
+        "description": "Downtown Ennis pizzeria and cocktail bar serving handmade meatballs, wood-fired pizzas, craft cocktails, and wines in a lively atmosphere.",
+        "address": "119 S Dallas St, Ennis, TX 75119",
+        "phone": "(469) 881-1040",
+        "website": "https://ashleighsdowntown.com",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Bella Italia",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian restaurant and bar",
+        "description": "Long-running Ennis Italian restaurant serving pasta, pizza, and grill dishes with a full bar, open Tuesday through Sunday.",
+        "address": "105 S Kaufman St, Ennis, TX 75119",
+        "phone": "(972) 875-7571",
+        "website": "https://bellaitaliaennistx.com",
+        "neighborhood": "Ennis",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Cotton Patch Cafe",
+        "cuisineGroup": "Seafood & American",
+        "type": "Southern comfort food chain",
+        "description": "Texas-born family chain serving scratch-made comfort food, chicken fried steak, and hearty Southern plates, open daily off I-45.",
+        "address": "706 N I-45, Ennis, TX 75119",
+        "phone": "(972) 875-8591",
+        "website": "https://cottonpatch.com/locations/tx/ennis/706-n-i-45",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Bluebonnet City Grill",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "American diner and grill",
+        "description": "Home-style Texas diner two blocks from historic downtown, known for chicken fried steak, homemade pies, and breakfast plates.",
+        "address": "305 SW Main St, Suite C, Ennis, TX 75119",
+        "phone": "(469) 881-1812",
+        "website": "https://bluebonnetcitygrill.com",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Fiesta Grill",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Tex-Mex restaurant",
+        "description": "Family-owned Tex-Mex staple in Ennis since 1997, serving enchiladas, fajitas, margaritas, and tortilla soup.",
+        "address": "309 S Kaufman St, Ennis, TX 75119",
+        "phone": "(972) 875-7620",
+        "website": "https://fiestagrilltx.com",
+        "neighborhood": "Ennis",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Hilda's Kitchen",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "Mexican breakfast and lunch cafe",
+        "description": "Casual Mexican cafe open early morning through afternoon, celebrated for homemade tortillas, breakfast burritos, and Tex-Mex plates.",
+        "address": "509 E Ennis Ave, Ennis, TX 75119",
+        "phone": "(972) 875-2370",
+        "website": "https://hildaskitchen.biz",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Watami Sushi Hibachi",
+        "cuisineGroup": "Asian",
+        "type": "Japanese sushi and hibachi restaurant",
+        "description": "Ennis's Japanese dining destination serving sushi rolls, hibachi entrées, and ramen, with a trendy atmosphere.",
+        "address": "1012 E Ennis Ave, Suite A, Ennis, TX 75119",
+        "phone": "(972) 876-4056",
+        "website": "https://watamisushiennis.com",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Tequila Y Tacos Cantina & Taqueria",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Mexican cantina and taqueria",
+        "description": "Lively downtown cantina serving specialty tacos, cantina wings, and margaritas, open daily with extended late-night hours on weekends.",
+        "address": "301 W Ennis Ave, Suite A, Ennis, TX 75119",
+        "phone": "(469) 456-0300",
+        "website": "https://tequilaytacoscantinataqueriatx.com",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "The Backyard",
+        "cuisineGroup": "Other",
+        "type": "Food truck park",
+        "description": "Outdoor food truck park in historic downtown Ennis hosting a rotating lineup of local vendors, open Monday through Saturday.",
+        "address": "115 SW Main St, Ennis, TX 75119",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Kolache Depot Bakery",
+        "cuisineGroup": "Bakeries & Desserts",
+        "type": "Czech-Texas bakery",
+        "description": "Early-morning Czech kolache bakery open daily from 5 AM, serving fresh pastries, savory kolaches, sandwiches, and salads.",
+        "address": "1103 E Ennis Ave, Ennis, TX 75119",
+        "phone": "(972) 875-8364",
+        "website": "https://kolachedepotbakery.com",
+        "neighborhood": "Ennis",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Sugar Ridge Winery",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Family winery and tasting room",
+        "description": "Laid-back rural winery outside Ennis offering sweet and fruit-forward wines, tastings, and a covered patio with fireplace, open Saturdays and Sundays.",
+        "address": "353 Sugar Ridge Rd, Ennis, TX 75119",
+        "phone": "(469) 716-8961",
+        "website": "https://guide.txwinelover.com/texas/ennis/texas-wineries/sugar-ridge-winery",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "La Zacatecana",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Authentic Mexican restaurant",
+        "description": "Casual, affordable Mexican restaurant in downtown Ferris, known for birria ramen, tacos, mulitas, and generous portions of authentic Mexican fare.",
+        "address": "220 W 5th St, Ferris, TX 75125",
+        "phone": "(972) 544-2530",
+        "website": "https://lazacatecanatexas.com",
+        "neighborhood": "Ferris",
+        "notable": ""
+      }
+    ],
+    "hotels": [
+      {
+        "name": "La Quinta Inn & Suites by Wyndham Ennis",
+        "type": "Mid-scale hotel",
+        "description": "Highly-rated mid-scale hotel off I-45 offering free breakfast, outdoor pool, fitness center, and pet-friendly rooms.",
+        "address": "110 S Sonoma Trail, Ennis, TX 75119",
+        "phone": "(972) 875-4000",
+        "website": "https://www.wyndhamhotels.com/laquinta/ennis-texas/la-quinta-ennis/overview",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Quality Inn Ennis",
+        "type": "Motor inn",
+        "description": "Award-winning family-owned motor inn off I-45 offering free hot breakfast, outdoor pool, hot tub, and free WiFi.",
+        "address": "107 Chamber of Commerce Dr, Ennis, TX 75119",
+        "phone": "(469) 256-8240",
+        "website": "https://www.choicehotels.com/texas/ennis/quality-inn-hotels/tx079",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Comfort Suites Ennis",
+        "type": "All-suite hotel",
+        "description": "Suite-only hotel near Bardwell Lake offering free breakfast, outdoor pool, free WiFi, and proximity to the Texas Motorplex.",
+        "address": "400 South I-45, Ennis, TX 75119",
+        "phone": "(972) 330-2404",
+        "website": "https://www.choicehotels.com/texas/ennis/comfort-suites-hotels/txa54",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Holiday Inn Express & Suites Ennis by IHG",
+        "type": "Upper-midscale hotel",
+        "description": "Modern four-story hotel on I-45 offering free hot breakfast, indoor pool, free WiFi, and a fitness center.",
+        "address": "601 N Sonoma Trail, Ennis, TX 75119",
+        "phone": "(972) 872-2829",
+        "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/ennis/dfwen/hoteldetail",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Days Inn by Wyndham Ennis",
+        "type": "Budget motel",
+        "description": "Budget-friendly motel conveniently off I-45 with free WiFi, picnic area, barbecue grills, and pet-friendly rooms.",
+        "address": "600 N I-45, Ennis, TX 75119",
+        "phone": "(972) 875-6990",
+        "website": "https://www.wyndhamhotels.com/days-inn/ennis-texas/days-inn-ennis/overview",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Motel 6 Ennis",
+        "type": "Budget motel",
+        "description": "Family-operated budget motel on I-45 with free WiFi, microfridge in all rooms, outdoor pool, and truck parking.",
+        "address": "100 S I-45, Ennis, TX 75119",
+        "phone": "(972) 875-3390",
+        "website": "https://www.motel6.com",
+        "neighborhood": "Ennis",
+        "notable": ""
+      }
+    ],
+    "shops": [
+      {
+        "name": "Felcman's Ladies Shop & Gifts",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Ladies apparel and gift shop",
+        "description": "Downtown Ennis landmark in business since 1919, offering women's fashions, jewelry, gourmet foods, home décor, custom gift baskets, and dry-cleaning services.",
+        "address": "111 W Knox St, Ennis, TX 75119",
+        "phone": "(972) 875-7341",
+        "website": "https://felcmansshop.com",
+        "neighborhood": "Ennis",
+        "notable": "Landmark"
+      },
+      {
+        "name": "The Village Shops",
+        "shopGroup": "Home & Gifts",
+        "type": "Vendor mall",
+        "description": "Boutique vendor mall in historic downtown Ennis featuring local merchants, gifts, handmade goods, and keepsakes.",
+        "address": "113 NW Main St, Ennis, TX 75119",
+        "phone": "(360) 593-2882",
+        "website": "https://the-village-shops.com",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Chic Boutique & Gift Emporium",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Women's boutique",
+        "description": "Ennis women's boutique with a varied selection of comfortable, flattering styles and accessories in a range of sizes.",
+        "address": "Ennis, TX 75119",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Hibbett Sports",
+        "shopGroup": "Other",
+        "type": "Athletic footwear and apparel store",
+        "description": "Athletic shoe and activewear store carrying Nike, Jordan, adidas, New Balance, and more, with in-store pickup available.",
+        "address": "201 S Interstate 45, Ennis, TX 75119",
+        "phone": "(972) 878-6233",
+        "website": "https://www.hibbett.com/storedetails/TX/Ennis/572",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "H-E-B Ennis",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Full-service grocery and pharmacy",
+        "description": "Full-service Texas supermarket featuring curbside pickup, grocery delivery, drive-thru pharmacy, and a gas station.",
+        "address": "101 S Clay St, Ennis, TX 75119",
+        "phone": "(972) 875-7720",
+        "website": "https://www.heb.com/heb-store/US/tx/ennis/ennis-h-e-b-107",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Soul's Harbor Thrift Store",
+        "shopGroup": "Other",
+        "type": "Thrift store",
+        "description": "Large-format thrift store in Ennis carrying a wide selection of clothing, furniture, housewares, and miscellaneous goods.",
+        "address": "Ennis, TX 75119",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Czech Heritage Tours",
+        "shopGroup": "Home & Gifts",
+        "type": "Gift shop and tour operator",
+        "description": "Distinctive downtown Ennis shop offering home furnishings, gifts, and organized Czech heritage tours of Europe.",
+        "address": "Ennis, TX 75119",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Walmart Supercenter",
+        "shopGroup": "Other",
+        "type": "Supercenter",
+        "description": "Full-service Walmart Supercenter offering groceries, pharmacy, electronics, clothing, and general merchandise, open late daily.",
+        "address": "Ennis, TX 75119",
+        "phone": "",
+        "website": "https://walmart.com",
+        "neighborhood": "Ennis",
+        "notable": ""
+      }
+    ],
+    "artEntertainment": [
+      {
+        "name": "Texas Motorplex",
+        "venueGroup": "Music Venues",
+        "type": "Drag racing facility and events venue",
+        "description": "NHRA-sanctioned quarter-mile drag strip south of Dallas hosting the annual Texas NHRA FallNationals, the Stars of Texas country music festival (Oct 9–11), and the Stampede of Speed (Oct 9–18, 2026).",
+        "address": "7500 US-287, Ennis, TX 75119",
+        "phone": "",
+        "website": "https://www.texasmotorplex.com",
+        "neighborhood": "Ennis",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Galaxy Drive-In Theatre",
+        "venueGroup": "Cinema",
+        "type": "Drive-in movie theater",
+        "description": "One of the largest drive-in theaters in Texas with seven screens, open 365 nights a year from dusk, with double features and both FM radio and vintage speaker audio.",
+        "address": "5301 N Interstate Hwy 45, Ennis, TX 75119",
+        "phone": "(972) 875-5505",
+        "website": "https://galaxydriveintheatre.com",
+        "neighborhood": "Ennis",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Ennis Public Theatre",
+        "venueGroup": "Theater & Comedy",
+        "type": "Community theater",
+        "description": "Not-for-profit black-box theater in historic downtown Ennis producing plays, musicals, and children's theater productions throughout the year.",
+        "address": "113 N Dallas St, Ennis, TX 75119",
+        "phone": "(972) 878-7529",
+        "website": "https://ennispublictheatre.com",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Ennis Railroad and Cultural Heritage Museum",
+        "venueGroup": "Museums & Cultural",
+        "type": "Railroad and local history museum",
+        "description": "City-operated museum in a restored 1915 depot building chronicling the railroad heritage of Ennis and Ellis County, open Tuesday through Saturday and Sunday afternoons.",
+        "address": "105 NE Main St, Ennis, TX 75119",
+        "phone": "(972) 875-1901",
+        "website": "https://www.ennistx.gov/Museum",
+        "neighborhood": "Ennis",
+        "notable": "Landmark"
+      }
+    ],
+    "gymsRecreation": [
+      {
+        "name": "Lonestar Fitness Center",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "24-hour fitness center",
+        "description": "Ennis-based 24-hour gym established in 1990 offering cardio equipment, free weights, tanning, Zumba, aerobics, and Judo/Jiu-Jitsu classes.",
+        "address": "2405 Yorkstown Dr, Ennis, TX 75119",
+        "phone": "(469) 881-1919",
+        "website": "",
+        "neighborhood": "Ennis",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Planet Fitness",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Fitness gym",
+        "description": "Judgment-free zone gym in Ennis with cardio machines, free weights, and certified trainers, open six days a week from 4 AM.",
+        "address": "701 W Ennis Ave, Ennis, TX 75119",
+        "phone": "(469) 256-8488",
+        "website": "https://www.planetfitness.com/gyms/ennis-tx",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Anytime Fitness",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "24-hour fitness gym",
+        "description": "24/7 membership gym offering cardio equipment, free weights, strength machines, personal training, and group fitness classes.",
+        "address": "200 W Ennis Ave, Ennis, TX 75119",
+        "phone": "(972) 875-8400",
+        "website": "https://www.anytimefitness.com",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "CrossFit Quo Vadis",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "CrossFit and strength conditioning gym",
+        "description": "Small-group strength and conditioning facility in Ennis praised for attentive coaching, quality equipment, and a welcoming community atmosphere.",
+        "address": "108 S Mulberry St, Ennis, TX 75119",
+        "phone": "(214) 980-8961",
+        "website": "https://crossfitquovadis.com",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "HOTWORX Ennis",
+        "venueGroup": "Yoga & Pilates",
+        "type": "24-hour infrared fitness studio",
+        "description": "Infrared sauna fitness studio offering hot yoga, hot Pilates, hot barre, HIIT, and cycling workouts available to members 24 hours a day.",
+        "address": "402 N I-45 Suite 110, Ennis, TX 75119",
+        "phone": "(214) 884-6332",
+        "website": "https://www.hotworx.net/studio/ennis",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Yoga Nation Ennis",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Yoga studio",
+        "description": "Ennis yoga studio offering classes focused on safety, energy, and well-being for students of varied experience levels.",
+        "address": "Ennis, TX 75119",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Ennis",
+        "notable": ""
+      },
+      {
+        "name": "Lake Bardwell",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "Reservoir and recreation area",
+        "description": "U.S. Army Corps of Engineers reservoir southwest of Ennis offering fishing, boating, camping, and trail access across more than 3,500 acres.",
+        "address": "4000 Observation Dr, Ennis, TX 75119",
+        "phone": "",
+        "website": "https://www.swf-wc.usace.army.mil/bardwell",
+        "neighborhood": "Ennis",
+        "notable": ""
+      }
+    ]
+  },
+  "weather": {
+    "issuedOn": "2026-12-04",
+    "source": "National Weather Service",
+    "days": [
+      {
+        "date": "2026-12-04",
+        "high": 79,
+        "low": 61,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-05",
+        "high": 79,
+        "low": 61,
+        "summary": "Showers And Thunderstorms",
+        "condition": "storm",
+        "precip": 81
+      },
+      {
+        "date": "2026-12-06",
+        "high": 70,
+        "low": 43,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 9
+      },
+      {
+        "date": "2026-12-07",
+        "high": 55,
+        "low": 36,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-08",
+        "high": 55,
+        "low": 38,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-09",
+        "high": 53,
+        "low": 34,
+        "summary": "Slight Chance Rain Showers then Partly Sunny",
+        "condition": "rain",
+        "precip": 18
+      },
+      {
+        "date": "2026-12-10",
+        "high": 59,
+        "low": 32,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      }
+    ]
+  }
+}
