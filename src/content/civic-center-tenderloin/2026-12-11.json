@@ -1,0 +1,733 @@
+{
+  "clusterSlug": "civic-center-tenderloin",
+  "clusterName": "Civic Center & Tenderloin",
+  "weekOf": "2026-12-11",
+  "topStories": [
+    {
+      "headline": "A Filmmaker Brings a Permanent Microcinema to 560 Larkin Street",
+      "dek": "San Francisco filmmaker Maria Judice is opening BlackMaria Microcinema, a 30-seat independent theater and art gallery in the Tenderloin.",
+      "body": "After more than a year of organizing screenings in borrowed venues across the city, filmmaker Maria Judice is giving BlackMaria Microcinema a permanent address: 560 Larkin Street in the Tenderloin. The space will house a 30-seat theater and an art gallery, with programming focused on independent films, artist talks, and educational workshops.\n\nJudice launched BlackMaria programming in 2024 alongside a collective of artists and filmmakers, running screenings, exhibitions, and master classes at temporary venues including the 465 Collective on South Van Ness Avenue. The series spotlighted nine local, national, and international filmmakers whose films had largely dropped out of circulation after their festival runs.\n\nThe name BlackMaria refers to Thomas Edison's film production studio built in 1894 — the first of its kind. Judice has said she chose the name partly to challenge Edison's legacy and his role in erecting industry barriers that worked against Black filmmakers. The venue's educational series, called Rooted in Decolonization and Abstract Thinking, reflects that mission.\n\nJudice, who grew up in San Francisco and has described the Tenderloin as a place that provided food, shelter, and community during difficult periods in her life, also serves as vice president of development, impact, and media at Code Tenderloin, a nonprofit that helps people transition into living-wage employment. She is also preparing a second adjacent project, LibreTé, a tea house and gathering space at 583 Eddy Street.",
+      "sourceUrl": "https://sfist.com/2026/12/09/sf-filmmaker-to-open-tenderloin-microcinema-and-art-gallery-showcasing-independent-artists/",
+      "sourceName": "SFist",
+      "tags": [
+        "arts",
+        "film",
+        "Tenderloin",
+        "small business",
+        "culture"
+      ]
+    },
+    {
+      "headline": "Civic Center Plaza Becomes a Human Rights Landmark — Literally — Through Sunday",
+      "dek": "An illuminated public art installation honoring San Francisco's civil rights history transformed Civic Center Plaza this week, with free events at the Tenderloin Museum, City Hall, and partner institutions through December 13.",
+      "body": "Civic Center Plaza has been reimagined as a glowing outdoor tribute to the people and movements that shaped human rights history, running December 9 through 13 as part of a citywide International Human Rights Day celebration. The installation, organized by the Heising-Simons Foundation in partnership with eight cultural and community institutions, opened with a ribbon-cutting ceremony and Human Rights Awards at San Francisco City Hall on the evening of December 9.\n\nThe week-long program includes free museum admissions, guided walking tours, art exhibitions, film screenings, and hands-on workshops across the city. Community partners offering free admission and special programming include the Asian Art Museum, the Counterculture Museum, Galeria de la Raza, the GLBT Historical Society, the Museum of the African Diaspora, the National AIDS Memorial, San Francisco Public Library, and the Tenderloin Museum.\n\nThe Tenderloin Museum is hosting a free guided walking tour on Saturday, December 12 at 2 p.m. (registration required) that traces the neighborhood's history as a hub of grassroots civil rights activism, with stops at United Nations Plaza, Glide Memorial Church, and the corner of Turk and Taylor Streets. The installation itself is a collaboration between the Heising-Simons Foundation, the nonprofit Illuminate, the San Francisco Human Rights Commission, Nu-Salt Laser International, and software by Constructive and Dan Lynch.",
+      "sourceUrl": "https://www.hsfoundation.org/programs/international-human-rights-day/ihrd2026/",
+      "sourceName": "Heising-Simons Foundation",
+      "tags": [
+        "public art",
+        "human rights",
+        "Civic Center",
+        "Tenderloin",
+        "community"
+      ]
+    },
+    {
+      "headline": "The Tenderloin's 2026: A Mixed Report Card as the Neighborhood Looks to Next Year",
+      "dek": "A year-end assessment by Beyond Chron finds progress on street conditions and new investments coming in 2027, but persistent sidewalk drug activity and declining restaurant business remain unsolved.",
+      "body": "A year-end analysis published by Beyond Chron on November 30 offers a nuanced accounting of the Tenderloin's 2026. The neighborhood saw visible reductions in open-air drug markets near Civic Center MUNI and BART, new murals, and a string of business milestones — but drug use and camping on key residential blocks, especially on Larkin between O'Farrell and Geary, continued to harm quality of life for families.\n\nOn the economic front, the report notes that restaurants in both the Tenderloin and Civic Center have struggled to recover pre-pandemic patronage from nearby city, state, and federal employees, with more workers either working from home or bringing their own lunches. That drag on foot traffic has also weighed on Mid-Market dining.\n\nTwo developments slated for early 2027 stand out as reasons for optimism. The former Civic Center Inn at Ellis and Polk — described as a long-vacant, graffiti-covered building — is being completely renovated as the Hotel Uptown, with two owners who have deep roots in the Tenderloin and a planned spring opening. The Tenderloin Museum's major expansion, which will triple the institution's footprint and add new exhibitions on historic neon signs and the neighborhood's role in building the Indian-American hotel industry, is also expected to open next year.\n\nThe report, authored by Randy Shaw of the Tenderloin Housing Clinic, concludes that consistent sidewalk enforcement remains the neighborhood's most urgent unfinished business entering 2027.",
+      "sourceUrl": "https://beyondchron.org/the-tenderloin-is-still-at-a-tipping-point/",
+      "sourceName": "Beyond Chron",
+      "tags": [
+        "Tenderloin",
+        "public safety",
+        "housing",
+        "economic development",
+        "year in review"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "City of Courage: Illuminated Human Rights Tribute at Civic Center Plaza",
+      "startDate": "2026-12-09",
+      "date": "Through December 13",
+      "time": "Various times",
+      "location": "Civic Center Plaza, 335 McAllister St.",
+      "description": "A free outdoor light installation honoring San Francisco's human rights legacy fills Civic Center Plaza through Sunday, with free museum admissions and special programming at partner institutions including the Tenderloin Museum and Asian Art Museum.",
+      "sourceUrl": "https://www.hsfoundation.org/programs/international-human-rights-day/ihrd2026/",
+      "sourceName": "Heising-Simons Foundation"
+    },
+    {
+      "title": "Tenderloin Museum Human Rights Day Walking Tour",
+      "startDate": "2026-12-12",
+      "date": "Saturday, December 12",
+      "time": "2:00 PM",
+      "location": "Tenderloin Museum (meet-up point), Tenderloin",
+      "description": "A free guided walking tour traces the Tenderloin's history as a center of grassroots civil rights activism, with stops at United Nations Plaza, Glide Memorial Church, and Turk and Taylor Streets. Registration is required.",
+      "sourceUrl": "https://www.hsfoundation.org/programs/international-human-rights-day/ihrd2026/",
+      "sourceName": "Heising-Simons Foundation"
+    },
+    {
+      "title": "SF Ballet: The Nutcracker",
+      "startDate": "2026-12-11",
+      "date": "Through December 27",
+      "time": "Various times",
+      "location": "War Memorial Opera House, 301 Van Ness Ave.",
+      "description": "San Francisco Ballet's beloved Nutcracker continues its 35-performance run through December 27, with Tchaikovsky's score performed live by the SF Ballet Orchestra. A sensory-friendly performance is offered on Sunday, December 27 at 11 a.m.",
+      "sourceUrl": "https://sfballet.org",
+      "sourceName": "San Francisco Ballet"
+    },
+    {
+      "title": "SF Symphony: Holiday Gaiety",
+      "startDate": "2026-12-17",
+      "date": "Thursday, December 17",
+      "time": "7:30 PM",
+      "location": "Davies Symphony Hall, 201 Van Ness Ave.",
+      "description": "Country star Orville Peck headlines this adult-themed holiday variety show, co-emceed by conductor Edwin Outwater and drag sensation Peaches Christ, alongside the San Francisco Gay Men's Chorus and an all-star lineup of vocalists and drag performers. Tickets from $85.",
+      "sourceUrl": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Holiday-Gaiety",
+      "sourceName": "San Francisco Symphony"
+    },
+    {
+      "title": "SF Symphony: Holly Jolly Pops",
+      "startDate": "2026-12-23",
+      "date": "Wednesday, December 23",
+      "time": "7:30 PM",
+      "location": "Davies Symphony Hall, 201 Van Ness Ave.",
+      "description": "Broadway vocalists Ashley Brown and Christian Dante White join the full SF Symphony and chorus for a program of seasonal classics in this holiday spectacular. Tickets start at $75 for adults, with half-price kids' tickets available.",
+      "sourceUrl": "https://sf.funcheap.com/holly-jolly-pops-sf-symphony/",
+      "sourceName": "SF Funcheap"
+    },
+    {
+      "title": "Learn and Play Chess and Mahjong at UN Plaza",
+      "startDate": "2026-12-12",
+      "date": "Fridays, Ongoing",
+      "time": "2:00 PM–5:00 PM",
+      "location": "United Nations Plaza, Civic Center",
+      "description": "Drop in every Friday afternoon to learn chess and mahjong or sharpen the skills you already have. The free weekly program is open to all ages and skill levels.",
+      "sourceUrl": "https://sfciviccenter.org/events/",
+      "sourceName": "SF Civic Center"
+    },
+    {
+      "title": "Annual Japanese New Year Bell-Ringing Ceremony",
+      "startDate": "2026-12-31",
+      "date": "Thursday, December 31",
+      "time": "1:00 PM",
+      "location": "Asian Art Museum, 200 Larkin St.",
+      "description": "Ring in 2027 by striking a 2,100-pound 16th-century Japanese temple bell. The Asian Art Museum's annual New Year's Eve tradition is free with museum admission.",
+      "sourceUrl": "https://sfciviccenter.org/events/",
+      "sourceName": "SF Civic Center"
+    }
+  ],
+  "moreNews": [
+    {
+      "headline": "City Survey Finds Feces on 81 Percent of Tenderloin Sidewalk Inspections in Fiscal Year 2025-26",
+      "body": "A San Francisco Controller's Office street-conditions evaluation, with results reported as of December 3, 2026, found human or animal feces on 81 percent of Tenderloin sidewalk inspection routes in fiscal year 2025-26 — up from 72 percent the prior year. The findings point to worsening conditions in the Tenderloin and South of Market even as citywide 311 cleaning requests fell 11.6 percent over the same period. The Controller's Office noted that the 2026 survey used 368 routes compared with roughly 2,600 in earlier years, and that results cannot be directly compared with prior years' data.",
+      "sourceUrl": "https://wisevoter.com/world/us/ca/san-francisco/2026/12/03/sf-tenderloin-feces-81-percent-street-evaluations",
+      "sourceName": "Wisevoter / Hoodline",
+      "tags": [
+        "public health",
+        "Tenderloin",
+        "street conditions"
+      ]
+    },
+    {
+      "headline": "Mid-Market Arts and Theater District Pilot Is Now Underway on the 900 Block of Market Street",
+      "body": "A 12-month, $500,000 arts-and-theater pilot program launched in October 2026 is targeting the 900 block of Market Street between Fifth and Sixth streets. Announced on October 15 by the Mid-Market Business Association and Foundation and Supervisor Bilal Mahmood, the Market Street Arts and Theater District pilot is intended to link Mid-Market activation to San Francisco's broader downtown recovery effort. A city survey cited in the announcement found that dining and nightlife participation downtown rose from 35 percent in 2023 to 52 percent in 2026.",
+      "sourceUrl": "https://www.itechguides.com/san-francisco-launches-12-month-market-street-arts-theater-district-pilot-for-mid-market/",
+      "sourceName": "iTechGuides",
+      "tags": [
+        "Mid-Market",
+        "arts",
+        "economic development",
+        "downtown recovery"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "SF Filmmaker to Open Tenderloin Microcinema and Art Gallery Showcasing Independent Artists",
+      "url": "https://sfist.com/2026/12/09/sf-filmmaker-to-open-tenderloin-microcinema-and-art-gallery-showcasing-independent-artists/",
+      "publication": "SFist"
+    },
+    {
+      "title": "City of Courage, Legacy of Change — IHRD 2026",
+      "url": "https://www.hsfoundation.org/programs/international-human-rights-day/ihrd2026/",
+      "publication": "Heising-Simons Foundation"
+    },
+    {
+      "title": "Civic Center Plaza Will Be Transformed Into a Luminated Tribute December 9-13",
+      "url": "https://illuminate.org/2026/11/20/civic-center-plaza-will-be-transformed-into-a-luminated-tribute-december-9-13/",
+      "publication": "Illuminate"
+    },
+    {
+      "title": "2026 Tenderloin Report Card",
+      "url": "https://beyondchron.org/the-tenderloin-is-still-at-a-tipping-point/",
+      "publication": "Beyond Chron"
+    },
+    {
+      "title": "Feces Found on 81% of Tenderloin Sidewalk Evaluations",
+      "url": "https://wisevoter.com/world/us/ca/san-francisco/2026/12/03/sf-tenderloin-feces-81-percent-street-evaluations",
+      "publication": "Wisevoter / Hoodline"
+    },
+    {
+      "title": "San Francisco Launches 12-Month Market Street Arts & Theater District Pilot for Mid-Market",
+      "url": "https://www.itechguides.com/san-francisco-launches-12-month-market-street-arts-theater-district-pilot-for-mid-market/",
+      "publication": "iTechGuides"
+    },
+    {
+      "title": "SF Ballet's Nutcracker 2026",
+      "url": "https://sfballet.org",
+      "publication": "San Francisco Ballet"
+    },
+    {
+      "title": "Holiday Gaiety — SF Symphony",
+      "url": "https://www.sfsymphony.org/Buy-Tickets/2026-27/Holiday-Gaiety",
+      "publication": "San Francisco Symphony"
+    },
+    {
+      "title": "Holly Jolly Pops: SF Symphony Holiday Spectacular",
+      "url": "https://sf.funcheap.com/holly-jolly-pops-sf-symphony/",
+      "publication": "SF Funcheap"
+    },
+    {
+      "title": "SF Civic Center Upcoming Events",
+      "url": "https://sfciviccenter.org/events/",
+      "publication": "SF Civic Center"
+    }
+  ],
+  "directory": {
+    "restaurants": [
+      {
+        "name": "Brenda's French Soul Food",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "Creole & Southern brunch restaurant",
+        "description": "The Bay Area's most-reviewed restaurant, serving New Orleans–inspired beignets, fried chicken, and Creole-accented plates from morning through dinner.",
+        "address": "652 Polk St",
+        "phone": "415-345-8100",
+        "website": "https://frenchsoulfood.com",
+        "neighborhood": "Tenderloin",
+        "notable": "Landmark",
+        "reservations": "https://resy.com/cities/sf/brendas-french-soul-food?date=2021-03-03&seats=2"
+      },
+      {
+        "name": "Zuni Café",
+        "cuisineGroup": "Seafood & American",
+        "type": "California seasonal café-restaurant",
+        "description": "James Beard Award–winning Market Street landmark celebrated for its wood-roasted chicken for two and impeccably sourced California-Italian menu.",
+        "address": "1658 Market St",
+        "phone": "415-552-2522",
+        "website": "https://zunicafe.com",
+        "neighborhood": "Mid-Market",
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/zuni-cafe-reservations-san-francisco?restref=4485&ot_source=Restaurant+website"
+      },
+      {
+        "name": "Absinthe Brasserie & Bar",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "French brasserie and cocktail bar",
+        "description": "Hayes Valley brasserie serving upscale French and Northern Italian cuisine with a lively bar scene beloved by pre-symphony and pre-opera crowds.",
+        "address": "398 Hayes St",
+        "phone": "415-551-1590",
+        "website": "https://absinthe.com",
+        "neighborhood": "Civic Center",
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/restref/client/?ot_source=Restaurant+website&restref=2542"
+      },
+      {
+        "name": "Chao Pescao",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Cuban-Colombian casual restaurant",
+        "description": "Bright, colorful Latin Caribbean spot directly across from City Hall, known for arepas, empanadas, and tostones, open Tuesday through Saturday.",
+        "address": "272 McAllister St",
+        "phone": "415-621-2200",
+        "website": "https://chaopescaosf.com",
+        "neighborhood": "Civic Center",
+        "notable": ""
+      },
+      {
+        "name": "Son & Garden",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "New American brunch and dinner restaurant",
+        "description": "Lush, Thai-inflected New American restaurant from the Farmhouse Kitchen family, serving colorful brunch plates and a dinner menu in an Instagram-beloved setting.",
+        "address": "700 Polk St",
+        "phone": "415-913-7404",
+        "website": "https://sonandgarden.com",
+        "neighborhood": "Tenderloin",
+        "notable": ""
+      },
+      {
+        "name": "Saigon Sandwich",
+        "cuisineGroup": "Asian",
+        "type": "Vietnamese bánh mì shop",
+        "description": "Cash-only Tenderloin institution serving the city's most celebrated bánh mì, stuffed with roast pork, pâté, and fresh herbs, for over 40 years.",
+        "address": "560 Larkin St",
+        "phone": "415-474-5698",
+        "website": "https://saigonsandwich.com",
+        "neighborhood": "Tenderloin",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Sungho",
+        "cuisineGroup": "Asian",
+        "type": "Korean soul food restaurant",
+        "description": "Michelin Guide–recognized Tenderloin gem specializing in 24-hour-simmered gukbap (bone broth with rice), savory pancakes, and marinated raw crab.",
+        "address": "250 Hyde St",
+        "phone": "415-971-2283",
+        "website": "https://sunghosf.com",
+        "neighborhood": "Tenderloin",
+        "notable": "",
+        "reservations": "https://www.opentable.com/r/sungho-san-francisco"
+      },
+      {
+        "name": "Tadu Ethiopian Kitchen",
+        "cuisineGroup": "Other",
+        "type": "Ethiopian restaurant",
+        "description": "Tenderloin original serving authentic injera-based Ethiopian dishes in an open-kitchen setting, open Wednesday through Monday for dinner.",
+        "address": "484 Ellis St",
+        "phone": "415-409-6649",
+        "website": "https://taduethiopiankitchen.com",
+        "neighborhood": "Tenderloin",
+        "notable": ""
+      },
+      {
+        "name": "Golden Era Vegan Restaurant",
+        "cuisineGroup": "Vegetarian & Vegan",
+        "type": "Vietnamese vegan restaurant",
+        "description": "Long-running Civic Center plant-based kitchen serving a wide menu of Vietnamese and pan-Asian vegan comfort dishes, including pho, claypot rice, and banh xeo.",
+        "address": "395 Golden Gate Ave",
+        "phone": "415-487-8687",
+        "website": "https://goldeneravegan.com",
+        "neighborhood": "Civic Center",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Arsicault Bakery – Civic Center",
+        "cuisineGroup": "Bakeries & Desserts",
+        "type": "French-style bakery",
+        "description": "Civic Center outpost of the Bon Appétit–crowned best bakery in America, with a spacious open kitchen turning out croissants, kouign amanns, and café drinks daily.",
+        "address": "87 McAllister St",
+        "phone": "415-926-5155",
+        "website": "https://arsicault-bakery.com",
+        "neighborhood": "Civic Center",
+        "notable": ""
+      },
+      {
+        "name": "Villon",
+        "cuisineGroup": "Seafood & American",
+        "type": "California cuisine hotel restaurant",
+        "description": "Kelly Wearstler–designed dining room inside the San Francisco Proper Hotel, serving seed-oil-free California farm-to-table breakfasts and lunches daily.",
+        "address": "1100 Market St (San Francisco Proper Hotel)",
+        "phone": "628-895-2039",
+        "website": "https://properhotel.com/san-francisco/restaurants-bars/villon/",
+        "neighborhood": "Mid-Market",
+        "notable": ""
+      },
+      {
+        "name": "Charmaine's",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Rooftop cocktail bar",
+        "description": "Stunning rooftop bar atop the San Francisco Proper Hotel, offering panoramic city views, curated cocktails, and an indoor-outdoor terrace designed by Kelly Wearstler.",
+        "address": "1100 Market St (San Francisco Proper Hotel)",
+        "phone": "628-895-2039",
+        "website": "https://properhotel.com/san-francisco/restaurants-bars/",
+        "neighborhood": "Mid-Market",
+        "notable": ""
+      },
+      {
+        "name": "Sam's American Eatery",
+        "cuisineGroup": "Seafood & American",
+        "type": "American-Korean casual restaurant",
+        "description": "Civic Center neighborhood staple steps from City Hall, drawing office workers and performing-arts visitors with a broad American and Korean-inflected menu.",
+        "address": "686 McAllister St",
+        "phone": "415-621-5555",
+        "website": "https://samsamericaneatery.com",
+        "neighborhood": "Civic Center",
+        "notable": ""
+      },
+      {
+        "name": "Bar Jamon",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Spanish small-plates bar",
+        "description": "Civic Center tapas bar open from late afternoon, popular with post-theater crowds from nearby Herbst and Davies Hall for its Iberian wines and cured meats.",
+        "address": "24 Grove St",
+        "phone": "415-829-2230",
+        "website": "https://barjamonsf.com",
+        "neighborhood": "Civic Center",
+        "notable": ""
+      },
+      {
+        "name": "Cantoo Latin Asian Rotisserie",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Venezuelan-Chinese fusion restaurant",
+        "description": "Tenderloin standout blending Venezuelan and Chinese culinary traditions, earning a loyal following for its rotisserie meats and flavors that tell the story of its owners' heritage.",
+        "address": "611 Larkin St",
+        "phone": "415-360-3339",
+        "website": "https://cantoo.com",
+        "neighborhood": "Tenderloin",
+        "notable": ""
+      }
+    ],
+    "hotels": [
+      {
+        "name": "San Francisco Proper Hotel",
+        "type": "Boutique design hotel",
+        "description": "Mid-Market landmark in a 1904 Beaux-Arts flatiron building, featuring 131 artfully designed rooms by Kelly Wearstler, Villon restaurant, and the rooftop Charmaine's bar.",
+        "address": "45 McAllister St",
+        "phone": "415-735-7777",
+        "website": "https://properhotel.com/san-francisco/",
+        "neighborhood": "Mid-Market",
+        "notable": ""
+      },
+      {
+        "name": "Phoenix Hotel",
+        "type": "Boutique motor lodge",
+        "description": "Legendary Tenderloin rock-and-roll motor lodge that has hosted touring musicians from David Bowie to Kurt Cobain; under new ownership since early 2026 and committed to continuing its poolside concert traditions.",
+        "address": "601 Eddy St",
+        "phone": "415-776-1380",
+        "website": "https://phoenixsf.com",
+        "neighborhood": "Tenderloin",
+        "notable": "Landmark"
+      },
+      {
+        "name": "YOTEL San Francisco",
+        "type": "Tech-forward boutique hotel",
+        "description": "Mid-Market hotel in the historic Grant Building offering 203 cleverly designed cabins with self-check-in kiosks, 24-hour gym, and co-working public areas.",
+        "address": "1095 Market St",
+        "phone": "415-829-0000",
+        "website": "https://yotel.com/en/hotels/san-francisco",
+        "neighborhood": "Mid-Market",
+        "notable": ""
+      },
+      {
+        "name": "Courtyard by Marriott San Francisco Downtown/Van Ness Ave",
+        "type": "Business hotel",
+        "description": "Full-service Marriott property on Van Ness Avenue in the Tenderloin, convenient to Civic Center, City Hall, and performing arts venues, with walkable restaurant access.",
+        "address": "1050 Van Ness Ave",
+        "phone": "415-441-5500",
+        "website": "https://marriott.com/en-us/hotels/sfocv-courtyard-san-francisco-downtown-van-ness-ave/overview/",
+        "neighborhood": "Tenderloin",
+        "notable": ""
+      },
+      {
+        "name": "Tilden Hotel",
+        "type": "Independent boutique hotel",
+        "description": "Independently operated Tenderloin hotel on Taylor Street with a 24-hour gym, on-site restaurant and bar, and a welcoming staff noted by recent guests.",
+        "address": "345 Taylor St",
+        "phone": "415-673-2332",
+        "website": "https://tildenhotel.com",
+        "neighborhood": "Tenderloin",
+        "notable": ""
+      }
+    ],
+    "shops": [
+      {
+        "name": "Niebla",
+        "shopGroup": "Books & Literature",
+        "type": "Latino-owned bookstore and coffee shop",
+        "description": "Brand-new Tenderloin hybrid bookstore and café specializing in Latin American literature — about 60% of titles in Spanish — alongside espresso drinks and pan dulce; officially opened September 17, 2026 with city Storefront Opportunity Grant support.",
+        "address": "374 Golden Gate Ave",
+        "phone": "",
+        "website": "https://nieblasf.com",
+        "neighborhood": "Tenderloin",
+        "notable": "New"
+      },
+      {
+        "name": "Readers Bookstore at the Main Library",
+        "shopGroup": "Books & Literature",
+        "type": "Non-profit used bookstore",
+        "description": "Beloved San Francisco Public Library gift shop and used bookstore inside the Main Library building, with a wide selection across subjects at accessible prices.",
+        "address": "100 Larkin St (SF Main Library)",
+        "phone": "415-557-4277",
+        "website": "https://sfpl.org/locations/main-library",
+        "neighborhood": "Civic Center",
+        "notable": ""
+      },
+      {
+        "name": "Sheba",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Middle Eastern clothing and specialty goods shop",
+        "description": "New Tenderloin shop opened September 18, 2026 via city Storefront Opportunity Grant, stocking Middle Eastern clothing and prepackaged specialty food items.",
+        "address": "318 Turk St",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Tenderloin",
+        "notable": "New"
+      },
+      {
+        "name": "SF Arts Commission Gallery",
+        "shopGroup": "Art Supplies & Hobby",
+        "type": "Public contemporary art gallery",
+        "description": "Free City-run gallery at 401 Van Ness Ave supporting Bay Area visual artists through rotating curated exhibitions, with additional displays at City Hall and the Veterans Building café.",
+        "address": "401 Van Ness Ave",
+        "phone": "415-252-2560",
+        "website": "https://sfartscommission.org/experience-art/programs/gallery",
+        "neighborhood": "Civic Center",
+        "notable": ""
+      }
+    ],
+    "artEntertainment": [
+      {
+        "name": "Asian Art Museum",
+        "venueGroup": "Museums & Cultural",
+        "type": "Major art museum",
+        "description": "World-class museum in the historic Civic Center with more than 20,000 works spanning 6,000 years of Asian art; currently showing a Ha Chong-Hyun retrospective and Garuda in Bali through the fall.",
+        "address": "200 Larkin St",
+        "phone": "415-581-3500",
+        "website": "https://asianart.org",
+        "neighborhood": "Civic Center",
+        "notable": "Landmark"
+      },
+      {
+        "name": "SFJAZZ Center",
+        "venueGroup": "Music Venues",
+        "type": "Dedicated jazz performance center",
+        "description": "The nation's first freestanding venue built for jazz, with the 700-seat Miner Auditorium and 100-seat Joe Henderson Lab; offering 350+ concerts this season including Hiromi and Lila Downs in October.",
+        "address": "201 Franklin St",
+        "phone": "415-788-7353",
+        "website": "https://sfjazz.org",
+        "neighborhood": "Civic Center",
+        "notable": "Landmark"
+      },
+      {
+        "name": "War Memorial Opera House",
+        "venueGroup": "Music Venues",
+        "type": "Opera and ballet house",
+        "description": "Magnificent 1932 Beaux-Arts hall, home to the San Francisco Opera and San Francisco Ballet, and a Civic Center architectural landmark where the United Nations Charter was drafted in 1945.",
+        "address": "301 Van Ness Ave",
+        "phone": "415-621-6600",
+        "website": "https://sfwmpac.org",
+        "neighborhood": "Civic Center",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Louise M. Davies Symphony Hall",
+        "venueGroup": "Music Venues",
+        "type": "Symphony concert hall",
+        "description": "Home of the San Francisco Symphony, the modern glass-and-steel hall seats 2,743 and anchors the Civic Center performing arts campus alongside the Opera House and Herbst Theatre.",
+        "address": "201 Van Ness Ave",
+        "phone": "415-864-6000",
+        "website": "https://sfsymphony.org",
+        "neighborhood": "Civic Center",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Herbst Theatre",
+        "venueGroup": "Theater & Comedy",
+        "type": "Intimate performance hall",
+        "description": "Elegant 928-seat hall inside the War Memorial Veterans Building, hosting chamber concerts, lectures, and City Arts events in a space where the UN Charter was signed in 1945.",
+        "address": "401 Van Ness Ave",
+        "phone": "415-621-6600",
+        "website": "https://sfwmpac.org/venues/herbst-theatre/",
+        "neighborhood": "Civic Center",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Orpheum Theatre",
+        "venueGroup": "Theater & Comedy",
+        "type": "Broadway touring house",
+        "description": "Ornate 2,200-seat 1926 Market Street theater operated by SHN, presenting major Broadway touring productions year-round in the heart of the Theater District.",
+        "address": "1192 Market St",
+        "phone": "888-746-1799",
+        "website": "https://shnsf.com",
+        "neighborhood": "Tenderloin",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Golden Gate Theatre",
+        "venueGroup": "Theater & Comedy",
+        "type": "Broadway touring house",
+        "description": "BroadwaySF's premier 2,300-seat Market Street venue presenting top-tier touring Broadway productions, sister house to the Orpheum.",
+        "address": "1 Taylor St",
+        "phone": "888-746-1799",
+        "website": "https://shnsf.com",
+        "neighborhood": "Tenderloin",
+        "notable": "Landmark"
+      },
+      {
+        "name": "American Conservatory Theater (ACT)",
+        "venueGroup": "Theater & Comedy",
+        "type": "Resident professional theater company",
+        "description": "Award-winning San Francisco theater institution operating the Geary Theater and The Strand, known for innovative productions and actor training programs.",
+        "address": "415 Geary St",
+        "phone": "415-749-2228",
+        "website": "https://act-sf.org",
+        "neighborhood": "Tenderloin",
+        "notable": "Landmark"
+      },
+      {
+        "name": "The Warfield",
+        "venueGroup": "Music Venues",
+        "type": "Historic mid-size concert hall",
+        "description": "Beloved 2,300-capacity Market Street music hall presenting rock, pop, and indie acts in an ornate historic building at the center of a proposed Theater Arts District on Market Street.",
+        "address": "982 Market St",
+        "phone": "415-345-0900",
+        "website": "https://thewarfieldtheatre.com",
+        "neighborhood": "Tenderloin",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Great American Music Hall",
+        "venueGroup": "Music Venues",
+        "type": "Historic concert hall",
+        "description": "Ornate 1907 Tenderloin venue — with its original frescoes, columns, and balconies — presenting rock, folk, jazz, and indie acts for 700 guests; shows booked through November 2026.",
+        "address": "859 O'Farrell St",
+        "phone": "415-885-0750",
+        "website": "https://gamh.com",
+        "neighborhood": "Tenderloin",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Bill Graham Civic Auditorium",
+        "venueGroup": "Music Venues",
+        "type": "Large civic concert hall",
+        "description": "Massive 8,500-capacity Civic Center venue hosting major concerts, events, and conventions in an early-twentieth-century Beaux-Arts building directly on Civic Center Plaza.",
+        "address": "99 Grove St",
+        "phone": "415-974-4060",
+        "website": "https://billgrahamcivic.com",
+        "neighborhood": "Civic Center",
+        "notable": "Landmark"
+      }
+    ],
+    "gymsRecreation": [
+      {
+        "name": "FITNESS SF – Mid-Market",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service gym",
+        "description": "Largest gym in the Mid-Market area at 1 10th Street, with a private Performance Training Center featuring power racks and Olympic lifting platforms, plus a barnwood yoga studio and group fitness classes.",
+        "address": "1 10th St",
+        "phone": "415-863-1983",
+        "website": "https://fitnesssf.com/location/mid-market",
+        "neighborhood": "Mid-Market",
+        "notable": ""
+      },
+      {
+        "name": "Orangetheory Fitness – Mid-Market",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Heart-rate interval training studio",
+        "description": "Science-backed group fitness studio near Civic Center offering treadmill, rowing, and weight-training interval classes, popular with neighborhood workers.",
+        "address": "1 10th St, Suite 100",
+        "phone": "415-795-2200",
+        "website": "https://orangetheory.com",
+        "neighborhood": "Mid-Market",
+        "notable": ""
+      },
+      {
+        "name": "Federal Fitness Center",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Government building gym",
+        "description": "Well-equipped fitness center in the Civic Center federal building area, known for unlimited towels, friendly staff, and kettlebell classes — open to eligible members.",
+        "address": "450 Golden Gate Ave",
+        "phone": "415-436-6970",
+        "website": "",
+        "neighborhood": "Civic Center",
+        "notable": ""
+      },
+      {
+        "name": "UN Plaza Fitness Court",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "Free outdoor fitness facility",
+        "description": "SF Recreation and Park's free open-air Fitness Court at United Nations Plaza, featuring the 7-minute full-body workout system alongside free Zumba and yoga classes by Rae Studios.",
+        "address": "United Nations Plaza, Market St & 7th St",
+        "phone": "415-831-2700",
+        "website": "https://sfrecpark.org/1739/Civic-Center-Plazas",
+        "neighborhood": "Civic Center",
+        "notable": ""
+      },
+      {
+        "name": "Boeddeker Park",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "Neighborhood park",
+        "description": "Renovated Tenderloin neighborhood park on Eddy Street featuring a children's play area, basketball courts, and a community garden, with periodic free outdoor concerts.",
+        "address": "240 Eddy St",
+        "phone": "415-831-2700",
+        "website": "https://sfrecpark.org",
+        "neighborhood": "Tenderloin",
+        "notable": ""
+      },
+      {
+        "name": "SunLight Yoga",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Yoga studio",
+        "description": "Small Civic Center yoga studio offering gentle and adaptive classes valued by beginners and practitioners of all fitness levels.",
+        "address": "Civic Center",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Civic Center",
+        "notable": ""
+      },
+      {
+        "name": "Alchemy Springs",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Yoga, meditation, and dance studio",
+        "description": "Post Street studio near the Tenderloin offering an eclectic mix of yoga, meditation, sound bath, and dance classes in a spiritually grounding environment.",
+        "address": "939 Post St",
+        "phone": "",
+        "website": "https://alchemysprings.com",
+        "neighborhood": "Tenderloin",
+        "notable": ""
+      }
+    ]
+  },
+  "weather": {
+    "issuedOn": "2026-12-11",
+    "source": "National Weather Service",
+    "days": [
+      {
+        "date": "2026-12-11",
+        "high": 57,
+        "low": 48,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-12",
+        "high": 58,
+        "low": 42,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-13",
+        "high": 56,
+        "low": 44,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-14",
+        "high": 60,
+        "low": 46,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-15",
+        "high": 59,
+        "low": 46,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-16",
+        "high": 58,
+        "low": 49,
+        "summary": "Mostly Sunny then Slight Chance Light Rain",
+        "condition": "rain",
+        "precip": 18
+      },
+      {
+        "date": "2026-12-17",
+        "high": 59,
+        "low": null,
+        "summary": "Slight Chance Light Rain then Partly Sunny",
+        "condition": "rain",
+        "precip": 18
+      }
+    ]
+  }
+}

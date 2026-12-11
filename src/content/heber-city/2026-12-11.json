@@ -1,0 +1,805 @@
+{
+  "clusterSlug": "heber-city",
+  "clusterName": "Heber City",
+  "weekOf": "2026-12-11",
+  "topStories": [
+    {
+      "headline": "Three Arrested on Child Endangerment Charges After Heber City Drug and Weapons Raid",
+      "dek": "A SWAT-assisted search warrant executed Wednesday turned up illegal drugs and firearms and led to a child being removed from the home.",
+      "body": "Three people are in custody following a Heber City Police Department investigation into suspected child endangerment, illegal drugs and firearms. Detectives opened the probe on Monday, December 7, and on Wednesday, December 9, they executed a search warrant on the suspects' residence with support from the Heber/Wasatch SWAT team and the Wasatch Back Major Crimes Task Force.\n\nAll three suspects were taken into custody as a result of the warrant. A child found at the scene was safely removed and placed in the care of the Utah Department of Child and Family Services.\n\nHeber City Police confirmed the investigation involves narcotics including ketamine and DMT, as well as illegal firearms. The department said the investigation remains ongoing and declined to release the names of those arrested or provide additional details. No further information had been released as of Thursday morning.",
+      "sourceUrl": "https://kutv.com/news/local/three-suspects-accused-of-child-endangerment-in-heber-drug-firearm-investigation",
+      "sourceName": "KUTV",
+      "tags": [
+        "public safety",
+        "Heber City Police",
+        "crime"
+      ]
+    },
+    {
+      "headline": "Wasatch County Approves $131.2 Million Budget for 2027 With No Property Tax Increase",
+      "dek": "The County Council unanimously passed next year's spending plan on December 2, forgoing its own cost-of-living raise while funding five new court positions.",
+      "body": "The Wasatch County Council voted unanimously on December 2 to adopt a $131.2 million all-funds budget for 2027, holding the line on property taxes for a second consecutive year. Councilmember Michael Murphy was absent for the vote.\n\nThe final figure is roughly $400,000 more than the tentative $130.8 million proposal discussed at earlier council meetings, and a slight decrease from the $131.8 million budget adopted for 2026. County officials attribute the increase largely to the consolidation of Wasatch County's justice court with Heber City's, an arrangement expected to bring in $600,000 to $700,000 in additional revenue and support five new positions: two court clerks, a prosecuting attorney, a legal assistant and a bailiff.\n\nIn an unusual move, the council voted not to give itself a cost-of-living adjustment in 2027, keeping each member's annual salary at $43,132, while approving a 3.5% raise — including a 2.5% step increase and coverage for an anticipated 8% jump in health care premiums — for other elected and executive staff. Councilmember Mark Nelson estimated the council's self-imposed freeze trimmed roughly $9,800 from the final total.\n\nThe budget also eliminates $300,000 previously earmarked for Wasatch County Sheriff's Office initiatives. The county will still collect that projected revenue, but the funds are not authorized for spending in 2027. The final budget document was scheduled to be published online this week.",
+      "sourceUrl": "https://www.parkrecord.com/2026/12/08/wasatch-county-forgoes-council-cost-of-living-increase-approves-131-2-million-2027-budget/",
+      "sourceName": "Park Record",
+      "tags": [
+        "Wasatch County",
+        "budget",
+        "government"
+      ]
+    },
+    {
+      "headline": "County Moves to Tighten Open-Space Funding Rules After Years of Delays on Midway Farm",
+      "dek": "A proposed code change would bar Wasatch County from releasing conservation dollars until an easement is ready to record — a lesson drawn from the prolonged Lundin farm process near Midway.",
+      "body": "The Wasatch County Council advanced a proposed revision to its open lands code on December 2 that would require county conservation funding to remain uncommitted until a preservation easement is finalized and ready to record. The council is scheduled to consider the proposal again on December 16.\n\nThe change follows the county's experience with the 120-acre Lundin family farm on the western edge of Midway, near the Homestead and Zermatt resorts. The county first approved $2 million toward a conservation easement on the property in 2022 but did not finalize the commitment until July 2026 — years later — due in part to an interfamily legal dispute among the property owners. County Manager Dustin Grabau acknowledged that county money was used to help resolve that internal lawsuit, yet as of the December 2 council meeting no easement had been recorded.\n\nWasatch County Deputy Attorney Jon Woodard said the Lundin situation made the need for a clearer rule plain. Under the proposed code, projects would receive initial approval for two years, with the county manager able to grant up to four one-year extensions as long as a project continues making progress.\n\nThe proposal would also allow the county to tap Greenbelt rollback tax revenue — money collected when agricultural land converts to other uses — for open space preservation, a change that could reduce the burden on property taxpayers in future conservation efforts.",
+      "sourceUrl": "https://www.kpcw.org/wasatch-county/2026-12-08/wasatch-county-considers-new-rules-for-funding-open-space-conservation",
+      "sourceName": "KPCW",
+      "tags": [
+        "open space",
+        "Wasatch County",
+        "Midway",
+        "conservation"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "North Pole Express — Heber Valley Railroad",
+      "startDate": "2026-12-11",
+      "date": "Through December 30",
+      "time": "Various times",
+      "location": "Heber Valley Railroad Depot, 450 South 600 West, Heber City",
+      "description": "The historic Heber Creeper runs nightly North Pole Express holiday trains through December 30, with departures at 5 p.m. and 7:30 p.m. on weeknights and additional matinees at 11:30 a.m. and 2 p.m. on Saturdays. The roughly 90-minute round trip includes hot cocoa, cookies and a visit from Santa; coach tickets start at $70 for adults.",
+      "sourceUrl": "https://www.gohebervalley.com/north-pole-express-christmas-train/",
+      "sourceName": "Go Heber Valley"
+    },
+    {
+      "title": "Lights on Festival Street — Heber City Main Street Park",
+      "startDate": "2026-12-11",
+      "date": "Through December 31",
+      "time": "Evenings",
+      "location": "Heber City Main Street Park, Heber City",
+      "description": "The Lights on Festival Street display — including a light tunnel and holiday photo installations — is open every evening in December at the north end of Main Street Park. The city invested approximately $62,000 in this year's installations, which kicked off on December 5.",
+      "sourceUrl": "https://www.parkrecord.com/2026/12/05/heber-valley-residents-celebrate-holiday-traditions-across-the-wasatch-back/",
+      "sourceName": "Park Record"
+    },
+    {
+      "title": "Pet Photos with Santa — Heber City Police Department",
+      "startDate": "2026-12-12",
+      "date": "Saturday, December 12",
+      "time": "",
+      "location": "Heber City Police Department, Heber City",
+      "description": "Bring your four-legged family members to the Heber City Police Department on December 12 for pet photos with Santa. Contact the department for specific times.",
+      "sourceUrl": "https://hebervalleylife.com/",
+      "sourceName": "Heber Valley Life"
+    },
+    {
+      "title": "HVE Family Arts Night",
+      "startDate": "2026-12-14",
+      "date": "Monday, December 14",
+      "time": "6:00 PM",
+      "location": "730 S 600 W, Heber City",
+      "description": "Heber Valley Entertainment hosts a family arts night open to all ages at 730 S 600 W in Heber City.",
+      "sourceUrl": "https://allevents.in/heber-city/all",
+      "sourceName": "AllEvents.in"
+    },
+    {
+      "title": "Wasatch County Council — Open Lands Code Vote",
+      "startDate": "2026-12-16",
+      "date": "Tuesday, December 16",
+      "time": "",
+      "location": "Wasatch County Administration Building, 25 N Main Street, Heber City",
+      "description": "The County Council is scheduled to vote on a proposed revision to its open lands code that would require conservation easements to be ready to close before county preservation dollars are released. The change follows years of delays in the Lundin farm easement process near Midway.",
+      "sourceUrl": "https://www.kpcw.org/wasatch-county/2026-12-08/wasatch-county-considers-new-rules-for-funding-open-space-conservation",
+      "sourceName": "KPCW"
+    },
+    {
+      "title": "Now Showing at Heber Valley Entertainment",
+      "startDate": "2026-12-11",
+      "date": "December 11–23",
+      "time": "Various times",
+      "location": "Heber Valley Entertainment, 94 S Main St, Heber City",
+      "description": "'La Bolga Negra' screens December 11–13; 'Wallace & Gromit: The Curse of the Were-Rabbit' plays December 12; 'A Talent for Murder' runs December 18–20; Winter Break films begin December 21; and 'It's A Wonderful Life' screens December 23.",
+      "sourceUrl": "https://www.parkrecord.com/2026/12/05/community-calendar-upcoming-events-as-of-dec-5-2026/",
+      "sourceName": "Park Record"
+    }
+  ],
+  "moreNews": [
+    {
+      "headline": "Heber City Holds Open House on 100 West Reconstruction Plan",
+      "body": "Heber City hosted a public open house on December 9 to present plans for a major reconstruction of 100 West between 500 North and 600 South. Phase 1 of the project, covering the stretch from 330 South to 130 North, is slated to begin in 2027. Residents were invited to review designs, meet project staff and submit feedback. Questions can be directed to the project hotline at 435-352-1885 or info@heber100west.com.",
+      "sourceUrl": "https://www.newsbreak.com/heber-city-ut-daily-brief-375419665/5057202016706-public-open-house-on-100-west-reconstruction-dec-9",
+      "sourceName": "NewsBreak / Heber City",
+      "tags": [
+        "infrastructure",
+        "Heber City",
+        "roads"
+      ]
+    },
+    {
+      "headline": "Heber City Works to Define 'Affordable Housing' as New Study and Projects Take Shape",
+      "body": "At its December 2 work session, the Heber City Council heard from Mountainlands Community Housing Trust Executive Director Jason Glidden, who presented housing-needs data for the Wasatch Back and acknowledged that conditions have likely worsened since earlier studies. Mountainlands plans to begin a new housing-needs assessment this winter, with a kickoff meeting expected by the end of December and initial findings to be presented to the council in late February or early March 2027. Mayor Heidi Franco also reappointed planning commissioners Bob McKinley and Phil Jordan and named Farah Sanders as an alternate. All three spoke to the need to settle on a clear definition of affordability before the city evaluates incoming proposals, including a 192-unit development from J. Fisher Companies that remains under Planning Commission review.",
+      "sourceUrl": "https://www.parkrecord.com/2026/12/04/how-should-heber-city-define-affordable-housing/",
+      "sourceName": "Park Record",
+      "tags": [
+        "affordable housing",
+        "Heber City",
+        "planning"
+      ]
+    },
+    {
+      "headline": "Soldier Hollow SuperTour Canceled Due to Lack of Snow",
+      "body": "The U.S. Ski & Snowboard SuperTour event scheduled for December 11–13 at Soldier Hollow Nordic Center in Midway has been canceled because of persistently warm weather and insufficient snow cover, according to the Utah Olympic Legacy Foundation. The three-day competition was to include a skate sprint, a 10K classic interval start and a 20K skate mass start — the highest level of domestic Nordic racing. No makeup date at Soldier Hollow was announced.",
+      "sourceUrl": "https://utaholympiclegacy.org/",
+      "sourceName": "Utah Olympic Legacy Foundation",
+      "tags": [
+        "Nordic skiing",
+        "Soldier Hollow",
+        "Midway",
+        "sports"
+      ]
+    },
+    {
+      "headline": "Five Hospitalized After Head-On Crash on SR-189 Near Deer Creek Reservoir",
+      "body": "Five people were transported to area hospitals following a head-on collision between an SUV and a sedan on State Route 189 near Deer Creek Reservoir on the evening of Sunday, December 7. The Utah Highway Patrol said the crash occurred at 7:54 p.m. within a construction zone. Eight people were involved in total; two adults and two juveniles from the sedan suffered injuries ranging from severe to non-life-threatening, while one occupant of the SUV was treated for non-life-threatening injuries. SR-189 was closed in both directions until 11:17 p.m. while investigators processed the scene. The cause of the crash remains under investigation.",
+      "sourceUrl": "https://gephardtdaily.com/local/five-people-hospitalized-after-head-on-collision-in-wasatch-county/",
+      "sourceName": "Gephardt Daily",
+      "tags": [
+        "traffic",
+        "public safety",
+        "SR-189"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Three suspects accused of child endangerment in Heber drug, firearm investigation",
+      "url": "https://kutv.com/news/local/three-suspects-accused-of-child-endangerment-in-heber-drug-firearm-investigation",
+      "publication": "KUTV"
+    },
+    {
+      "title": "Wasatch County forgoes council cost-of-living increase, approves $131.2 million 2027 budget",
+      "url": "https://www.parkrecord.com/2026/12/08/wasatch-county-forgoes-council-cost-of-living-increase-approves-131-2-million-2027-budget/",
+      "publication": "Park Record"
+    },
+    {
+      "title": "Wasatch County approves $131.2M budget for 2027",
+      "url": "https://www.kpcw.org/wasatch-county/2026-12-04/wasatch-county-approves-131-2m-budget-for-2027",
+      "publication": "KPCW"
+    },
+    {
+      "title": "Wasatch County considers new rules for funding open space conservation",
+      "url": "https://www.kpcw.org/wasatch-county/2026-12-08/wasatch-county-considers-new-rules-for-funding-open-space-conservation",
+      "publication": "KPCW"
+    },
+    {
+      "title": "How should Heber City define affordable housing?",
+      "url": "https://www.parkrecord.com/2026/12/04/how-should-heber-city-define-affordable-housing/",
+      "publication": "Park Record"
+    },
+    {
+      "title": "Public open house on 100 West reconstruction Dec. 9",
+      "url": "https://www.newsbreak.com/heber-city-ut-daily-brief-375419665/5057202016706-public-open-house-on-100-west-reconstruction-dec-9",
+      "publication": "NewsBreak / Heber City"
+    },
+    {
+      "title": "Five people hospitalized after head-on collision in Wasatch County",
+      "url": "https://gephardtdaily.com/local/five-people-hospitalized-after-head-on-collision-in-wasatch-county/",
+      "publication": "Gephardt Daily"
+    },
+    {
+      "title": "IMD Season Opener / Super Tour at Soldier Hollow — Canceled",
+      "url": "https://utaholympiclegacy.org/",
+      "publication": "Utah Olympic Legacy Foundation"
+    },
+    {
+      "title": "North Pole Express Christmas Train — Heber Valley Railroad",
+      "url": "https://www.gohebervalley.com/north-pole-express-christmas-train/",
+      "publication": "Go Heber Valley"
+    },
+    {
+      "title": "Heber Valley residents celebrate holiday traditions across the Wasatch Back",
+      "url": "https://www.parkrecord.com/2026/12/05/heber-valley-residents-celebrate-holiday-traditions-across-the-wasatch-back/",
+      "publication": "Park Record"
+    },
+    {
+      "title": "Community Calendar: Upcoming events as of Dec. 5, 2026",
+      "url": "https://www.parkrecord.com/2026/12/05/community-calendar-upcoming-events-as-of-dec-5-2026/",
+      "publication": "Park Record"
+    },
+    {
+      "title": "Pet Photos with Santa Coming to Heber City Police Department on December 12",
+      "url": "https://hebervalleylife.com/",
+      "publication": "Heber Valley Life"
+    },
+    {
+      "title": "Events in Heber City December 2026",
+      "url": "https://allevents.in/heber-city/all",
+      "publication": "AllEvents.in"
+    }
+  ],
+  "directory": {
+    "restaurants": [
+      {
+        "name": "Back 40 Ranch House Grill",
+        "cuisineGroup": "Seafood & American",
+        "type": "Farm-to-table American grill",
+        "description": "Local farm-to-table landmark serving fresh, locally sourced meats and produce with sweeping mountain and valley views from its patio.",
+        "address": "1223 N Highway 40, Heber City, UT 84032",
+        "phone": "(435) 654-3070",
+        "website": "https://www.back40utah.com",
+        "neighborhood": "Heber City",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Galeano's Ristorante Italiano",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian restaurant",
+        "description": "Upscale Italian ristorante on Main Street offering handmade pasta, traditional antipasti, and an open kitchen bar counter for a lively dining experience.",
+        "address": "494 S Main St #110, Heber City, UT 84032",
+        "phone": "(435) 328-3276",
+        "website": "https://www.galeanosheber.com",
+        "neighborhood": "Heber City",
+        "notable": "New",
+        "reservations": "https://resy.com/cities/heber-city-ut-ut/venues/galeanos-heber-city"
+      },
+      {
+        "name": "Taqueria Los Cuñados",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Mexican cantina",
+        "description": "Family-owned cantina on Main Street serving chef-driven, authentic Mexican tacos, burritos, and seasonal specialties with house-made chips and salsa for dine-in.",
+        "address": "110 S Main St, Heber City, UT 84032",
+        "phone": "(650) 771-7399",
+        "website": "https://www.gohebervalley.com/taqueria-los-cunados",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "Dairy Keen – Home of the Train",
+        "cuisineGroup": "Seafood & American",
+        "type": "Classic American burger joint",
+        "description": "A Heber institution since 1946, this family-owned train-themed diner serves award-winning shakes, quarter-pound burgers, and house-made soups — four generations strong.",
+        "address": "199 S Main St, Heber City, UT 84032",
+        "phone": "(435) 654-5336",
+        "website": "https://www.dairykeen.com",
+        "neighborhood": "Heber City",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Melvin's Public House",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Sports bar and restaurant",
+        "description": "Lively sports bar and full-service restaurant on Main Street offering diverse burgers, bar food, and an extensive beer menu, with live entertainment on select nights.",
+        "address": "75 S Main St, Heber City, UT 84032",
+        "phone": "(435) 657-0888",
+        "website": "https://www.gohebervalley.com/melvins-public-house",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "Day N Nite",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "All-day brunch café",
+        "description": "Highly-rated all-day café known for creative brunch dishes including a standout Crispy Polenta Skillet, open daily through the evening.",
+        "address": "Heber City, UT 84032",
+        "phone": "",
+        "website": "https://www.yelp.com/biz/day-n-nite-heber-city",
+        "neighborhood": "Heber City",
+        "notable": "New"
+      },
+      {
+        "name": "Preemo's Restaurant and Bar",
+        "cuisineGroup": "Seafood & American",
+        "type": "American bar and restaurant",
+        "description": "Newly opened Heber City spot with a varied menu spanning bowls to pasta to burgers and pizza, plus a covered outdoor dining area.",
+        "address": "Heber City, UT 84032",
+        "phone": "",
+        "website": "https://www.yelp.com/biz/preemos-restaurant-and-bar-heber-city",
+        "neighborhood": "Heber City",
+        "notable": "New"
+      },
+      {
+        "name": "Tacos El Guero #1 – Heber City",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Mexican taqueria",
+        "description": "Popular taqueria open on Sundays when many Heber options are closed, serving traditional Mexican street-style tacos and plates.",
+        "address": "Heber City, UT 84032",
+        "phone": "",
+        "website": "https://www.yelp.com/biz/tacos-el-guero-1-heber-city",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "Quesabirrias",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Birria taqueria",
+        "description": "Beloved birria taqueria serving quesabirria tacos, mexi-birria fries, and consommé, open on Sundays and drawing strong local and visitor crowds.",
+        "address": "550 W 100 S, Heber City, UT 84032",
+        "phone": "",
+        "website": "https://www.yelp.com/biz/quesabirrias-heber-city",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "Cucina Rustico",
+        "cuisineGroup": "Pizza & Sandwiches",
+        "type": "Wood-fired Italian food truck",
+        "description": "Heber Valley wood-fired food truck owned by Frank and Jamie Fortino, dishing out handmade pizzas, fresh pastas, breads, and desserts using locally sourced ingredients, parked Wednesday–Saturday.",
+        "address": "75 N Main St, Heber City, UT 84032",
+        "phone": "(801) 635-9977",
+        "website": "https://cucinarustico.com",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "Meg's Timberline Cafe",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "Breakfast and lunch café",
+        "description": "Small, high-quality café celebrated for its fresh breakfast burritos, generously sized menu, and excellent ingredients, open daily from early morning.",
+        "address": "737 S Main St Suite B, Heber City, UT 84032",
+        "phone": "",
+        "website": "https://www.yelp.com/biz/megs-timberline-cafe-heber-city",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "Blue Boar Inn & Restaurant",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Fine dining inn restaurant",
+        "description": "Old World European hunting-lodge inn in the Midway foothills offering American contemporary fine dining with Mediterranean influence, including a seasonal five-course Sunday brunch and weekly chef's tasting menu.",
+        "address": "1235 N Warm Springs Rd, Midway, UT 84049",
+        "phone": "(435) 654-1400",
+        "website": "https://www.theblueboarinn.com",
+        "neighborhood": "Midway",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Midway Mercantile",
+        "cuisineGroup": "Seafood & American",
+        "type": "New American hearth-to-table restaurant",
+        "description": "Chef-owned New American restaurant set in a beautifully restored 1874 brick building, featuring seasonal, locally sourced cuisine anchored by a wood-burning hearth, artisan pizzas, and an extensive wine list.",
+        "address": "99 E Main St, Midway, UT 84049",
+        "phone": "(435) 222-8003",
+        "website": "https://www.midwaymercantile.com",
+        "neighborhood": "Midway",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Lola's Street Kitchen",
+        "cuisineGroup": "Seafood & American",
+        "type": "Artisan street food restaurant",
+        "description": "Midway's artisan street food favorite crafting gourmet sandwiches, burgers, fish tacos, organic salads, and world-famous handmade churros from scratch with locally sourced ingredients.",
+        "address": "24 E Main St, Midway, UT 84049",
+        "phone": "(435) 671-3970",
+        "website": "https://lolasstreetkitchen.store",
+        "neighborhood": "Midway",
+        "notable": ""
+      },
+      {
+        "name": "Harvest",
+        "cuisineGroup": "Seafood & American",
+        "type": "Casual American dining",
+        "description": "Midway dining spot with a farm-fresh focus, offering a welcoming atmosphere and a menu that shifts with the seasons.",
+        "address": "Midway, UT 84049",
+        "phone": "",
+        "website": "https://www.yelp.com/biz/harvest-midway",
+        "neighborhood": "Midway",
+        "notable": ""
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Best Western Plus Heber Valley Hotel",
+        "type": "Upper-midscale hotel",
+        "description": "Modern 82-room hotel in the heart of Heber City offering a Grand Pool Complex with indoor pool and hot tub, free full breakfast daily, and easy access to valley attractions.",
+        "address": "1227 S US Highway 40, Heber City, UT 84032",
+        "phone": "(435) 657-6500",
+        "website": "https://www.bestwestern.com",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "Holiday Inn Express Heber City by IHG",
+        "type": "Mid-scale hotel",
+        "description": "IHG-branded 75-room hotel with indoor pool, hot tub, complimentary Express Start Breakfast Bar, and convenient Main Street location close to restaurants and shops.",
+        "address": "1268 S Main St, Heber City, UT 84032",
+        "phone": "(435) 654-9990",
+        "website": "https://www.ihg.com/holidayinnexpress/hotels/us/en/heber-city/hbcut/hoteldetail",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "Swiss Alps Inn",
+        "type": "Swiss-themed motel",
+        "description": "Family-owned Swiss-themed motel on Main Street, operating since 1946, with mountain views, an outdoor swimming pool, and pet-friendly rooms in a central Heber City location.",
+        "address": "167 S Main St, Heber City, UT 84032",
+        "phone": "(435) 654-0722",
+        "website": "https://www.swissalpsinn.com",
+        "neighborhood": "Heber City",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Homestead Midway Utah",
+        "type": "Resort",
+        "description": "Historic 123-room resort on 190 acres currently undergoing a multi-year transformation under Davidson Resorts management, with its iconic geothermal Crater, six outdoor pools, and the Milk House dairy dining concept all open to guests.",
+        "address": "700 N Homestead Dr, Midway, UT 84049",
+        "phone": "(435) 654-1102",
+        "website": "https://homesteadmidwayutah.com",
+        "neighborhood": "Midway",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Zermatt Utah Resort & Spa, Trademark Collection by Wyndham",
+        "type": "Swiss-themed resort and spa",
+        "description": "Swiss Alpine-inspired 300-room luxury resort spanning 18 acres in Midway, featuring a full-service spa, multiple restaurants, pools, and event spaces in an authentic alpine village setting.",
+        "address": "784 W Resort Dr, Midway, UT 84049",
+        "phone": "(435) 657-0180",
+        "website": "https://zermattresort.com",
+        "neighborhood": "Midway",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Blue Boar Inn",
+        "type": "Boutique inn",
+        "description": "European-style boutique inn and fine dining destination nestled in the Midway foothills, offering intimate accommodations with an old-world hunting-lodge aesthetic and acclaimed on-site restaurant.",
+        "address": "1235 N Warm Springs Rd, Midway, UT 84049",
+        "phone": "(435) 654-1400",
+        "website": "https://www.theblueboarinn.com",
+        "neighborhood": "Midway",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Daniels Summit Lodge",
+        "type": "Mountain lodge",
+        "description": "Rustic log-cabin-style lodge perched at 8,000 feet at Daniels Summit Pass in the Uinta-Wasatch-Cache National Forest, offering on-site dining, snowmobile rentals, and year-round mountain adventure access.",
+        "address": "17000 US-40, Heber City, UT 84032",
+        "phone": "(435) 548-2300",
+        "website": "https://www.danielssummit.com",
+        "neighborhood": "Daniel",
+        "notable": ""
+      }
+    ],
+    "shops": [
+      {
+        "name": "Ballerina Farm Store",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Farm store and bakery",
+        "description": "Social-media-famous Neeleman family farm store tucked behind Café Galleria on Midway's Main Street, stocking Ballerina Farm products alongside curated local and international specialty foods, fresh-baked goods, and soft-serve ice cream.",
+        "address": "101 W Main St, Ste 102, Midway, UT 84049",
+        "phone": "",
+        "website": "https://ballerinafarm.com",
+        "neighborhood": "Midway",
+        "notable": "New"
+      },
+      {
+        "name": "Water From the Moon",
+        "shopGroup": "Home & Gifts",
+        "type": "Gift and children's boutique",
+        "description": "Charming Heber City boutique stocking unique gifts, home décor, and delightful children's books and stuffed animals.",
+        "address": "Heber City, UT 84032",
+        "phone": "",
+        "website": "https://www.yelp.com/biz/water-from-the-moon-heber-city",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "Fernweh Lifestyle",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Lifestyle and jewelry boutique",
+        "description": "Midway boutique offering a unique curated selection of jewelry, lifestyle goods, and accessories for women.",
+        "address": "Midway, UT 84049",
+        "phone": "",
+        "website": "https://www.yelp.com/biz/fernweh-lifestyle-midway",
+        "neighborhood": "Midway",
+        "notable": ""
+      },
+      {
+        "name": "The Dainty Pear",
+        "shopGroup": "Home & Gifts",
+        "type": "Curated lifestyle boutique",
+        "description": "Beautifully curated Midway boutique carrying an upscale collection of home goods and gifts that feel like they belong in a big-city shop.",
+        "address": "Midway, UT 84049",
+        "phone": "",
+        "website": "https://www.yelp.com/biz/the-dainty-pear-midway",
+        "neighborhood": "Midway",
+        "notable": ""
+      },
+      {
+        "name": "Aspen Grove Rustics",
+        "shopGroup": "Home & Gifts",
+        "type": "Rustic home décor and gift shop",
+        "description": "Heber City shop packed with rustic treasures, vintage finds, and charming home décor pieces.",
+        "address": "Heber City, UT 84032",
+        "phone": "",
+        "website": "https://www.yelp.com/biz/aspen-grove-rustics-heber-city",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "Sportsman's Warehouse",
+        "shopGroup": "Hardware & Services",
+        "type": "Outdoor sporting goods retailer",
+        "description": "Full-service outdoor sporting goods store open since 2015, ideally located near the Uintah Mountains, Strawberry Reservoir, and Deer Creek Reservoir for all fishing, hunting, and camping needs.",
+        "address": "1276 S US-189, Heber City, UT 84032",
+        "phone": "(435) 654-5600",
+        "website": "https://stores.sportsmans.com/sportsmans-warehouse/us/ut/heber-city/1276-s-us-189",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "Tractor Supply Co.",
+        "shopGroup": "Hardware & Services",
+        "type": "Farm and ranch supply store",
+        "description": "The valley's primary source for farm, ranch, pet, and home goods, serving Heber City's agricultural community and rural residents.",
+        "address": "Heber City, UT 84032",
+        "phone": "",
+        "website": "https://www.tractorsupply.com",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "Heber Valley Thrift",
+        "shopGroup": "Other",
+        "type": "Thrift and resale shop",
+        "description": "Community thrift store offering a rotating selection of clothing, household items, and furniture at budget-friendly prices.",
+        "address": "Heber City, UT 84032",
+        "phone": "",
+        "website": "https://www.yelp.com/biz/heber-valley-thrift-heber-city",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "St. Lawrence Thrift Store",
+        "shopGroup": "Other",
+        "type": "Thrift shop",
+        "description": "Clean, well-organized Heber City thrift store stocking a fun and frequently changing assortment of clothing, books, and household goods.",
+        "address": "Heber City, UT 84032",
+        "phone": "",
+        "website": "https://www.yelp.com/biz/st-lawrence-thrift-store-heber-city",
+        "neighborhood": "Heber City",
+        "notable": ""
+      }
+    ],
+    "artEntertainment": [
+      {
+        "name": "Heber Valley Railroad",
+        "venueGroup": "Museums & Cultural",
+        "type": "Heritage scenic railroad",
+        "description": "Utah's flagship heritage tourist railroad operating since 1899, running 90-minute excursions from Heber City through the valley and along Deer Creek Reservoir, with themed events including the Pumpkin Train, Halloween Express, and North Pole Express filling the fall and winter calendar.",
+        "address": "450 S 600 W, Heber City, UT 84032",
+        "phone": "(435) 654-5601",
+        "website": "https://www.hebertrain.com",
+        "neighborhood": "Heber City",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Timpanogos Valley Theatre",
+        "venueGroup": "Theater & Comedy",
+        "type": "Community theater",
+        "description": "Downtown Heber City's premier community theater company since 2004, housed in the 1908 Heber Amusement Hall, currently presenting the Heber City Historic Ghost Tours through October 22 and taking auditions for a War of the Worlds radio drama.",
+        "address": "90 N 100 W, Heber City, UT 84032",
+        "phone": "",
+        "website": "https://timpvalleytheatre.com",
+        "neighborhood": "Heber City",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Avon Theatre",
+        "venueGroup": "Cinema",
+        "type": "Historic movie theater",
+        "description": "Beloved single-screen 400-seat movie house on Main Street undergoing a retro-style makeover under the Heber Valley Entertainment umbrella, screening first-run films alongside live concerts and tribute shows.",
+        "address": "94 S Main St, Heber City, UT 84032",
+        "phone": "(435) 776-5177",
+        "website": "https://www.hebervalleyentertainment.com",
+        "neighborhood": "Heber City",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Ideal Playhouse",
+        "venueGroup": "Theater & Comedy",
+        "type": "Historic performing arts theater",
+        "description": "Utah's oldest working theater on Heber's Main Street, renovated and reopened in 2024, now hosting touring concerts, semi-professional musical theater, and film screenings under the Heber Valley Entertainment banner.",
+        "address": "113 N Main St, Heber City, UT 84032",
+        "phone": "(435) 776-5177",
+        "website": "https://www.hebervalleyentertainment.com",
+        "neighborhood": "Heber City",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Soldier Hollow Nordic Center",
+        "venueGroup": "Music Venues",
+        "type": "Olympic heritage outdoor recreation venue",
+        "description": "The 2002 Winter Olympics biathlon and cross-country skiing venue in Wasatch Mountain State Park offers year-round recreation including mountain biking and biathlon this fall, with winter tubing and cross-country skiing tickets going on sale in early October for the 2026–27 season.",
+        "address": "2002 Soldier Hollow Ln, Midway, UT 84049",
+        "phone": "(435) 654-2002",
+        "website": "https://utaholympiclegacy.org/location/soldier-hollow",
+        "neighborhood": "Midway",
+        "notable": "Landmark"
+      },
+      {
+        "name": "High Valley Arts",
+        "venueGroup": "Theater & Comedy",
+        "type": "Professional theater company",
+        "description": "Professional theater company that has entertained over 106,000 patrons in the Heber Valley since 2009, currently seeking a permanent home with a proposed 600-seat performing arts center in Heber City.",
+        "address": "Midway, UT 84049",
+        "phone": "",
+        "website": "https://www.gohebervalley.com/arts-culture-music",
+        "neighborhood": "Midway",
+        "notable": ""
+      },
+      {
+        "name": "Wasatch County Arts Council",
+        "venueGroup": "Museums & Cultural",
+        "type": "Regional arts council",
+        "description": "The county's central arts organization advancing visual arts, performance, and community programming throughout the Heber Valley, and leading fundraising for the planned Heber Valley Arts Center campus.",
+        "address": "Heber City, UT 84032",
+        "phone": "",
+        "website": "https://www.gohebervalley.com/arts-culture-music",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "The Crater at Homestead",
+        "venueGroup": "Museums & Cultural",
+        "type": "Geothermal natural landmark and recreational site",
+        "description": "A 400-foot-wide, 55-foot-tall ancient geothermal crater on the Homestead Midway Utah resort property, open year-round for soaking and scuba diving in its 90°F mineral waters.",
+        "address": "700 N Homestead Dr, Midway, UT 84049",
+        "phone": "",
+        "website": "https://www.utahcrater.com",
+        "neighborhood": "Midway",
+        "notable": "Landmark"
+      }
+    ],
+    "gymsRecreation": [
+      {
+        "name": "Fit Stop Health Club & Physical Therapy",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service health club",
+        "description": "Heber City's most comprehensive fitness facility, offering 60+ weekly group classes including yoga, pilates, cycling, Tai Chi, and water aerobics, plus an indoor climbing wall, physical therapy, and Silver Sneakers programming for seniors.",
+        "address": "345 W 600 S, Ste 200, Heber City, UT 84032",
+        "phone": "(435) 654-2131",
+        "website": "https://fitstophealthclub.com",
+        "neighborhood": "Heber City",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Anytime Fitness",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "24-hour gym",
+        "description": "Locally owned and operated 24/7 gym on Main Street with functional training equipment, a large turf area, and personalized coaching — open to members around the clock with access to 6,000+ locations worldwide.",
+        "address": "1099 S Main St, Ste 160, Heber City, UT 84032",
+        "phone": "(435) 222-5151",
+        "website": "https://www.anytimefitness.com/locations/heber-city-utah-5611",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "The Studio: Spinning · Hot Yoga · Barre",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Boutique fitness studio",
+        "description": "Heber City boutique studio offering indoor cycling, hot yoga, barre, HIIT, restorative yoga, and teen classes, open six days a week starting at 5:30 AM.",
+        "address": "55 E Center St #140, Heber City, UT 84032",
+        "phone": "(435) 657-9652",
+        "website": "https://www.gohebervalley.com/the-studio",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "Utah Yoga and Wellness",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Yoga studio",
+        "description": "Highly-rated Midway yoga studio offering a varied schedule of classes in a beautiful, well-maintained facility, with easy online registration.",
+        "address": "Midway, UT 84049",
+        "phone": "",
+        "website": "https://www.yelp.com/biz/utah-yoga-and-wellness-midway",
+        "neighborhood": "Midway",
+        "notable": ""
+      },
+      {
+        "name": "The Mountain Gym",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Functional fitness gym",
+        "description": "Premier functional fitness and CrossFit-style training facility in downtown Heber City, offering daily coached classes for all fitness levels with teen programming and affordable drop-in rates.",
+        "address": "151 N Main St, Heber City, UT 84032",
+        "phone": "(435) 671-5185",
+        "website": "https://mtngymheber.com",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "Wasatch Mountain State Park Golf",
+        "venueGroup": "Sports & Courts",
+        "type": "Public golf complex",
+        "description": "Utah's most popular public golf destination, featuring 36 holes across the scenic Mountain and Lake courses set against the backdrop of the Wasatch Range, open daily from dawn.",
+        "address": "975 W Golf Course Dr, Midway, UT 84049",
+        "phone": "(435) 654-0532",
+        "website": "https://wasatchgolfcourse.com",
+        "neighborhood": "Midway",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Wasatch Aquatic Center",
+        "venueGroup": "Pools & Aquatics",
+        "type": "Public indoor aquatic center",
+        "description": "State-of-the-art community aquatic facility featuring a 10-lane competition pool, a family activity pool with inflatables and a splash pad, a therapy pool, and water fitness classes — open Monday through Saturday year-round.",
+        "address": "744 S 200 E, Heber City, UT 84032",
+        "phone": "(435) 654-3450",
+        "website": "https://www.gohebervalley.com/wasatch-aquatic-center",
+        "neighborhood": "Heber City",
+        "notable": ""
+      },
+      {
+        "name": "Wasatch Mountain State Park",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "State park",
+        "description": "Utah's most developed state park, spanning 21,592 acres adjacent to Midway and offering year-round golf, hiking, mountain biking, camping, horseback riding, cross-country skiing, and snowshoeing.",
+        "address": "1281 Warm Springs Rd, Midway, UT 84049",
+        "phone": "(435) 654-1791",
+        "website": "https://stateparks.utah.gov/parks/wasatch-mountain",
+        "neighborhood": "Midway",
+        "notable": "Landmark"
+      }
+    ]
+  },
+  "weather": {
+    "issuedOn": "2026-12-11",
+    "source": "National Weather Service",
+    "days": [
+      {
+        "date": "2026-12-11",
+        "high": 39,
+        "low": 15,
+        "summary": "Chance Light Snow",
+        "condition": "cloudy",
+        "precip": 34
+      },
+      {
+        "date": "2026-12-12",
+        "high": 26,
+        "low": 5,
+        "summary": "Light Snow Likely",
+        "condition": "cloudy",
+        "precip": 67
+      },
+      {
+        "date": "2026-12-13",
+        "high": 27,
+        "low": 14,
+        "summary": "Mostly Sunny then Chance Light Snow",
+        "condition": "sunny",
+        "precip": 39
+      },
+      {
+        "date": "2026-12-14",
+        "high": 35,
+        "low": 20,
+        "summary": "Chance Light Snow",
+        "condition": "cloudy",
+        "precip": 38
+      },
+      {
+        "date": "2026-12-15",
+        "high": 41,
+        "low": 16,
+        "summary": "Slight Chance Light Snow",
+        "condition": "cloudy",
+        "precip": 22
+      },
+      {
+        "date": "2026-12-16",
+        "high": 40,
+        "low": 18,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 1
+      },
+      {
+        "date": "2026-12-17",
+        "high": 44,
+        "low": 17,
+        "summary": "Mostly Sunny then Slight Chance Light Snow",
+        "condition": "sunny",
+        "precip": 18
+      }
+    ]
+  }
+}
