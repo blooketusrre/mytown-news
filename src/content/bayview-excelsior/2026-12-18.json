@@ -1,0 +1,635 @@
+{
+  "clusterSlug": "bayview-excelsior",
+  "clusterName": "Bayview & Excelsior",
+  "weekOf": "2026-12-18",
+  "topStories": [
+    {
+      "headline": "Board of Supervisors Extends Data Center Ban — and Bayview Is at the Center of Why",
+      "dek": "Supervisors voted unanimously on November 17 to stretch a moratorium on new data centers to September 2027, citing Bayview–Hunters Point's Paul Avenue corridor as a primary reason.",
+      "body": "On November 17, 2026, the San Francisco Board of Supervisors voted unanimously to extend the city's data center moratorium by more than ten months, keeping it in place until September 2027. The original 45-day ban, passed in early October, was triggered in part by a Planning Department report warning that the city's power grid is approaching capacity — even before any new data centers come online.\n\nThe report singled out Bayview–Hunters Point as home to a disproportionate share of the city's existing data center footprint. Five of the city's thirteen mapped data centers sit on Paul Avenue alone, according to Data Center Map. At the November hearing, a landscape architect who testified told supervisors the noise from that corridor measured around 80 decibels — a level he said is capable of causing hearing loss — and that the facilities sit directly adjacent to schools, parks, and homes. City records also show five active notices of violation at 200 Paul Avenue, including permit violations and operating limit exceedances.\n\nThe Bayview's environmental burden predates the data center wave: the neighborhood has long carried among the highest asthma hospitalization rates in the city, and an ongoing Superfund cleanup at the former Hunters Point Naval Shipyard has stretched for decades. Hunters Point Community Biomonitoring, a local advocacy group, has been pushing for a formal one-year pilot to measure toxic exposure, noise, and air quality impacts from the Paul Avenue campus before any new facilities are permitted.\n\nThe moratorium does not affect the two existing Paul Avenue data centers, one of which — Novva at 400 Paul Ave. — launched its first 9 megawatts of capacity in summer 2026. But it halts expansion plans that would have more than tripled that site's draw on the grid. For Bayview residents who have spent years fighting the cumulative health toll of industrial uses in the neighborhood, the extended pause is a moment to press the case for binding monitoring before any further approvals.",
+      "sourceUrl": "https://opgov.news/articles/san-francisco-implements-10-month-data-center-ban",
+      "sourceName": "OPGov News / SF Board of Supervisors record",
+      "tags": [
+        "environment",
+        "data centers",
+        "Bayview–Hunters Point",
+        "Board of Supervisors",
+        "public health"
+      ]
+    },
+    {
+      "headline": "Candlestick Point Picks Up Pace: Park Fencing Goes Up, New Affordable Housing Block Goes to Vote",
+      "dek": "Construction fencing installed December 7 at Candlestick Point State Recreation Area signals active infrastructure work, while the city agency overseeing the project is set to recommend a developer for an affordable housing block on December 15.",
+      "body": "Visitors to Candlestick Point State Recreation Area noticed something new this past weekend: construction fencing now crosses the central portion of the park between the Gilman Avenue entrance and the former main entrance. California State Parks posted an official notice on December 7 saying the fencing delineates work areas tied to public infrastructure installations for the adjacent Candlestick Park redevelopment. A new park entrance road is expected to open in June 2027, at which point full access to the shoreline will be restored.\n\nThe fencing is a physical sign of momentum at a project that has been decades in the making. Developer FivePoint broke ground on the former Candlestick Park stadium site on September 10, 2026, beginning the sewer, streetscape, and electrical work that must come before any vertical construction. At full build-out the 270-acre plan calls for roughly 7,200 homes — 2,472 of them affordable — plus an innovation district, a hotel, retail, and 2.5 miles of publicly accessible bay waterfront.\n\nThe next milestone comes Thursday, December 15, when the Office of Community Investment and Infrastructure is scheduled to recommend a developer for Candlestick Point North Block 7, the gateway parcel at the edge of the new residential neighborhood and the planned commercial district. OCII's request for proposals required that any applicant include a Southeast San Francisco community partner and a workforce contracting plan. The first phase of the broader project — roughly 700 homes, 314 of them affordable — remains the near-term focus, with those units not expected to be ready to move in until 2030 at the earliest.\n\nFor Bayview residents who have watched false start after false start since the 49ers left for Santa Clara, the construction fencing and the pending developer vote represent the most concrete signs of progress the site has seen in years.",
+      "sourceUrl": "https://www.parks.ca.gov/?page_id=519",
+      "sourceName": "California State Parks / OCII",
+      "tags": [
+        "Candlestick Point",
+        "housing",
+        "development",
+        "Bayview–Hunters Point",
+        "OCII"
+      ]
+    },
+    {
+      "headline": "A Mission Street Building Is for Sale — and the Excelsior Tenant Inside Is Watching Nervously",
+      "dek": "The two-story building at 4594 Mission Street is listed at $1.4 million, leaving the owner of a small clothing and gift shop who rents the ground-floor retail space uncertain about her future in the neighborhood.",
+      "body": "Imperia Ponce opened her apparel and gift shop on the ground floor of 4594 Mission Street about two years ago. She grew up in the Excelsior, and her store — bearing her name — has been part of the corridor's slow revival. Now the building is listed for sale at $1.4 million, and her lease runs only through August 2027.\n\nThe situation reflects a broader tension on the Excelsior's commercial strip, where a loyal local customer base has helped small businesses weather the city's post-pandemic downturn better than tourist-dependent neighborhoods, but rising property values are starting to reshape who can stay. A city grant program launched in January 2026 offers between $50,000 and $100,000 to help certain businesses fill vacant storefronts along the corridor, but that program is aimed at filling empty spaces rather than protecting tenants in occupied ones.\n\nThe Excelsior Action Group, the nonprofit that supports small businesses along the Mission Street corridor, has worked to build community energy around local shops — most recently sponsoring the holiday lights at Ocean Avenue Presbyterian Church and organizing the final edition of the year's night market. Whether that community energy translates into the kind of stability that lets a shop like Ponce's survive a building sale remains an open question.",
+      "sourceUrl": "https://missionlocal.org/2026/12/excelsior-buzz-holiday-raffle/",
+      "sourceName": "Mission Local",
+      "tags": [
+        "Excelsior",
+        "small business",
+        "housing",
+        "Mission Street",
+        "displacement"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Bayview Branch Library: Faux Stained-Glass Candle Holder Workshop",
+      "startDate": "2026-12-16",
+      "date": "Tuesday, December 16",
+      "time": "",
+      "location": "SF Public Library Bayview Branch, 5075 Third St., Bayview",
+      "description": "The Bayview branch of the San Francisco Public Library hosts a hands-on workshop where participants make faux stained-glass candle holders — a free drop-in holiday craft activity.",
+      "sourceUrl": "https://missionlocal.org/2026/12/bayview-buzz-toy-drive-holiday-fairs-caroling/",
+      "sourceName": "Mission Local / SFPL"
+    },
+    {
+      "title": "Excelsior Branch Library: Making Decorative Gift Boxes",
+      "startDate": "2026-12-17",
+      "date": "Thursday, December 17",
+      "time": "4:00 PM",
+      "location": "Excelsior Branch Library, Excelsior",
+      "description": "A free drop-in workshop at the Excelsior Branch Library for all ages covering how to make decorative gift boxes — a handy skill for last-minute holiday wrapping.",
+      "sourceUrl": "https://www.inglesidelight.com/san-francisco-greater-ingleside-events-for-dec-8-21-2026/",
+      "sourceName": "The Ingleside Light"
+    },
+    {
+      "title": "Mission Science Workshop: Open Community Day",
+      "startDate": "2026-12-19",
+      "date": "Saturday, December 19",
+      "time": "10:00 AM–3:00 PM",
+      "location": "Mission Science Workshop, Excelsior",
+      "description": "The Mission Science Workshop opens its doors to the public for a free community day — an opportunity to explore hands-on science exhibits and activities, particularly good for families with children.",
+      "sourceUrl": "https://www.inglesidelight.com/san-francisco-greater-ingleside-events-for-dec-8-21-2026/",
+      "sourceName": "The Ingleside Light"
+    },
+    {
+      "title": "Living Poets Society: Words Without Walls Presentation",
+      "startDate": "2026-12-19",
+      "date": "Saturday, December 19",
+      "time": "3:00–4:30 PM",
+      "location": "Excelsior Branch Library, Excelsior",
+      "description": "The Living Poets Society presents its Words Without Walls showcase at the Excelsior Branch Library — a free afternoon of poetry and spoken word featuring local voices.",
+      "sourceUrl": "https://www.inglesidelight.com/san-francisco-greater-ingleside-events-for-dec-8-21-2026/",
+      "sourceName": "The Ingleside Light"
+    },
+    {
+      "title": "Crafternoon: Exploring Furoshiki",
+      "startDate": "2026-12-20",
+      "date": "Sunday, December 20",
+      "time": "2:00–3:30 PM",
+      "location": "Excelsior Branch Library, Excelsior",
+      "description": "A free crafternoon session at the Excelsior Branch Library introduces the Japanese art of furoshiki — decorative fabric wrapping — as an eco-friendly alternative to disposable gift wrap.",
+      "sourceUrl": "https://www.inglesidelight.com/san-francisco-greater-ingleside-events-for-dec-8-21-2026/",
+      "sourceName": "The Ingleside Light"
+    },
+    {
+      "title": "Victor and the Callers at Ocean Ale House",
+      "startDate": "2026-12-20",
+      "date": "Sunday, December 20",
+      "time": "1:00 PM",
+      "location": "Ocean Ale House, Ingleside",
+      "description": "Victor and the Callers play a Sunday afternoon set at the Ocean Ale House in Ingleside — a free, neighborhood live music option to close out the weekend before the holidays.",
+      "sourceUrl": "https://www.inglesidelight.com/san-francisco-greater-ingleside-events-for-dec-8-21-2026/",
+      "sourceName": "The Ingleside Light"
+    }
+  ],
+  "moreNews": [
+    {
+      "headline": "Bayview Hunters Point Foundation Running December Giving Campaign",
+      "body": "The Bayview Hunters Point Foundation for Community Improvement is running its annual December fundraising campaign through December 31, 2026. Founded in 1971 as one of the city's historic Black community organizations, the foundation provides behavioral health services, housing and homelessness support, food assistance, and reintegration programs for people leaving incarceration. Donations can be made directly through the foundation's website at bayviewci.org. The foundation's service center is located at 1625 Carroll Avenue in Bayview.",
+      "sourceUrl": "https://www.bayviewci.org/",
+      "sourceName": "Bayview Hunters Point Foundation for Community Improvement",
+      "tags": [
+        "Bayview–Hunters Point",
+        "community",
+        "nonprofits",
+        "giving"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "San Francisco Implements 10 Month Data Center Ban",
+      "url": "https://opgov.news/articles/san-francisco-implements-10-month-data-center-ban",
+      "publication": "OPGov News"
+    },
+    {
+      "title": "San Francisco's power grid is nearly maxed out. Will data centers push it over the edge?",
+      "url": "https://sfstandard.com/2026/11/16/data-center-moratorium-power-grid/",
+      "publication": "SF Standard"
+    },
+    {
+      "title": "San Francisco pauses new data centres in the hometown of AI",
+      "url": "https://thenextweb.com/news/san-francisco-data-centre-pause-europe",
+      "publication": "The Next Web"
+    },
+    {
+      "title": "HP Biomonitoring Launches Pilot Proposal for Comprehensive Monitoring of the Paul Avenue AI Data Center Campus",
+      "url": "https://sfbayview.com/2026/10/hp-biomonitoring-launches-pilot-proposal-for-comprehensive-monitoring-of-the-paul-avenue-ai-data-center-campus-located-in-south-central-bayview-hunters-point/",
+      "publication": "San Francisco Bay View"
+    },
+    {
+      "title": "Candlestick Point State Recreation Area — Current Restrictions",
+      "url": "https://www.parks.ca.gov/?page_id=519",
+      "publication": "California State Parks"
+    },
+    {
+      "title": "San Francisco Development Projects to Watch in 2027",
+      "url": "https://www.amsires.com/san-francisco-development-projects",
+      "publication": "AMS Ires"
+    },
+    {
+      "title": "S.F.'s long-stalled Candlestick Point project finally breaks ground on 7,200 homes after 25 years",
+      "url": "https://www.sfchronicle.com/bayarea/article/housing-candlestick-point-22424741.php",
+      "publication": "San Francisco Chronicle"
+    },
+    {
+      "title": "Candlestick Point North Block 7 Request for Proposals",
+      "url": "https://sfocii.org/files/2026-08/CPN%207_RFP%20Final%20Pre-Submittal%20Mtg.pdf",
+      "publication": "Office of Community Investment and Infrastructure (OCII)"
+    },
+    {
+      "title": "Excelsior Buzz: 'Tis the season to be jolly — and win a blender",
+      "url": "https://missionlocal.org/2026/12/excelsior-buzz-holiday-raffle/",
+      "publication": "Mission Local"
+    },
+    {
+      "title": "Bayview Buzz: Toy drive, holiday fairs and caroling",
+      "url": "https://missionlocal.org/2026/12/bayview-buzz-toy-drive-holiday-fairs-caroling/",
+      "publication": "Mission Local"
+    },
+    {
+      "title": "Youth 1st Holiday Extravaganza and Other Greater Ingleside Events for Dec. 8–21, 2026",
+      "url": "https://www.inglesidelight.com/san-francisco-greater-ingleside-events-for-dec-8-21-2026/",
+      "publication": "The Ingleside Light"
+    },
+    {
+      "title": "Bayview Hunters Point Foundation for Community Improvement",
+      "url": "https://www.bayviewci.org/",
+      "publication": "Bayview Hunters Point Foundation for Community Improvement"
+    }
+  ],
+  "directory": {
+    "restaurants": [
+      {
+        "name": "Old Skool Cafe",
+        "cuisineGroup": "Seafood & American",
+        "type": "Youth-run supper club",
+        "description": "A 1920s jazz-themed supper club and violence-prevention nonprofit employing at-risk youth ages 16–22, serving Southern soul food with live jazz Wed–Sat evenings.",
+        "address": "1429 Mendell St, San Francisco, CA 94124",
+        "phone": "415-822-8531",
+        "website": "https://www.oldskoolcafe.org",
+        "neighborhood": "Bayview–Hunters Point",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Gumbo Social",
+        "cuisineGroup": "Seafood & American",
+        "type": "Soul food / Cajun-Creole restaurant",
+        "description": "Build-your-own gumbo, po'boys, and Cajun-Creole small plates from chef-owner Dontaye Ball, one of Bayview's Third Street anchors; reopened August 17 after a planned summer refresh.",
+        "address": "5176 3rd St, San Francisco, CA 94124",
+        "phone": "415-655-9195",
+        "website": "https://www.gumbosocial.com",
+        "neighborhood": "Bayview–Hunters Point",
+        "notable": ""
+      },
+      {
+        "name": "Smoke Soul Kitchen",
+        "cuisineGroup": "Seafood & American",
+        "type": "Soul food brunch spot",
+        "description": "Black- and woman-owned brunch counter in the former Auntie April's space serving fried chicken, waffles, shrimp and grits, and house-made biscuits Wed–Sun.",
+        "address": "4618 3rd St, San Francisco, CA 94124",
+        "phone": "415-900-6093",
+        "website": "https://www.smokesoulkitchen.com",
+        "neighborhood": "Bayview–Hunters Point",
+        "notable": ""
+      },
+      {
+        "name": "Frank Grizzly's",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Cali-Mexican taqueria",
+        "description": "Family-owned taqueria celebrated for birria tacos, duck tacos, and quesabirria, now settled into its own Bayview brick-and-mortar after launching at Anchor Brewing.",
+        "address": "5698 3rd St, San Francisco, CA 94124",
+        "phone": "415-605-9991",
+        "website": "https://www.frankgrizzly.com",
+        "neighborhood": "Bayview–Hunters Point",
+        "notable": ""
+      },
+      {
+        "name": "The Old Clam House",
+        "cuisineGroup": "Seafood & American",
+        "type": "Historic seafood restaurant",
+        "description": "San Francisco's oldest restaurant in its original location (est. 1861), serving steamed clams, cioppino, Dungeness crab, and house-made pastas under the Florese family since 2022.",
+        "address": "299 Bayshore Blvd, San Francisco, CA 94124",
+        "phone": "415-695-2866",
+        "website": "http://www.theoldclamhouse.com",
+        "neighborhood": "Bayview–Hunters Point",
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/restref/client/?rid=63850&restref=63850"
+      },
+      {
+        "name": "All Good Pizza",
+        "cuisineGroup": "Pizza & Sandwiches",
+        "type": "Neapolitan pizza beer garden",
+        "description": "Brick-oven Neapolitan pizzas, organic salads, and paninis served in a 7,000-sq-ft Bayview beer garden using locally sourced, seasonal ingredients.",
+        "address": "1605 Jerrold Ave, San Francisco, CA 94124",
+        "phone": "415-933-9384",
+        "website": "https://www.allgoodpizza.com",
+        "neighborhood": "Bayview–Hunters Point",
+        "notable": ""
+      },
+      {
+        "name": "Cafe Alma",
+        "cuisineGroup": "Coffee & Cafés",
+        "type": "Community café and event space",
+        "description": "Waterfront café in a 5,000-sq-ft India Basin warehouse serving locally sourced breakfast and lunch Tue–Sat, doubling as a community event, workshop, and live-music venue.",
+        "address": "888 Innes Ave, San Francisco, CA 94124",
+        "phone": "415-336-3286",
+        "website": "https://www.cafealmasf.com",
+        "neighborhood": "Bayview–Hunters Point",
+        "notable": ""
+      },
+      {
+        "name": "Gratta Wines",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Urban winery and wine bar",
+        "description": "Bayview's own garage winery producing hand-crafted Dry Creek wines since 2006, with a tasting room, wine bar, and Italian specialty market on Third Street.",
+        "address": "5273 3rd St, San Francisco, CA 94124",
+        "phone": "415-872-9791",
+        "website": "https://www.grattawines.com",
+        "neighborhood": "Bayview–Hunters Point",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Yvonne's Southern Sweets",
+        "cuisineGroup": "Bakeries & Desserts",
+        "type": "Southern bakery",
+        "description": "Beloved Bayview institution (est. 2002) selling small-batch pecan pralines, red velvet cupcakes, lemon meringue pies, and butter pecan cookies; reopened this fall and celebrates 20 years on Oct. 4.",
+        "address": "5128 3rd St, San Francisco, CA 94124",
+        "phone": "415-368-7900",
+        "website": "https://www.yvonnessouthernsweets.com",
+        "neighborhood": "Bayview–Hunters Point",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Drew's Barbecue",
+        "cuisineGroup": "Seafood & American",
+        "type": "Backyard BBQ joint",
+        "description": "Tucked-away Visitacion Valley destination widely praised as the best BBQ in San Francisco, serving ribs, chicken, hot links, and sides Thu–Sat.",
+        "address": "101 Hahn St, San Francisco, CA 94134",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Visitacion Valley",
+        "notable": ""
+      },
+      {
+        "name": "La Joya Café",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Family-run Mexican breakfast café",
+        "description": "Visitacion Valley neighborhood staple on Leland Avenue serving fresh chilaquiles, breakfast burritos, handmade tacos, and espresso drinks made to order daily.",
+        "address": "28 Leland Ave, San Francisco, CA 94134",
+        "phone": "415-508-9192",
+        "website": "https://www.la-joya-cafe.com",
+        "neighborhood": "Visitacion Valley",
+        "notable": ""
+      },
+      {
+        "name": "Pho Luen Fat",
+        "cuisineGroup": "Asian",
+        "type": "Chinese-Vietnamese restaurant",
+        "description": "Long-running Leland Avenue standby serving Vietnamese pho, ho fun, Chinese BBQ plates, and Cantonese noodles at affordable neighborhood prices.",
+        "address": "110 Leland Ave, San Francisco, CA 94134",
+        "phone": "415-585-1167",
+        "website": "",
+        "neighborhood": "Visitacion Valley",
+        "notable": ""
+      },
+      {
+        "name": "Calabria Brothers",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian deli counter",
+        "description": "Excelsior Italian deli beloved for enormous, generously stuffed sandwiches and charcuterie at lunch-counter prices.",
+        "address": "4763 Mission St, San Francisco, CA 94112",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Excelsior",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Ty Sandwich",
+        "cuisineGroup": "Asian",
+        "type": "Vietnamese sandwich shop",
+        "description": "Excelsior go-to for fresh bánh mì packed with quality ingredients and fast, friendly service at very affordable prices.",
+        "address": "4829 Mission St, San Francisco, CA 94112",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Excelsior",
+        "notable": ""
+      },
+      {
+        "name": "Don Chuy's Mexi-Mercado",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Corner-store taqueria",
+        "description": "Excelsior corner market with a small kitchen turning out carnitas burritos, quesadillas, and enchiladas that regulars rank among the neighborhood's best.",
+        "address": "544 Excelsior Ave, San Francisco, CA 94112",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Excelsior",
+        "notable": ""
+      },
+      {
+        "name": "Pho Golden",
+        "cuisineGroup": "Asian",
+        "type": "Vietnamese restaurant",
+        "description": "Highly rated Excelsior restaurant for fragrant pho, noodle soups, and Vietnamese comfort dishes at everyday prices.",
+        "address": "4683 Mission St, San Francisco, CA 94112",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Excelsior",
+        "notable": ""
+      },
+      {
+        "name": "Tala Wine",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Natural wine bar",
+        "description": "Boutique Excelsior wine bar founded by Tala Drzewiecki, curating low-intervention natural wines from small French, Spanish, and Italian producers, with snack plates and tea service.",
+        "address": "4625 Mission St, San Francisco, CA 94112",
+        "phone": "415-740-8494",
+        "website": "https://www.tala.wine",
+        "neighborhood": "Excelsior",
+        "notable": ""
+      },
+      {
+        "name": "The Halfway Club",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Neighborhood bar and restaurant",
+        "description": "Midwestern-inspired Crocker-Amazon bar and restaurant with cult-status chili cheese fries, stiff cocktails, and movie nights — a James Beard Best New Bar semifinalist.",
+        "address": "1166 Geneva Ave, San Francisco, CA 94112",
+        "phone": "628-377-0020",
+        "website": "https://www.halfwayclub.com",
+        "neighborhood": "Crocker Amazon",
+        "notable": ""
+      },
+      {
+        "name": "Restaurante Familiar",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Salvadoran-Mexican restaurant",
+        "description": "Casual Excelsior sit-down restaurant specializing in pupusas, Salvadoran entrées, and Mexican plates in a family-friendly setting.",
+        "address": "4499 Mission St, San Francisco, CA 94112",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Excelsior",
+        "notable": ""
+      },
+      {
+        "name": "Hawaiian Drive Inn",
+        "cuisineGroup": "Other",
+        "type": "Hawaiian plate lunch counter",
+        "description": "Fast, affordable Hawaiian plate lunch spot on Mission Street serving kalua pork, teriyaki chicken, and loco moco to Excelsior regulars.",
+        "address": "4827 Mission St, San Francisco, CA 94112",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Excelsior",
+        "notable": ""
+      },
+      {
+        "name": "Super Star Restaurant",
+        "cuisineGroup": "Asian",
+        "type": "Filipino-Chinese takeout counter",
+        "description": "Long-established Excelsior takeout staple serving Filipino and Chinese home-cooked lunch plates at some of the lowest prices on Mission Street.",
+        "address": "4919 Mission St, San Francisco, CA 94112",
+        "phone": "415-585-4360",
+        "website": "",
+        "neighborhood": "Excelsior",
+        "notable": "Landmark"
+      }
+    ],
+    "hotels": [],
+    "shops": [
+      {
+        "name": "JOY Gallery & JOY Shop",
+        "shopGroup": "Art Supplies & Hobby",
+        "type": "Community art gallery and vintage shop",
+        "description": "Bootstrap art gallery and experimental event space in Bayview-Hunters Point hosting rotating shows, film nights, and a Friday–Saturday vintage clothing pop-up.",
+        "address": "4921 3rd St, San Francisco, CA 94124",
+        "phone": "415-894-9821",
+        "website": "https://www.joygallerysf.com",
+        "neighborhood": "Bayview–Hunters Point",
+        "notable": ""
+      },
+      {
+        "name": "Mi Rancho Supermarket",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Full-service Mexican grocery",
+        "description": "Family-owned Mexican grocery chain's first San Francisco location, open daily 7 a.m.–8 p.m. with fresh produce, a butcher counter, Mexican bakery, and a hot food station.",
+        "address": "5900 3rd St, San Francisco, CA 94124",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Bayview–Hunters Point",
+        "notable": ""
+      },
+      {
+        "name": "Gratta Wines Italian Market",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Italian specialty market and bottle shop",
+        "description": "The retail arm of Gratta Wines carrying house-produced Dry Creek wines alongside Italian pantry staples, cheeses, and artisan products.",
+        "address": "5299 3rd St, San Francisco, CA 94124",
+        "phone": "415-872-9791",
+        "website": "https://www.grattawines.com",
+        "neighborhood": "Bayview–Hunters Point",
+        "notable": ""
+      },
+      {
+        "name": "Oxbridge Market",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Neighborhood deli and market",
+        "description": "Excelsior corner market highly rated by locals for its generously filled house sandwiches and well-stocked deli case.",
+        "address": "",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Excelsior",
+        "notable": ""
+      },
+      {
+        "name": "Tala Wine Co.",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Natural wine retail shop",
+        "description": "Boutique wine shop carrying 275+ natural, organic, and biodynamic wines from small European producers, with an online shop and regular in-store tasting events.",
+        "address": "4625 Mission St, San Francisco, CA 94112",
+        "phone": "415-740-8494",
+        "website": "https://www.tala.wine",
+        "neighborhood": "Excelsior",
+        "notable": ""
+      }
+    ],
+    "artEntertainment": [
+      {
+        "name": "Hunters Point Shipyard Artists",
+        "venueGroup": "Art Galleries",
+        "type": "Working artists' studio community",
+        "description": "The largest artists' community in the United States — over 130 working studios in a historic WWII naval shipyard, with Fall Open Studios Oct. 17–18, 2026 (free) and the CRANE light-art installation running Oct. 10–25.",
+        "address": "451 Galvez Ave, San Francisco, CA 94124",
+        "phone": "",
+        "website": "https://www.shipyardartists.com",
+        "neighborhood": "Bayview–Hunters Point",
+        "notable": "Landmark"
+      },
+      {
+        "name": "The Midway",
+        "venueGroup": "Music Venues",
+        "type": "Multi-room arts and music venue",
+        "description": "Sprawling 40,000-sq-ft Bayview venue hosting EDM concerts, queer parties, and live events, with upcoming shows including Chief Keef (Oct. 23) and Valentino Khan (Nov. 13).",
+        "address": "900 Marin St, San Francisco, CA 94124",
+        "phone": "415-301-4355",
+        "website": "https://www.themidwaysf.com",
+        "neighborhood": "Bayview–Hunters Point",
+        "notable": ""
+      },
+      {
+        "name": "JOY Gallery",
+        "venueGroup": "Art Galleries",
+        "type": "Experimental art and event space",
+        "description": "Community-rooted Bayview gallery presenting rotating art shows, film screenings, and Sunday garden events, open Saturdays.",
+        "address": "4921 3rd St, San Francisco, CA 94124",
+        "phone": "415-894-9821",
+        "website": "https://www.joygallerysf.com",
+        "neighborhood": "Bayview–Hunters Point",
+        "notable": ""
+      }
+    ],
+    "gymsRecreation": [
+      {
+        "name": "Bayview Hunters Point YMCA",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service community YMCA",
+        "description": "Bayview's main community fitness hub with a gymnasium, fitness room, basketball court, aquatics, and youth after-school services, open Mon–Fri 7 a.m.–7 p.m. and Sat until 3 p.m.",
+        "address": "1601 Lane St, San Francisco, CA 94124",
+        "phone": "415-822-7728",
+        "website": "https://www.ymcasf.org/location/bayview-hunters-point-ymca/",
+        "neighborhood": "Bayview–Hunters Point",
+        "notable": ""
+      },
+      {
+        "name": "Martin Luther King Jr. Pool",
+        "venueGroup": "Pools & Aquatics",
+        "type": "SF Rec & Park indoor swimming pool",
+        "description": "City-run indoor 25-yard × 25-meter pool in Bayview offering lap swim, senior swim, and family swim programs Tue–Sat, with a separate wading pool for young children.",
+        "address": "5701 3rd St, San Francisco, CA 94124",
+        "phone": "415-822-2807",
+        "website": "https://www.sfrecpark.org",
+        "neighborhood": "Bayview–Hunters Point",
+        "notable": ""
+      },
+      {
+        "name": "EXCELSIOR Martial Arts Academy",
+        "venueGroup": "Martial Arts",
+        "type": "Brazilian jiu-jitsu and martial arts gym",
+        "description": "Family-run Excelsior gym led by IBJJF Black Belt World Champions offering Brazilian jiu-jitsu, Filipino martial arts, wrestling, and personal training for all ages and skill levels.",
+        "address": "1178 Geneva Ave, San Francisco, CA 94112",
+        "phone": "415-692-1245",
+        "website": "https://www.excelsiorjj.com",
+        "neighborhood": "Excelsior",
+        "notable": ""
+      },
+      {
+        "name": "Korean Martial Arts Center (KMAC)",
+        "venueGroup": "Martial Arts",
+        "type": "Traditional Korean martial arts school",
+        "description": "Ingleside dojo established in 1984 and certified by Kukkiwon, offering Taekwondo, Hapkido, Judo, Tai Chi, and Filipino stick fighting for children and adults.",
+        "address": "1414 Ocean Ave, San Francisco, CA 94112",
+        "phone": "415-333-1050",
+        "website": "https://www.kmaclife.com",
+        "neighborhood": "Ingleside",
+        "notable": "Landmark"
+      },
+      {
+        "name": "McLaren Park",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "City park with trails and recreation facilities",
+        "description": "San Francisco's second-largest park at 317 acres, spanning Visitacion Valley, Excelsior, and Crocker Amazon with hiking trails, tennis courts, a disc golf course, and the Jerry Garcia Amphitheater.",
+        "address": "John F. Shelley Dr, San Francisco, CA 94134",
+        "phone": "415-831-2700",
+        "website": "https://www.sfrecpark.org",
+        "neighborhood": "Visitacion Valley",
+        "notable": ""
+      }
+    ]
+  },
+  "weather": {
+    "issuedOn": "2026-12-18",
+    "source": "National Weather Service",
+    "days": [
+      {
+        "date": "2026-12-12",
+        "high": 57,
+        "low": 42,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-13",
+        "high": 57,
+        "low": 42,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-14",
+        "high": 61,
+        "low": 46,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-15",
+        "high": 60,
+        "low": 45,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-16",
+        "high": 58,
+        "low": 47,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 12
+      },
+      {
+        "date": "2026-12-17",
+        "high": 59,
+        "low": 46,
+        "summary": "Slight Chance Light Rain then Mostly Sunny",
+        "condition": "rain",
+        "precip": 15
+      },
+      {
+        "date": "2026-12-18",
+        "high": 60,
+        "low": null,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 2
+      }
+    ]
+  }
+}
