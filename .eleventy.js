@@ -36,6 +36,11 @@ module.exports = function (eleventyConfig) {
   // one consistent visual weight.
   const { weatherSvg } = require("./lib/weather-icons");
   const { bookingUrl } = require("./lib/booking-url");
+  // Event weekdays recomputed from the date at render time too, so issues
+  // published before the pipeline did it (December 2026) are right on the
+  // site as well. See lib/event-dates.js.
+  const { fixWeekdays } = require("./lib/event-dates");
+  eleventyConfig.addFilter("fixWeekdays", (text, ref) => fixWeekdays(text, ref).text);
   eleventyConfig.addFilter("bookingUrl", (u) => bookingUrl(u));
   eleventyConfig.addShortcode("weatherIcon", (cond) => weatherSvg(cond));
   // One-colour line icons (December 2026): event kinds, directory sections

@@ -40,6 +40,7 @@ const path = require("path");
 const https = require("https");
 const { editionPath } = require("../lib/edition-path");
 const { sortEvents } = require("../lib/event-order");
+const { fixEventWeekdays, fixWeekdays } = require("../lib/event-dates");
 const { fetchBlotter } = require("./blotter.js");
 const { fetchForecast } = require("./weather.js");
 
@@ -1143,6 +1144,12 @@ async function generateCluster(clusterConfig) {
   briefCheck.undated.forEach((h) =>
     console.warn(`  ⚠ Brief never says when it happened: "${String(h).slice(0, 60)}"`));
 
+  // Weekday names are arithmetic, not research: recompute them from the date
+  // rather than trust the model's (about one in thirteen was wrong; see
+  // lib/event-dates.js). Before the issue is saved, so the page and the
+  // newsletter both get the corrected text.
+  fixEventWeekdays(issue).forEach((c) => console.log(`  📅 Weekday corrected — ${c}`));
+
   // ── 4. Validate ─────────────────────────────────────────────────────────
   const errors = validateIssue(issue);
   if (errors.length > 0) {
@@ -1325,7 +1332,7 @@ function buildEmailHtml(issue, cluster) {
       ` · <a href="${esc(href)}" style="${ul}">Verify${ev.sourceName ? " · " + esc(ev.sourceName) : ""}</a>`;
     return `
     <tr><td style="padding:12px 0;border-bottom:1px solid #d8d2c8;">
-      ${ev.date ? `<p style="margin:0 0 2px 0;font-family:Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:${accent};">${esc(ev.date)}</p>` : ""}
+      ${ev.date ? `<p style="margin:0 0 2px 0;font-family:Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:${accent};">${esc(fixWeekdays(ev.date, ev.startDate || issue.weekOf).text)}</p>` : ""}
       <p style="margin:0 0 3px 0;font-family:Georgia,serif;font-size:14px;font-weight:700;color:#1a2744;">${esc(ev.title)}</p>
       <p style="margin:0;font-family:Arial,sans-serif;font-size:12px;color:#6b6560;">📍 ${esc(ev.location)}${ev.time ? " · " + esc(ev.time) : ""}${verify}</p>
     </td></tr>

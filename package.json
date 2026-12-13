@@ -5,7 +5,7 @@
   "scripts": {
     "build": "eleventy",
     "start": "eleventy --serve",
-    "build:prod": "NODE_ENV=production eleventy && npm run verify && npm run test:dispatch && npm run test:watchdog && npm run test:citations && npm run test:email-links && npm run test:directory-diff && npm run test:booking-links",
+    "build:prod": "NODE_ENV=production eleventy && npm run verify && npm run test:dispatch && npm run test:watchdog && npm run test:citations && npm run test:email-links && npm run test:directory-diff && npm run test:booking-links && npm run test:event-dates",
     "verify": "node scripts/verify-build.js",
     "generate": "node pipeline/generate-issue.js",
     "generate:cluster": "node pipeline/generate-issue.js --cluster",
@@ -14,6 +14,7 @@
     "test:citations": "node scripts/test-citations.js",
     "test:email-links": "node scripts/test-email-links.js",
     "test:directory-diff": "node scripts/test-directory-diff.js",
+    "test:event-dates": "node scripts/test-event-dates.js",
     "test:booking-links": "node scripts/test-booking-links.js"
   },
   "dependencies": {
