@@ -367,7 +367,7 @@ layout: base.njk
             {% if ev.ongoing or ev.date == "Ongoing" %}
               <span class="event-card__badge">Ongoing</span>
             {% elif ev.date %}
-              <p class="event-card__date">{{ ev.date }}{% if ev.recurring %} &nbsp;·&nbsp; {{ ev.recurring }}{% endif %}</p>
+              <p class="event-card__date">{{ ev.date | fixWeekdays(ev.startDate or issue.weekOf) }}{% if ev.recurring %} &nbsp;·&nbsp; {{ ev.recurring }}{% endif %}</p>
             {% endif %}
             {# The kind of event at a glance, between the date and the name
                (December 2026). Chosen from the title by lib/line-icons.js. #}
