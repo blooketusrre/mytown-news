@@ -1,0 +1,724 @@
+{
+  "clusterSlug": "haight-cole-valley",
+  "clusterName": "Haight & Cole Valley",
+  "weekOf": "2026-12-25",
+  "topStories": [
+    {
+      "headline": "SFPD Releases Bodycam Footage and Holds Community Town Hall on Central Avenue Killings",
+      "dek": "New video and a virtual town hall this week gave the public its clearest look yet at the December 11 attack that left two Haight-Ashbury residents dead.",
+      "body": "San Francisco police released officer body camera footage and 911 audio on Monday, December 22, as part of a virtual community town hall focused on the deadly attack at 142 Central Avenue on December 11. The footage showed officers responding to a call of an assault in progress and, after seeing flames shooting from the apartment, forcing entry to rescue hostages.\n\nThe victims were named in the released materials as Eugene Wong, 71, the apartment's owner, who was struck with a hammer, and Suzanne Brown, 73, who was both beaten and stabbed with a kitchen knife. Wong died on the night of the attack; Brown died at the hospital the following day. A third person in the apartment survived after suffering smoke inhalation.\n\nThe suspect, Ronald Joseph Lafaye, 64, was shot by officers during the rescue and was subsequently booked on two counts of murder, one count of attempted murder, and one count of arson of an inhabited structure. District Attorney Brooke Jenkins had announced those charges at a press conference on December 16, also disclosing that investigators had recovered a written manifesto at the scene whose contents have not been made public.\n\nLafaye was identified as a Navy veteran who previously served federal prison time for making violent threats against Veterans Affairs employees and congressional staffers. He was on federal probation at the time of the killings and had appeared before a federal judge in Oakland as recently as December 3 — eight days before the attack. Police have not publicly disclosed a motive.",
+      "sourceUrl": "https://sfist.com/2026/12/22/sfpd-releases-bodycam-video-of-haight-hostage-situation-officer-involved-shooting/",
+      "sourceName": "SFist",
+      "tags": [
+        "public-safety",
+        "SFPD",
+        "Haight-Ashbury"
+      ]
+    },
+    {
+      "headline": "Golden Gate Park Parking Fees Launch January 1 — What Drivers Need to Know Before They Park",
+      "dek": "Free street parking in Golden Gate Park ends on New Year's Day after 156 years; meters will run at $1 an hour on weekday mornings, with Sundays staying free.",
+      "body": "Beginning January 1, 2027, drivers who park on Golden Gate Park's public streets and surface lots will pay $1 per hour from 9 a.m. to 3 p.m., Monday through Saturday. Parking remains free after 3 p.m. on weekdays and all day on Sundays. Vehicles displaying a valid disabled parking placard or license plate are exempt from fees in general paid spaces.\n\nIt is the first time in the park's 156-year history that street parking has carried a charge. The Recreation and Park Commission approved paid parking in February 2025 and the Board of Supervisors authorized the program that July, with the Recreation and Parks Department projecting roughly $10 million in annual revenue to help close a $15 million budget shortfall. Mayor Daniel Lurie directed the department to scale back an earlier, more aggressive proposal — which had called for rates up to $4 per hour enforced until 10 p.m. — after an online petition gathered more than 3,500 signatures and community groups pushed back.\n\nDrivers can pay via the ParkMobile or HotSpot apps, or at paystations installed throughout the park. The first three months of the program are designated as an adjustment period, during which Rec and Park will monitor parking patterns and make operational adjustments as needed. The Music Concourse Garage, which already charges for parking, operates under separate rates and is not affected by the new street policy.",
+      "sourceUrl": "https://recpark.sf.gov/1920/Parking-in-Golden-Gate-Park",
+      "sourceName": "SF Recreation and Parks Department",
+      "tags": [
+        "Golden Gate Park",
+        "parking",
+        "transportation",
+        "city-budget"
+      ]
+    },
+    {
+      "headline": "Stolen Assault Weapons Seized at Ashbury Street Residence; Preliminary Hearing Set for January",
+      "dek": "A December 1 search warrant turned up three stolen assault rifles, two handguns, and hundreds of rounds linked to a Humboldt County burglary — and two men now face felony charges.",
+      "body": "San Francisco police executed a search warrant on December 1 at a residence on the 400 block of Ashbury Street in Haight-Ashbury, seizing three stolen AR-15-style assault weapons, two handguns, five large-capacity magazines, and 556 unfired cartridges. Two men were arrested and face multiple felony firearm charges; a preliminary hearing is scheduled for January 20, 2027.\n\nThe operation followed a tip connecting the weapons to a burglary of seven firearms in Humboldt County the previous week. Neighbors who spoke with NBC Bay Area noted it was at least the third time in recent years that a large police presence had appeared at the same address. Officers were photographed carrying the seized rifles out of the building one by one after the search concluded. District 5 Supervisor Bilal Mahmood had not responded to press requests for comment as of initial reports. The charges remain allegations until a court rules.",
+      "sourceUrl": "https://sfist.com/2026/12/01/three-arrested-in-sfs-haight-ashbury-for-alleged-gun-theft-in-humboldt/",
+      "sourceName": "SFist",
+      "tags": [
+        "public-safety",
+        "SFPD",
+        "Haight-Ashbury",
+        "crime"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Free Christmas Admission Day at SF Botanical Garden",
+      "startDate": "2026-12-25",
+      "date": "Friday, December 25",
+      "time": "Various times",
+      "location": "San Francisco Botanical Garden, Golden Gate Park, 1199 9th Ave",
+      "description": "The San Francisco Botanical Garden offers free daytime admission on Christmas Day. Note that the separate, ticketed Lightscape evening show is not included in this free admission.",
+      "sourceUrl": "https://projectsf.com/events/lightscape/",
+      "sourceName": "Project SF"
+    },
+    {
+      "title": "Lightscape at the San Francisco Botanical Garden",
+      "startDate": "2026-12-25",
+      "date": "Through January 3, 2027",
+      "time": "5:00 PM – 9:00 PM (timed entry every 15 min, last entry 8:30 PM)",
+      "location": "San Francisco Botanical Garden, Golden Gate Park, 1199 9th Ave",
+      "description": "An after-dark walking trail through the Botanical Garden featuring roughly one million lights, large-scale installations, and synchronized music along a one-mile path. Adult tickets start at $32; ages 5–17 are $20; ages 4 and under are free with a ticket.",
+      "sourceUrl": "https://www.510families.com/golden-gate-park-lights/",
+      "sourceName": "510 Families / Gardens of Golden Gate Park"
+    },
+    {
+      "title": "Photosynthesis: Free Nightly Light Show at the Conservatory of Flowers",
+      "startDate": "2026-12-25",
+      "date": "Through January 30, 2027",
+      "time": "Nightly, beginning 30 minutes after sunset",
+      "location": "Conservatory of Flowers, Golden Gate Park",
+      "description": "The exterior of the Conservatory of Flowers is illuminated every night in a free display called Photosynthesis, running through January 30, 2027. No tickets required; visible from the park path.",
+      "sourceUrl": "https://visitgoldengatepark.com/things-to-do/winter-lights/",
+      "sourceName": "Visit Golden Gate Park"
+    },
+    {
+      "title": "Lindy in the Park — Free Weekly Swing Dance",
+      "startDate": "2026-12-27",
+      "date": "Sunday, December 27",
+      "time": "11:00 AM – 2:00 PM",
+      "location": "JFK Drive & Music Concourse Dr, Golden Gate Park",
+      "description": "A free weekly swing dance gathering on the closed JFK Drive near the de Young Museum. All levels and styles welcome; held rain or shine on sunny Sundays.",
+      "sourceUrl": "https://sf.funcheap.com/region/golden-gate-park/",
+      "sourceName": "Funcheap SF"
+    },
+    {
+      "title": "Golden Gate Park Sunday Roller Disco Party",
+      "startDate": "2026-12-27",
+      "date": "Sunday, December 27",
+      "time": "1:00 PM – 5:00 PM",
+      "location": "Skatin' Place, 6th Ave & JFK Drive, Golden Gate Park",
+      "description": "Skaters roll to funk and disco beats at the Skatin' Place on the car-free JFK Drive every Sunday. Free to attend; skate rentals are available on-site.",
+      "sourceUrl": "https://sf.funcheap.com/region/golden-gate-park/",
+      "sourceName": "Funcheap SF"
+    },
+    {
+      "title": "Japanese Tea Garden Free Admission Hour",
+      "startDate": "2026-12-28",
+      "date": "Monday, December 28",
+      "time": "9:00 AM – 10:00 AM",
+      "location": "Japanese Tea Garden, 75 Hagiwara Tea Garden Dr, Golden Gate Park",
+      "description": "The oldest operating public Japanese garden in North America offers one free admission hour on select mornings. Paid admission resumes at 10 a.m.",
+      "sourceUrl": "https://sf.funcheap.com/region/golden-gate-park/",
+      "sourceName": "Funcheap SF"
+    }
+  ],
+  "moreNews": [
+    {
+      "headline": "400 Divisadero Construction Under Way as Greystar Breaks Ground on 203-Unit Building",
+      "body": "Construction began on October 19 at 400 Divisadero Street — the long-vacant former Touchless Car Wash site at Divisadero and Oak — after Greystar Real Estate Partners took over as development sponsor from 4Terra Investments, which had completed the design and permitting phases. The eight-story, 203-unit building will include ground-floor retail and a 24-car garage; 20 of the units are designated as permanently affordable. The project was first proposed in 2015 and cleared its final site permit in 2026 with help from a state permit-extension law. The Haight Ashbury Neighborhood Council has raised objections to Greystar's involvement, citing the company's record of tenant-related legal actions in other markets, while District 5 Supervisor Bilal Mahmood and pro-housing advocates have backed the project as long-overdue housing for the neighborhood.",
+      "sourceUrl": "https://hanc-sf.org/24-home/1003-predatory-corporate-landlord-greystar-real-estate-partners-this-way-comes",
+      "sourceName": "Haight Ashbury Neighborhood Council",
+      "tags": [
+        "housing",
+        "development",
+        "Divisadero"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "SFPD Releases Bodycam Video of Haight Hostage Situation, Officer-Involved Shooting",
+      "url": "https://sfist.com/2026/12/22/sfpd-releases-bodycam-video-of-haight-hostage-situation-officer-involved-shooting/",
+      "publication": "SFist"
+    },
+    {
+      "title": "Haight Murder Suspect Identified as Veteran on Probation for Violent Threats",
+      "url": "https://sfist.com/2026/12/15/haight-murder-suspect-identified-as-veteran-on-probation-for-violent-threats/",
+      "publication": "SFist"
+    },
+    {
+      "title": "SFPD Recovers Manifesto, DA Announces Murder Charges in Haight-Ashbury Killings",
+      "url": "https://sfist.com/2026/12/16/sfpd-recover-manifesto-da-announces-murder-charges-in-haight-ashbury-killings/",
+      "publication": "SFist"
+    },
+    {
+      "title": "Parking in Golden Gate Park",
+      "url": "https://recpark.sf.gov/1920/Parking-in-Golden-Gate-Park",
+      "publication": "SF Recreation and Parks Department"
+    },
+    {
+      "title": "Parking Fees at Golden Gate Park Cut to $1 an Hour Following Public Outcry",
+      "url": "https://sfist.com/2026/11/20/parking-fees-at-golden-gate-park-cut-to-1-an-hour-following-public-outcry/",
+      "publication": "SFist"
+    },
+    {
+      "title": "Three Arrested In SF's Haight-Ashbury For Alleged Gun Theft In Humboldt",
+      "url": "https://sfist.com/2026/12/01/three-arrested-in-sfs-haight-ashbury-for-alleged-gun-theft-in-humboldt/",
+      "publication": "SFist"
+    },
+    {
+      "title": "Lightscape SF 2026: Through Jan. 3, Adults From $32",
+      "url": "https://projectsf.com/events/lightscape/",
+      "publication": "Project SF"
+    },
+    {
+      "title": "On Sale Now: Golden Gate Park Lights Up with Lightscape",
+      "url": "https://www.510families.com/golden-gate-park-lights/",
+      "publication": "510 Families"
+    },
+    {
+      "title": "Golden Gate Park Winter Lights: Lightscape and Free Conservatory Show",
+      "url": "https://visitgoldengatepark.com/things-to-do/winter-lights/",
+      "publication": "Visit Golden Gate Park"
+    },
+    {
+      "title": "Golden Gate Park Events — Funcheap SF",
+      "url": "https://sf.funcheap.com/region/golden-gate-park/",
+      "publication": "Funcheap SF"
+    },
+    {
+      "title": "Predatory Corporate Landlord Greystar Real Estate Partners This Way Comes",
+      "url": "https://hanc-sf.org/24-home/1003-predatory-corporate-landlord-greystar-real-estate-partners-this-way-comes",
+      "publication": "Haight Ashbury Neighborhood Council"
+    }
+  ],
+  "directory": {
+    "restaurants": [
+      {
+        "name": "Cha Cha Cha",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Caribbean tapas bar",
+        "description": "Haight Street institution since 1984 serving Caribbean tapas, paella, jerk chicken, and pitchers of house sangria in a lively, colorful dining room.",
+        "address": "1801 Haight St",
+        "phone": "415-386-7670",
+        "website": "https://www.chachachasf.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/r/cha-cha-cha-haight-reservations-san-francisco?restref=1094311&ot_source=Restaurant+website"
+      },
+      {
+        "name": "Parada 22",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Puerto Rican restaurant",
+        "description": "Veteran-owned neighborhood spot serving home-cooked Puerto Rican comfort food — mofongo, pernil asado, tostones, and rice and beans — daily from 10am.",
+        "address": "1805 Haight St",
+        "phone": "415-750-1111",
+        "website": "https://www.parada22.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": ""
+      },
+      {
+        "name": "Magnolia Brewing – Haight",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Brewpub",
+        "description": "Haight Street's landmark craft brewery and gastropub, reopened in late 2024 under new local ownership with a refreshed taproom, house-brewed beers, and elevated pub food.",
+        "address": "1398 Haight St",
+        "phone": "415-864-7468",
+        "website": "https://magnoliabrewing.com/haight",
+        "neighborhood": "Haight-Ashbury",
+        "notable": "Landmark"
+      },
+      {
+        "name": "The Alembic",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Craft cocktail bar and restaurant",
+        "description": "Inventive American cocktail bar and restaurant on Haight Street with 100-plus bourbons and scotches, farm-driven small plates, and a cozy, dimly lit interior.",
+        "address": "1725 Haight St",
+        "phone": "415-666-0822",
+        "website": "https://www.alembicbar.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": ""
+      },
+      {
+        "name": "Pork Store Cafe",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "American breakfast and brunch café",
+        "description": "Much-loved Haight Street diner serving enormous portions of scratch-made breakfast and brunch at affordable prices since 1989.",
+        "address": "1451 Haight St",
+        "phone": "415-864-6981",
+        "website": "https://www.porkstorecafe.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Escape From New York Pizza",
+        "cuisineGroup": "Pizza & Sandwiches",
+        "type": "New York-style pizza by the slice",
+        "description": "San Francisco Legacy Business since 1986, slinging hot New York-style slices with creative toppings late into the night on Haight Street.",
+        "address": "1737 Haight St",
+        "phone": "415-668-5577",
+        "website": "https://www.escapefromnewyorkpizza.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Zam Zam",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Classic cocktail bar",
+        "description": "One of the Haight's most storied dive bars, with Persian-themed décor, a circular bar, and perfectly made martinis in a setting unchanged for decades.",
+        "address": "1633 Haight St",
+        "phone": "415-861-2545",
+        "website": "https://zamzamsf.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Zazie",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "French bistro",
+        "description": "Beloved Cole Valley French bistro open since 1992, famous for its weekend brunch with Provençal-inspired eggs, crêpes, and a sunny back patio.",
+        "address": "941 Cole St",
+        "phone": "415-564-5332",
+        "website": "https://www.zaziesf.com",
+        "neighborhood": "Cole Valley",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Beit Rima",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Palestinian-Jordanian restaurant",
+        "description": "Award-winning Cole Valley spot serving Arabic comfort food — hand-kneaded bread, crispy falafel, chicken skewers, and za'atar-dusted pita — with a devoted neighborhood following.",
+        "address": "86 Carl St",
+        "phone": "415-566-1274",
+        "website": "https://www.beitrimasf.com",
+        "neighborhood": "Cole Valley",
+        "notable": ""
+      },
+      {
+        "name": "Cole Valley Tavern",
+        "cuisineGroup": "Seafood & American",
+        "type": "American bar and restaurant",
+        "description": "Neighborhood go-to American bar with a warm dining room, rotating food specials, and an ice cream window that draws lines on warm evenings.",
+        "address": "780 Cole St",
+        "phone": "415-742-5813",
+        "website": "https://www.colevalleytavern.com",
+        "neighborhood": "Cole Valley",
+        "notable": "",
+        "reservations": "https://www.opentable.com/r/cole-valley-tavern-reservations-san-francisco?restref=1377625"
+      },
+      {
+        "name": "InoVino",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Italian wine bar",
+        "description": "Intimate Cole Valley wine bar with an excellent selection of Italian bottles, solid pastas, and charcuterie-and-cheese boards in a cozy setting.",
+        "address": "108B Carl St",
+        "phone": "415-681-3770",
+        "website": "https://www.inovinosanfrancisco.com",
+        "neighborhood": "Cole Valley",
+        "notable": ""
+      },
+      {
+        "name": "Crepes On Cole",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "Crêperie and casual diner",
+        "description": "Casual Cole Valley standby open late most nights, offering sweet and savory crêpes, burgers, and beer in a relaxed neighbourhood setting.",
+        "address": "100 Carl St",
+        "phone": "415-664-1800",
+        "website": "https://www.crepesoncole.com",
+        "neighborhood": "Cole Valley",
+        "notable": ""
+      },
+      {
+        "name": "Toronado",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Craft beer bar",
+        "description": "Lower Haight craft-beer pilgrimage site with 50 taps of rare and sought-after brews, sticker-plastered walls, and a cash-only, no-nonsense vibe — now under new local ownership as of June 2026.",
+        "address": "547 Haight St",
+        "phone": "415-863-2276",
+        "website": "https://toronado.com",
+        "neighborhood": "Lower Haight",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Bar Jabroni",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Natural wine bar",
+        "description": "Lively Lower Haight wine bar pouring chilled reds and orange wines alongside small plates like beef tartare with Szechuan peppercorns and house-made focaccia.",
+        "address": "585 Haight St",
+        "phone": "415-400-5760",
+        "website": "https://www.barjabroni.com",
+        "neighborhood": "Lower Haight",
+        "notable": ""
+      },
+      {
+        "name": "Nopalito",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Modern Mexican restaurant",
+        "description": "Organic, from-scratch Mexican cooking from the Nopa team, plating blue-corn tacos, carnitas, and mole made with local and sustainable ingredients.",
+        "address": "306 Broderick St",
+        "phone": "415-437-0303",
+        "website": "https://www.nopalitosf.com",
+        "neighborhood": "Lower Haight",
+        "notable": ""
+      },
+      {
+        "name": "Noc Noc",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Dive bar",
+        "description": "Lower Haight bar with trippy, Tim Burton-esque décor that is a neighbourhood fixture — only in San Francisco.",
+        "address": "557 Haight St",
+        "phone": "415-861-5811",
+        "website": "https://nocnocsf.com",
+        "neighborhood": "Lower Haight",
+        "notable": ""
+      },
+      {
+        "name": "Danny Coyle's",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Irish pub",
+        "description": "Friendly Lower Haight Irish bar open until 2am, with a great tap selection, sports on TV, and a loyal neighbourhood crowd.",
+        "address": "668 Haight St",
+        "phone": "415-558-8908",
+        "website": "https://www.dannycoyles.com",
+        "neighborhood": "Lower Haight",
+        "notable": ""
+      },
+      {
+        "name": "Woods Lowside",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Beer and wine bar",
+        "description": "Casual Lower Haight bar with crisp, dry house beers, natural wines, Detroit-style pizza from Joyride Pizza on site, and a heated back patio.",
+        "address": "701 Haight St",
+        "phone": "415-400-8182",
+        "website": "https://www.woodsbeer.com",
+        "neighborhood": "Lower Haight",
+        "notable": ""
+      },
+      {
+        "name": "Bambino's Ristorante",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian restaurant",
+        "description": "Charming old-school Italian restaurant in Cole Valley with hearty classic pastas and a warm, neighbourhood trattoria feel.",
+        "address": "1905 Cole St",
+        "phone": "415-731-9867",
+        "website": "https://www.bambinoristorante.com",
+        "neighborhood": "Cole Valley",
+        "notable": ""
+      },
+      {
+        "name": "Double Black",
+        "cuisineGroup": "Coffee & Cafés",
+        "type": "Coffee shop",
+        "description": "New Cole Valley coffee shop inside the Yardsale outdoor apparel store, drawing queues for iced hojicha lattes with black-sesame cold foam.",
+        "address": "879 Cole St",
+        "phone": "",
+        "website": "https://www.yardsalesf.com",
+        "neighborhood": "Cole Valley",
+        "notable": "New"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Stanyan Park Hotel",
+        "type": "Historic boutique hotel",
+        "description": "Listed on the National Register of Historic Places, this 1904 Beaux Arts Victorian hotel sits across from Golden Gate Park and includes a daily continental breakfast and weekday wine-and-cheese reception.",
+        "address": "750 Stanyan St",
+        "phone": "415-751-1000",
+        "website": "https://www.stanyanpark.com",
+        "neighborhood": "Cole Valley / Haight-Ashbury",
+        "notable": "Landmark"
+      },
+      {
+        "name": "The Metro Hotel",
+        "type": "Boutique hotel",
+        "description": "Family-owned 23-room boutique hotel on Divisadero with original artwork throughout, a private garden, and a welcoming eco-conscious ethos steps from Haight-Ashbury.",
+        "address": "319 Divisadero St",
+        "phone": "415-861-5364",
+        "website": "https://www.metrohotelsf.com",
+        "neighborhood": "Lower Haight",
+        "notable": ""
+      }
+    ],
+    "shops": [
+      {
+        "name": "Booksmith",
+        "shopGroup": "Books & Literature",
+        "type": "Independent bookstore",
+        "description": "Haight Street's landmark independent bookstore since 1976, offering a wide selection of new titles and hosting more than 200 author events per year.",
+        "address": "1727 Haight St",
+        "phone": "415-863-8688",
+        "website": "https://www.booksmith.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Amoeba Music",
+        "shopGroup": "Art Supplies & Hobby",
+        "type": "Independent record store",
+        "description": "Enormous independent music store claiming the world's largest selection of new and used vinyl, CDs, DVDs, and posters — a pilgrimage site for music fans since 1990.",
+        "address": "1855 Haight St",
+        "phone": "415-831-1200",
+        "website": "https://www.amoeba.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Love on Haight",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Tie-dye and artisan clothing boutique",
+        "description": "SF Legacy Business since 1989 selling vibrant tie-dye clothing and accessories by more than 175 local and international artists, keeping the Haight's countercultural spirit alive.",
+        "address": "1400 Haight St",
+        "phone": "415-431-3877",
+        "website": "https://www.loveonhaightsf.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Wasteland",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Curated vintage and designer resale",
+        "description": "Glamorous Haight Street vintage and resale boutique with a carefully curated mix of high-end secondhand fashion and designer pieces — buy, sell, or trade.",
+        "address": "1660 Haight St",
+        "phone": "415-863-3150",
+        "website": "https://www.shopwasteland.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": ""
+      },
+      {
+        "name": "Piedmont Boutique",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Costume and festival wear boutique",
+        "description": "An unofficial Haight landmark identifiable by the giant fishnet-stocking legs hanging from the second-floor window, selling costumes, festival wear, and dramatic accessories.",
+        "address": "1452 Haight St",
+        "phone": "415-864-8075",
+        "website": "https://www.piedmontboutique.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Relic Vintage",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Curated vintage clothing shop",
+        "description": "Go-to Haight Street vintage shop since 2012, housing carefully selected garments from the 1920s through the 1980s and a strong collection of statement accessories.",
+        "address": "1535 Haight St",
+        "phone": "415-255-7460",
+        "website": "https://www.relicvintage.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": ""
+      },
+      {
+        "name": "Say Cheese",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Specialty cheese and deli shop",
+        "description": "Cole Valley institution since 1976 offering an extensive world cheese selection alongside charcuterie, wines, olives, artisanal snacks, and loaded deli sandwiches.",
+        "address": "856 Cole St",
+        "phone": "415-665-5020",
+        "website": "https://www.saycheesesf.com",
+        "neighborhood": "Cole Valley",
+        "notable": "Landmark"
+      },
+      {
+        "name": "San Francisco Mercantile",
+        "shopGroup": "Home & Gifts",
+        "type": "SF gifts and keepsakes shop",
+        "description": "Haight Street retail shop partnered with San Francisco Heritage, selling locally made gifts, detailed neighborhood maps, art, and keepsakes by Bay Area artists.",
+        "address": "1698 Haight St",
+        "phone": "415-374-7244",
+        "website": "https://www.shopsfmercantile.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": ""
+      },
+      {
+        "name": "Woot Bear",
+        "shopGroup": "Art Supplies & Hobby",
+        "type": "Designer toy store and art gallery",
+        "description": "Haight Street collectible toy boutique and gallery hosting monthly art shows alongside a floor-to-ceiling selection of designer figures from Tokidoki, Pop Mart, Kidrobot, and more.",
+        "address": "1512 Haight St",
+        "phone": "415-487-9000",
+        "website": "https://www.wootbear.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": ""
+      },
+      {
+        "name": "Pipe Dreams",
+        "shopGroup": "Other",
+        "type": "Smoke shop and counterculture boutique",
+        "description": "SF Legacy Business at 1376 Haight Street and a touchstone of the neighbourhood's countercultural roots since the 1960s.",
+        "address": "1376 Haight St",
+        "phone": "415-431-3553",
+        "website": "https://www.pipedreamssf.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Cole Hardware",
+        "shopGroup": "Hardware & Services",
+        "type": "Independent hardware and home goods store",
+        "description": "Beloved Cole Valley institution and local alternative to big-box hardware stores, stocking household essentials, plants, and an eclectic range of gifts.",
+        "address": "956 Cole St",
+        "phone": "415-753-2653",
+        "website": "https://www.colehardware.com",
+        "neighborhood": "Cole Valley",
+        "notable": "Landmark"
+      }
+    ],
+    "artEntertainment": [
+      {
+        "name": "The DeLuxe",
+        "venueGroup": "Music Venues",
+        "type": "Jazz and live music bar",
+        "description": "Beloved Haight Street jazz venue reborn in June 2026 after a three-year closure: restored Art Deco interior, rebuilt stage, upgraded sound, craft cocktails, and live music seven nights a week.",
+        "address": "1511 Haight St",
+        "phone": "415-552-6949",
+        "website": "https://www.thedeluxesf.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": "New"
+      },
+      {
+        "name": "Haight Street Art Center",
+        "venueGroup": "Art Galleries",
+        "type": "Non-profit poster art gallery and printmaking studio",
+        "description": "Non-profit gallery and printmaking studio in Lower Haight dedicated to the history and culture of poster art, with free rotating exhibitions open Thursday through Sunday noon–6pm.",
+        "address": "215 Haight St",
+        "phone": "415-900-4106",
+        "website": "https://haightstreetart.org",
+        "neighborhood": "Lower Haight",
+        "notable": ""
+      },
+      {
+        "name": "Woot Bear Gallery",
+        "venueGroup": "Art Galleries",
+        "type": "Designer toy and contemporary art gallery",
+        "description": "Monthly rotating art exhibitions alongside a curated selection of collectible designer toys, featuring artists from around the world in a compact Haight Street space.",
+        "address": "1512 Haight St",
+        "phone": "415-487-9000",
+        "website": "https://www.wootbear.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": ""
+      },
+      {
+        "name": "Amoeba Music (Live Events)",
+        "venueGroup": "Music Venues",
+        "type": "In-store live music and events venue",
+        "description": "The Haight Street record store regularly hosts free in-store performances and release events across genres, making it a casual live-music destination in its own right.",
+        "address": "1855 Haight St",
+        "phone": "415-831-1200",
+        "website": "https://www.amoeba.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Kezar Stadium",
+        "venueGroup": "Museums & Cultural",
+        "type": "Historic outdoor athletics stadium",
+        "description": "Century-old stadium in the southeast corner of Golden Gate Park, the original home of the San Francisco 49ers, now hosting amateur sports leagues, track workouts, high school events, and FC City matches.",
+        "address": "670 Kezar Dr",
+        "phone": "415-831-2700",
+        "website": "https://sfrecpark.org",
+        "neighborhood": "Panhandle / Golden Gate Park",
+        "notable": "Landmark"
+      }
+    ],
+    "gymsRecreation": [
+      {
+        "name": "HAUM Studios – Haight-Ashbury",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Yoga studio",
+        "description": "Award-winning, LGBTQ+-owned yoga studio at Stanyan Street offering Vinyasa, Hatha, Slow Flow, Restorative Yoga, soundbaths, and breathwork classes for all levels, seven days a week.",
+        "address": "780 Stanyan St",
+        "phone": "415-592-8127",
+        "website": "https://www.haumstudios.com",
+        "neighborhood": "Haight-Ashbury",
+        "notable": ""
+      },
+      {
+        "name": "Folk Yoga",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Yoga studio",
+        "description": "Community-centred yoga and fitness studio on Divisadero offering a wide range of class styles including Flow, Restore, and prenatal yoga with highly rated instructors.",
+        "address": "286 Divisadero St",
+        "phone": "415-800-6848",
+        "website": "https://www.folkyoga.com",
+        "neighborhood": "Lower Haight",
+        "notable": ""
+      },
+      {
+        "name": "Kezar Pavilion",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Indoor recreation arena",
+        "description": "1924 indoor arena adjacent to Kezar Stadium managed by SF Recreation and Parks, hosting basketball, volleyball, roller derby, and the Pro-Am Summer Basketball League.",
+        "address": "755 Stanyan St",
+        "phone": "415-753-7033",
+        "website": "https://sfrecpark.org",
+        "neighborhood": "Panhandle / Golden Gate Park",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Golden Gate Park Panhandle",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "Urban park and running corridor",
+        "description": "The slim, tree-lined Panhandle strip extending east from Golden Gate Park is a beloved daily running, cycling, and dog-walking green space anchoring the neighbourhood.",
+        "address": "Fell St & Stanyan St",
+        "phone": "",
+        "website": "https://sfrecpark.org",
+        "neighborhood": "Panhandle",
+        "notable": ""
+      },
+      {
+        "name": "Buena Vista Park",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "Urban hilltop park",
+        "description": "San Francisco's oldest public park, offering wooded trails, sweeping city views, and a popular off-leash dog area on a forested hill above Haight-Ashbury.",
+        "address": "Buena Vista Ave W & Haight St",
+        "phone": "",
+        "website": "https://sfrecpark.org",
+        "neighborhood": "Haight-Ashbury",
+        "notable": ""
+      }
+    ]
+  },
+  "weather": {
+    "issuedOn": "2026-12-25",
+    "source": "National Weather Service",
+    "days": [
+      {
+        "date": "2026-12-25",
+        "high": 58,
+        "low": 48,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 5
+      },
+      {
+        "date": "2026-12-26",
+        "high": 61,
+        "low": 43,
+        "summary": "Rain",
+        "condition": "rain",
+        "precip": 100
+      },
+      {
+        "date": "2026-12-27",
+        "high": 56,
+        "low": 45,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 1
+      },
+      {
+        "date": "2026-12-28",
+        "high": 58,
+        "low": 46,
+        "summary": "Light Rain",
+        "condition": "rain",
+        "precip": 92
+      },
+      {
+        "date": "2026-12-29",
+        "high": 58,
+        "low": 49,
+        "summary": "Rain then Showers And Thunderstorms",
+        "condition": "storm",
+        "precip": 100
+      },
+      {
+        "date": "2026-12-30",
+        "high": 60,
+        "low": 49,
+        "summary": "Light Rain",
+        "condition": "rain",
+        "precip": 97
+      },
+      {
+        "date": "2026-12-31",
+        "high": 59,
+        "low": null,
+        "summary": "Light Rain",
+        "condition": "rain",
+        "precip": 96
+      }
+    ]
+  }
+}

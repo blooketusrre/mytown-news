@@ -1,0 +1,831 @@
+{
+  "clusterSlug": "waxahachie",
+  "clusterName": "Waxahachie",
+  "weekOf": "2026-12-25",
+  "topStories": [
+    {
+      "headline": "Waxahachie Moves to Write the Rules on Drone Delivery Before the Skies Get Busy",
+      "dek": "The city's Planning and Zoning Commission has recommended a zoning text amendment that would formally define and regulate commercial drone delivery hubs and pick-up points — with a City Council vote set for January.",
+      "body": "As drone delivery services push into suburban Texas markets, Waxahachie is trying to get ahead of the technology rather than scramble to catch up. The city's Planning and Zoning Commission took up case ZTA-128-2026 on December 15 and recommended approval of a zoning ordinance text amendment that would, for the first time, define commercial drone delivery hubs and commercial drone delivery pick-up points as distinct land uses subject to city regulation.\n\nUnder the proposed rules, full delivery hubs would require a Special Use Permit and would be limited primarily to industrially zoned land, while pick-up points could be allowed as an accessory use in commercial and industrial zones. The amendment also sets screening requirements — masonry or decorative metal fencing — and a 200-foot buffer from residential property lines. Hours of operation would be restricted beginning at 7 a.m.\n\nThe move comes as the broader drone delivery industry is expanding rapidly. On December 7, Alphabet's Wing and DoorDash announced plans for seven additional metro areas in 2027, even as the federal FAA Part 108 rule governing routine long-range drone flights missed its statutory deadline and remained in White House regulatory review as of that date. With no binding federal land-use framework in place, local zoning is currently cities' primary tool for managing where these facilities can locate.\n\nThe Waxahachie City Council is scheduled to take a final vote on the drone ordinance amendment on January 19, 2027.",
+      "sourceUrl": "https://www.waxahachietx.com/2026/12/18/news/h1-waxahachie-considering-rules-for-drone-delivery-hubs-h1/",
+      "sourceName": "Waxahachie Daily Light",
+      "tags": [
+        "zoning",
+        "drones",
+        "city council",
+        "technology"
+      ]
+    },
+    {
+      "headline": "WISD Board Approves 10 New Special Education Jobs in Broad Staffing Push",
+      "dek": "The Waxahachie ISD Board of Trustees voted at its December 15 meeting to add ten positions in the special education department, part of a flurry of personnel actions taken in one session.",
+      "body": "The Waxahachie ISD Board of Trustees approved the addition of ten new positions in the district's special education department at its regular meeting on Monday, December 15. The Daily Light reported that the expansion carries a cost that was not publicly available at press time due to a paywall, but the board's action reflects ongoing growth pressures on the district's support services.\n\nThe December 15 meeting was one of the busiest personnel sessions in recent memory for the board. In addition to the special education vote, trustees received a presentation on a potential change to the feeder pattern for Marvin Biomedical Academy. The elementary school has been zoned to send its graduates into the Waxahachie Creek High School pathway; district staff are now weighing whether to rezone it into the Waxahachie High School zone instead. No vote was taken on the feeder pattern question at the December 15 meeting.\n\nThe board also ratified two administrative appointments the same evening: Joshua Perry was named director of the district's Public Education Information Management System (PEIMS), and Karina White was appointed principal of Global High School.",
+      "sourceUrl": "https://www.waxahachietx.com/2026/12/15/news/h1-wisd-to-add-10-special-education-positions-h1/",
+      "sourceName": "Waxahachie Daily Light",
+      "tags": [
+        "WISD",
+        "education",
+        "special education",
+        "school board"
+      ]
+    },
+    {
+      "headline": "P&Z Clears Site Plan for City Hall Renovation Project at 820 Ferris Ave.",
+      "dek": "The Waxahachie Planning and Zoning Commission on December 16 recommended approval of the site plan for the city's new central offices, an $8.6 million renovation already under construction and targeted for completion in June 2027.",
+      "body": "Waxahachie's long-running effort to consolidate its municipal operations under one roof moved a step forward on December 16, when the Planning and Zoning Commission recommended approval of the site plan for renovations to the building at 820 Ferris Avenue that will become the city's new central offices.\n\nThe project — registered with the Texas Department of Licensing and Regulation under case number TABS2026024119 — is valued at approximately $8.6 million and encompasses about 26,835 square feet. Work began August 1 and is expected to wrap by June 30, 2027. The scope includes creating city offices, a city council chamber, municipal court facilities, and related support spaces.\n\nThe P&Z recommendation sends the site plan to the full City Council for final action. The commission's approval keeps the renovation on its current schedule. The city launched the project after a separate proposal to build a new city hall was put on hold over cost concerns, as reported by the Daily Light earlier this month.",
+      "sourceUrl": "https://www.waxahachietx.com/2026/12/16/news/h1-p-amp-z-recommends-site-plan-for-city-s-central-offices-h1/",
+      "sourceName": "Waxahachie Daily Light",
+      "tags": [
+        "city hall",
+        "construction",
+        "planning and zoning",
+        "municipal government"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "City Council Vote: Drone Delivery Hub Ordinance",
+      "startDate": "2027-01-19",
+      "date": "Tuesday, January 19",
+      "time": "7:00 PM",
+      "location": "Waxahachie City Council Chambers",
+      "description": "The Waxahachie City Council is scheduled to cast a final vote on the proposed zoning ordinance text amendment (ZTA-128-2026) that would define and regulate commercial drone delivery hubs and pick-up points within city limits.",
+      "sourceUrl": "https://storymaps.arcgis.com/stories/988502dee2fc4acca1f2da7ff597fcec",
+      "sourceName": "City of Waxahachie Zoning Cases"
+    },
+    {
+      "title": "Ellis County Offices Reopen After Christmas",
+      "startDate": "2026-12-28",
+      "date": "Monday, December 28",
+      "time": "8:00 AM",
+      "location": "Ellis County Offices, Waxahachie",
+      "description": "All Ellis County offices, closed December 24–25 for the Christmas holiday, resume normal business hours at 8 a.m. on Monday, December 28.",
+      "sourceUrl": "https://www.elliscountytx.gov/m/newsflash/home/detail/1222",
+      "sourceName": "Ellis County, TX Official Website"
+    },
+    {
+      "title": "Ellis County Offices Closed — New Year's Day",
+      "startDate": "2027-01-01",
+      "date": "Friday, January 1",
+      "time": "",
+      "location": "All Ellis County offices, Waxahachie",
+      "description": "Ellis County government offices will be closed on Friday, January 1, 2027, in observance of New Year's Day. Normal business resumes at 8 a.m. on Monday, January 4.",
+      "sourceUrl": "https://www.newsbreak.com/ellis-county-tx-daily-brief-375416644/5068555466050-ellis-county-offices-closed-jan-1-reopen-jan-4-at-8am",
+      "sourceName": "Ellis County TX Daily Brief / NewsBreak"
+    },
+    {
+      "title": "Goodyear Cotton Bowl Classic (College Football Playoff Quarterfinal)",
+      "startDate": "2027-01-01",
+      "date": "Friday, January 1",
+      "time": "Various times",
+      "location": "AT&T Stadium, Arlington (nearby)",
+      "description": "The Goodyear Cotton Bowl Classic, a College Football Playoff quarterfinal game, is scheduled for January 1, 2027, at AT&T Stadium in Arlington — a short drive from Waxahachie for fans planning to attend.",
+      "sourceUrl": "https://waxahachietinyhome.com/holidays-in-waxahachie/",
+      "sourceName": "Waxahachie Tiny Home / Waxahachie Events Guide"
+    }
+  ],
+  "moreNews": [
+    {
+      "headline": "Rep. Harrison Plans Property Tax Push for the 90th Legislature",
+      "body": "State Rep. Brian Harrison (R-Waxahachie) told the Daily Light on December 21 that property taxes will be the centerpiece of his bill package for the 90th Texas Legislative Session, which convenes in January. Harrison acknowledged the challenge of moving significant tax legislation but indicated his focus will include data centers and broader property tax relief measures. Harrison has long advocated for eliminating property taxes in Texas entirely.",
+      "sourceUrl": "https://www.waxahachietx.com/2026/12/21/news/h1-b-90th-texas-legislative-session-b-br-harrison-s-bills-to-focus-on-property-taxes-in-upcoming-legislature-h1/",
+      "sourceName": "Waxahachie Daily Light",
+      "tags": [
+        "Brian Harrison",
+        "property taxes",
+        "Texas Legislature"
+      ]
+    },
+    {
+      "headline": "WISD Names Karina White as Principal of Global High School",
+      "body": "Waxahachie ISD announced on December 15 the appointment of Karina White as the new principal of Global High School. White, described by the district as a dedicated educator with more than a decade of experience, takes the helm at one of WISD's alternative and nontraditional high school programs.",
+      "sourceUrl": "https://www.waxahachietx.com/2026/12/15/news/wisd-names-karina-white-as-principal-of-global-high-school/",
+      "sourceName": "Waxahachie Daily Light",
+      "tags": [
+        "WISD",
+        "education",
+        "personnel"
+      ]
+    },
+    {
+      "headline": "Ellis County Road Closures Updated December 21",
+      "body": "Ellis County published its latest road-closure list on December 21, 2026. Residents can view the current closures on the county's official website. The county's public works page is updated regularly; the December 21 posting is the most current list available as of this edition.",
+      "sourceUrl": "https://www.elliscountytx.gov/",
+      "sourceName": "Ellis County, TX Official Website",
+      "tags": [
+        "roads",
+        "Ellis County",
+        "infrastructure"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Waxahachie considering rules for drone delivery hubs",
+      "url": "https://www.waxahachietx.com/2026/12/18/news/h1-waxahachie-considering-rules-for-drone-delivery-hubs-h1/",
+      "publication": "Waxahachie Daily Light"
+    },
+    {
+      "title": "Waxahachie Current Zoning Cases — ZTA-128-2026",
+      "url": "https://storymaps.arcgis.com/stories/988502dee2fc4acca1f2da7ff597fcec",
+      "publication": "City of Waxahachie"
+    },
+    {
+      "title": "Wing and DoorDash Plan Drone Delivery in 7 More Metros as FAA Rule Waits",
+      "url": "https://www.sparknify.com/post/20261207-dinner-by-air-en",
+      "publication": "Sparknify"
+    },
+    {
+      "title": "WISD to add 10 special education positions",
+      "url": "https://www.waxahachietx.com/2026/12/15/news/h1-wisd-to-add-10-special-education-positions-h1/",
+      "publication": "Waxahachie Daily Light"
+    },
+    {
+      "title": "WISD considers changing Marvin Biomedical Academy's feeder pattern",
+      "url": "https://www.waxahachietx.com/2026/12/15/news/h1-wisd-considers-changing-marvin-biomedical-academy-s-feeder-pattern-h1/",
+      "publication": "Waxahachie Daily Light"
+    },
+    {
+      "title": "WISD names Joshua Perry as director of PEIMS",
+      "url": "https://www.waxahachietx.com/2026/12/15/news/wisd-names-joshua-perry-as-director-of-peims/",
+      "publication": "Waxahachie Daily Light"
+    },
+    {
+      "title": "WISD names Karina White as principal of Global High School",
+      "url": "https://www.waxahachietx.com/2026/12/15/news/wisd-names-karina-white-as-principal-of-global-high-school/",
+      "publication": "Waxahachie Daily Light"
+    },
+    {
+      "title": "P&Z recommends site plan for city's central offices",
+      "url": "https://www.waxahachietx.com/2026/12/16/news/h1-p-amp-z-recommends-site-plan-for-city-s-central-offices-h1/",
+      "publication": "Waxahachie Daily Light"
+    },
+    {
+      "title": "City of Waxahachie — Renovations for Central Offices (TDLR TABS2026024119)",
+      "url": "https://www.zabalist.com/projects/TABS2026024119",
+      "publication": "Zabalist / Texas Department of Licensing and Regulation"
+    },
+    {
+      "title": "Harrison's bills to focus on property taxes in upcoming legislature",
+      "url": "https://www.waxahachietx.com/2026/12/21/news/h1-b-90th-texas-legislative-session-b-br-harrison-s-bills-to-focus-on-property-taxes-in-upcoming-legislature-h1/",
+      "publication": "Waxahachie Daily Light"
+    },
+    {
+      "title": "Observance of the Christmas Holiday — Ellis County",
+      "url": "https://www.elliscountytx.gov/m/newsflash/home/detail/1222",
+      "publication": "Ellis County, TX Official Website"
+    },
+    {
+      "title": "Ellis County offices closed Jan 1, reopen Jan 4",
+      "url": "https://www.newsbreak.com/ellis-county-tx-daily-brief-375416644/5068555466050-ellis-county-offices-closed-jan-1-reopen-jan-4-at-8am",
+      "publication": "Ellis County TX Daily Brief / NewsBreak"
+    },
+    {
+      "title": "Road Closures in Ellis County — December 21, 2026",
+      "url": "https://www.elliscountytx.gov/",
+      "publication": "Ellis County, TX Official Website"
+    },
+    {
+      "title": "Waxahachie Christmas 2026: Lights, Tour of Homes & Events",
+      "url": "https://waxahachietinyhome.com/holidays-in-waxahachie/",
+      "publication": "Waxahachie Tiny Home"
+    }
+  ],
+  "directory": {
+    "restaurants": [
+      {
+        "name": "College Street Pub",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "British-style pub",
+        "description": "A cozy British-style pub with a Texas flair in the heart of downtown Waxahachie, serving classic pub fare, draught beers, and local favorites with indoor and garden seating.",
+        "address": "210 N College St, Waxahachie, TX 75165",
+        "phone": "(972) 938-2062",
+        "website": "https://collegestreetpub.com",
+        "neighborhood": "Waxahachie",
+        "notable": "Landmark"
+      },
+      {
+        "name": "The Dove's Nest",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "New Southern café & gift shop",
+        "description": "A beloved Waxahachie institution in the original 1913 hardware store building, serving New Southern cuisine including famous white chili, chicken apricot salad, and gourmet sandwiches at lunch.",
+        "address": "105 W Jefferson St, Waxahachie, TX 75165",
+        "phone": "(972) 938-3683",
+        "website": "https://dovesnest.us",
+        "neighborhood": "Waxahachie",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Tuscan Slice",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian restaurant & pizzeria",
+        "description": "New York-rooted Italian restaurant serving wood-fired pizza, homemade pasta, steaks, and fresh seafood from an authentic wood-burning oven since 2010.",
+        "address": "401 N Hwy 77, Ste 15, Waxahachie, TX 75165",
+        "phone": "(972) 937-6770",
+        "website": "https://tuscanslice.com",
+        "neighborhood": "Waxahachie",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Atkins Seafood",
+        "cuisineGroup": "Seafood & American",
+        "type": "Family-owned seafood market & restaurant",
+        "description": "A family-owned seafood market and casual restaurant sourcing fresh catches directly from their own fleet of boats out of Galveston since 2004.",
+        "address": "400 W Main St, Waxahachie, TX 75165",
+        "phone": "(214) 463-5490",
+        "website": "https://atkinsseafood.com",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Ohana Sushi Ramen Poke",
+        "cuisineGroup": "Asian",
+        "type": "Japanese restaurant",
+        "description": "A highly rated Japanese restaurant offering a full sushi bar, creative ramen, poke bowls, and a full liquor bar in a welcoming atmosphere.",
+        "address": "1101 US-287 Bypass, Waxahachie, TX 75165",
+        "phone": "(972) 937-8818",
+        "website": "https://ohanasushiramen.com",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Southern Roots Brewing Company",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Craft brewery & pizza kitchen",
+        "description": "A family-owned craft brewery and pizza kitchen in a restored early-1900s freight depot, pouring house-brewed beers alongside scratch-made pizzas and pub food.",
+        "address": "421 S College St, Waxahachie, TX 75165",
+        "phone": "(214) 980-1056",
+        "website": "https://southernrootsbrewingco.com",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Panza's Tapping Italy",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian specialty bistro",
+        "description": "A locally beloved Italian bistro near the courthouse square offering house-made bruschettas, pizzettas, Roman-style stuffed Taglio bread, light pastas, and in-house desserts using fresh, local ingredients.",
+        "address": "107 N Rogers St, Waxahachie, TX 75165",
+        "phone": "(214) 869-1269",
+        "website": "https://panzaswaxahachie.com",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "D Restaurant Latin Cuisine",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Latin American restaurant",
+        "description": "A vibrant, locally owned Latin American restaurant tucked just off the historic downtown square, blending culinary traditions of El Salvador, Mexico, and Central and South America.",
+        "address": "500 W Madison St, Suite A1, Waxahachie, TX 75165",
+        "phone": "(469) 550-1234",
+        "website": "https://drestaurantlatincuisine.com",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Farm Luck Soda Fountain & Dry Goods",
+        "cuisineGroup": "Bakeries & Desserts",
+        "type": "Old-fashioned soda fountain & sandwich shop",
+        "description": "An independently owned soda fountain inside the historic 1913 Waxahachie Bank & Trust building on the courthouse square, serving house-made malts, cream sodas, banana splits, soups, and sandwiches.",
+        "address": "109 W Franklin St, Ste 119, Waxahachie, TX 75165",
+        "phone": "(214) 903-8021",
+        "website": "https://farmlucksodafountain.com",
+        "neighborhood": "Waxahachie",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Roma's Italian Restaurant",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian restaurant",
+        "description": "A neighborhood Italian restaurant with a broad menu of classic dishes including lasagna, chicken alfredo, stuffed mushrooms, and garlic rolls.",
+        "address": "2760 Venture Way, Suite 100, Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Big Al's Down The Hatch",
+        "cuisineGroup": "Seafood & American",
+        "type": "Bar & grill with outdoor patio",
+        "description": "A casual bar and grill with a large patio, known for affordable food, live entertainment including musical bingo, and a lively local crowd.",
+        "address": "1000 N Hwy 77, Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Mariscos Muelle 77",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Mexican seafood restaurant",
+        "description": "A highly rated Mexican seafood restaurant open until midnight, celebrated for flavorful, fresh preparations and standout service.",
+        "address": "Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": "New"
+      },
+      {
+        "name": "The Burger Spot",
+        "cuisineGroup": "Pizza & Sandwiches",
+        "type": "Burger restaurant",
+        "description": "A locally popular burger spot with consistently high ratings, open for lunch and dinner.",
+        "address": "Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Cajun Bros",
+        "cuisineGroup": "Seafood & American",
+        "type": "Cajun seafood restaurant",
+        "description": "A Cajun-style restaurant serving boiled and fried seafood with affordable drinks in a casual, festive setting.",
+        "address": "Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Two Amigos Taqueria",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Mexican taqueria",
+        "description": "A beloved local taqueria rated 4.4 on TripAdvisor, consistently recommended for its authentic Mexican food at wallet-friendly prices.",
+        "address": "Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Chaska House Bed & Breakfast",
+        "type": "Historic bed & breakfast",
+        "description": "A landmark 1900 Revival-style Victorian home on Main Street walking distance to the historic square, with uniquely decorated guest rooms named after authors and optional guest cottages across the street.",
+        "address": "716 W Main St, Waxahachie, TX 75165",
+        "phone": "(214) 213-5837",
+        "website": "https://chaskabb.com",
+        "neighborhood": "Waxahachie",
+        "notable": "Landmark"
+      },
+      {
+        "name": "The English Merchant's Inn",
+        "type": "Boutique bed & breakfast",
+        "description": "A restored English-style 1916 historic home on picturesque Main Street offering refined boutique accommodations, free breakfast, and personalized hospitality just minutes from the courthouse square.",
+        "address": "717 W Main St, Waxahachie, TX 75165",
+        "phone": "(214) 668-1762",
+        "website": "https://theenglishmerchantsinn.com",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Residence Inn by Marriott Waxahachie",
+        "type": "Extended-stay hotel",
+        "description": "A recently opened extended-stay hotel offering suites with full amenities, complimentary breakfast, and highly rated service.",
+        "address": "Waxahachie, TX 75165",
+        "phone": "",
+        "website": "https://marriott.com",
+        "neighborhood": "Waxahachie",
+        "notable": "New"
+      },
+      {
+        "name": "Hampton Inn & Suites Waxahachie",
+        "type": "Full-service hotel",
+        "description": "A full-service hotel offering comfortable rooms, free hot breakfast, and a pool, convenient to major highways and local attractions.",
+        "address": "2001 N Hwy 77, Waxahachie, TX 75165",
+        "phone": "",
+        "website": "https://hilton.com",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Best Western Plus Waxahachie Inn & Suites",
+        "type": "Hotel",
+        "description": "A well-regarded hotel offering complimentary breakfast, clean rooms, and friendly staff, popular with repeat visitors to Waxahachie.",
+        "address": "200 Marriott Dr, Waxahachie, TX 75165",
+        "phone": "",
+        "website": "https://bestwestern.com",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "La Quinta Inn & Suites by Wyndham Waxahachie",
+        "type": "Hotel",
+        "description": "A comfortable hotel at 311 Stadium Drive offering free breakfast, a pool, and free Wi-Fi within easy reach of Waxahachie's attractions.",
+        "address": "311 Stadium Dr, Waxahachie, TX 75165",
+        "phone": "",
+        "website": "https://wyndhamhotels.com",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Fairfield by Marriott Inn & Suites Dallas Waxahachie",
+        "type": "Hotel",
+        "description": "A Marriott-brand hotel offering a good breakfast, fitness center, and modern rooms convenient to I-35E.",
+        "address": "Waxahachie, TX 75165",
+        "phone": "",
+        "website": "https://marriott.com",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Holiday Inn Express & Suites Waxahachie",
+        "type": "Hotel",
+        "description": "An IHG property offering modern, well-appointed rooms and complimentary breakfast, praised for standout staff hospitality.",
+        "address": "984 W US Hwy 287 Bypass, Waxahachie, TX 75165",
+        "phone": "",
+        "website": "https://ihg.com",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Comfort Suites Waxahachie – Dallas",
+        "type": "Hotel",
+        "description": "A well-rated all-suites hotel at 131 RVG Plaza offering free breakfast, a pool, and spacious rooms.",
+        "address": "131 RVG Plaza, Waxahachie, TX 75165",
+        "phone": "",
+        "website": "https://choicehotels.com",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Motel 6 Waxahachie",
+        "type": "Budget motel",
+        "description": "A budget-friendly, pet-welcoming motel with a pool along I-35E offering no-frills, clean accommodations.",
+        "address": "200 N I-35E, Waxahachie, TX 75165",
+        "phone": "",
+        "website": "https://motel6.com",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      }
+    ],
+    "shops": [
+      {
+        "name": "Gingerbread Antiques",
+        "shopGroup": "Home & Gifts",
+        "type": "Antique shop",
+        "description": "A large, beloved antique store on the downtown square established in 1995, packed with authentic furniture, dish sets, paintings, and home décor across every nook and cranny.",
+        "address": "Downtown Square, Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Atelier Antiques & Fine Art",
+        "shopGroup": "Home & Gifts",
+        "type": "Antique mall & fine art gallery",
+        "description": "A destination antique mall and gallery where shoppers can browse unique treasures, relax in a French lounge, or browse the attached book shop.",
+        "address": "Downtown Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Copper Rose Boutique",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Women's clothing boutique",
+        "description": "A mother-daughter boutique blending trendy styles with timeless staples and a signature Western flair, stocking a wide range of women's clothing, shoes, and accessories with frequent new arrivals.",
+        "address": "210 W Franklin St, Waxahachie, TX 75165",
+        "phone": "(214) 546-8023",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "The Velvet Angel Boutique",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Women's boutique",
+        "description": "A downtown boutique celebrated for unique, interesting clothing and an exceptionally helpful and warm staff.",
+        "address": "Downtown Square, Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Kimmy's Boutique",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Women's clothing boutique",
+        "description": "A popular downtown boutique offering sizes S–3X with a carefully curated selection of clothing suited for any occasion.",
+        "address": "209 S College St, Waxahachie, TX 75165",
+        "phone": "(214) 903-5550",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "CB & CO Boutique & Salon",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Women's boutique, salon & coffee shop",
+        "description": "A unique concept combining a women's fashion boutique, hair salon, and coffee shop under one roof in historic downtown Waxahachie.",
+        "address": "210 N Monroe St, Waxahachie, TX 75165",
+        "phone": "",
+        "website": "https://cb-co-boutique.myshopify.com",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Sweet Peas Boutique",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Boutique & vendor marketplace",
+        "description": "A downtown boutique offering fashion, unique gifts, home décor, and rotating vendor booths at 101 S College Street.",
+        "address": "101 S College St, Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Cheyenne Ranch Boutique",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Western-style boutique",
+        "description": "A Western-flair retailer at the heart of Waxahachie's Historic Square offering cowboy-inspired clothing and accessories.",
+        "address": "Downtown Historic Square, Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Waxahachie Architectural Salvage",
+        "shopGroup": "Home & Gifts",
+        "type": "Architectural salvage & antique shop",
+        "description": "A specialty shop dealing in rescued architectural elements, antiques, and reclaimed pieces for home renovation and décor.",
+        "address": "Downtown Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Farmhouse",
+        "shopGroup": "Home & Gifts",
+        "type": "Vintage & upcycled furniture shop",
+        "description": "An eclectic shop selling vintage, farmhouse-style, DIY, and upcycled furniture, with workshops available for those who want to create their own pieces.",
+        "address": "Downtown Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Meat Church",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "BBQ rubs & specialty food shop",
+        "description": "The retail shop of the nationally recognized Meat Church brand, offering BBQ rubs, seasonings, and grilling supplies.",
+        "address": "Downtown Waxahachie, TX 75165",
+        "phone": "",
+        "website": "https://meatchurch.com",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      }
+    ],
+    "artEntertainment": [
+      {
+        "name": "Webb Gallery",
+        "venueGroup": "Art Galleries",
+        "type": "Folk art & antiques gallery",
+        "description": "One of the largest folk art galleries in Texas, established in 1987 and operating in a 5,000-sq-ft original 1902 building, featuring rotating exhibits of self-taught art, fraternal antiques, vintage carnival banners, and vernacular photography.",
+        "address": "209 W Franklin St, Waxahachie, TX 75165",
+        "phone": "(972) 938-8085",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Ellis County Museum",
+        "venueGroup": "Museums & Cultural",
+        "type": "Local history museum",
+        "description": "A free nonprofit museum housed in an 1889 building across from the Ellis County Courthouse, preserving and presenting over 130 years of Ellis County history with rotating exhibits, guided tours, and children's activities.",
+        "address": "201 S College St, Waxahachie, TX 75165",
+        "phone": "(972) 937-0681",
+        "website": "https://elliscountymuseum.org",
+        "neighborhood": "Waxahachie",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Waxahachie Community Theatre",
+        "venueGroup": "Theater & Comedy",
+        "type": "Community theater company",
+        "description": "A nonprofit community theater company producing theatrical and musical performances for Ellis County audiences since 1979, with 2026 season shows at University Church in Waxahachie.",
+        "address": "221 Solon Rd, Waxahachie, TX 75165",
+        "phone": "(972) 646-1050",
+        "website": "https://waxahachiecommunitytheatre.com",
+        "neighborhood": "Waxahachie",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Chautauqua Auditorium",
+        "venueGroup": "Music Venues",
+        "type": "Historic performance hall",
+        "description": "A National Register-listed 1902 octagonal auditorium seating 2,500 in Getzendaner Park, hosting the Fort Worth Symphony Orchestra, country music performances, community theater, and major civic events.",
+        "address": "400 S Grand Ave (Getzendaner Park), Waxahachie, TX 75165",
+        "phone": "(469) 309-4270",
+        "website": "https://waxahachietx.gov",
+        "neighborhood": "Waxahachie",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Ellis County Art Association & Museum",
+        "venueGroup": "Art Galleries",
+        "type": "Community art gallery & association",
+        "description": "A nonprofit promoting visual arts in Ellis County, hosting member shows and exhibitions including the annual Sizzling Summer Art Show at the Beaudry Art Gallery on the downtown square.",
+        "address": "880 Garden Valley Pkwy, Waxahachie, TX 75165",
+        "phone": "(972) 937-3414",
+        "website": "https://elliscountyart.net",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Scarborough Renaissance Festival",
+        "venueGroup": "Theater & Comedy",
+        "type": "Renaissance festival grounds",
+        "description": "A sprawling Renaissance-themed festival grounds hosting one of the largest annual Renaissance fairs in the country each spring, with jousting, artisans, period entertainment, and an immersive living-history atmosphere.",
+        "address": "2511 FM 66, Waxahachie, TX 75167",
+        "phone": "",
+        "website": "https://srfestival.com",
+        "neighborhood": "Waxahachie",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Mosaic Madness",
+        "venueGroup": "Art Galleries",
+        "type": "Mosaic art studio & class venue",
+        "description": "A highly rated hands-on art studio offering mosaic classes and creative workshops in a fun, social setting.",
+        "address": "Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Texas Motorplex",
+        "venueGroup": "Music Venues",
+        "type": "Drag racing & events facility",
+        "description": "The world's first all-concrete drag racing facility, built in 1986 and hosting the annual NHRA Texas FallNationals each October, plus car shows, concerts, the Stampede of Speed, and catered events year-round.",
+        "address": "7500 US Hwy 287, Ennis, TX 75119",
+        "phone": "(972) 878-2641",
+        "website": "https://texasmotorplex.com",
+        "neighborhood": "Waxahachie",
+        "notable": "Landmark"
+      }
+    ],
+    "gymsRecreation": [
+      {
+        "name": "Waxahachie Family YMCA",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service community recreation center",
+        "description": "A full-service YMCA offering a gym, outdoor pool, basketball and pickleball courts, volleyball, group fitness classes, youth programs, athletic fields, and childcare — the only gym in Ellis County offering childcare.",
+        "address": "100 YMCA Dr, Waxahachie, TX 75165",
+        "phone": "(972) 937-9622",
+        "website": "https://ymcadallas.org/locations/waxahachie-family-ymca",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Gold's Gym Waxahachie",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service gym",
+        "description": "A full-service Gold's Gym location offering free weights, cardio equipment, group fitness classes including Zumba, BodyPump, and cycling, open Monday–Friday 5 AM–11 PM.",
+        "address": "505 N Hwy 77, Suite 616, Waxahachie, TX 75165",
+        "phone": "(972) 268-7828",
+        "website": "https://goldsgym.com/locations/tx/waxahachie",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Anytime Fitness",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "24-hour gym",
+        "description": "A 24/7 gym offering a welcoming, laid-back atmosphere with a variety of equipment and personalized fitness plans, with access to over 5,800 locations worldwide.",
+        "address": "1011 N Hwy 77, Ste 103, Waxahachie, TX 75165",
+        "phone": "(972) 923-2171",
+        "website": "https://anytimefitness.com/locations/waxahachie-texas-983",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "CrossFit Waxahachie",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "CrossFit gym",
+        "description": "A top-rated CrossFit box in Waxahachie known for a motivated community atmosphere that makes members want to participate.",
+        "address": "Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "HOTWORX Waxahachie",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Infrared fitness studio",
+        "description": "An infrared sauna-based workout studio offering quick, effective isometric and HIIT sessions including their signature ISO yoga and cycling classes.",
+        "address": "Waxahachie Marketplace, Waxahachie, TX 75165",
+        "phone": "",
+        "website": "https://hotworx.net",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Getzendaner Memorial Park",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "City park & recreation area",
+        "description": "A historic 33-acre city park established in 1889 along Waxahachie Creek, featuring multiple playgrounds including an ADA-accessible space, pavilions, shade trees, hiking and biking trails, and access to the city's trail system.",
+        "address": "400 S Grand Ave, Waxahachie, TX 75165",
+        "phone": "(469) 309-4270",
+        "website": "https://waxahachietx.gov/643/Getzendaner-Park",
+        "neighborhood": "Waxahachie",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Waxahachie Country Club",
+        "venueGroup": "Sports & Courts",
+        "type": "Golf club & country club",
+        "description": "A private country club and golf course recently praised for improved ownership, management, and a friendly, welcoming staff that recalls the club's best days.",
+        "address": "Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Buffalo Creek CrossFit",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "CrossFit gym",
+        "description": "A Waxahachie CrossFit affiliate offering group fitness classes and open gym with evening hours.",
+        "address": "Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Waxahachie",
+        "notable": ""
+      }
+    ]
+  },
+  "weather": {
+    "issuedOn": "2026-12-25",
+    "source": "National Weather Service",
+    "days": [
+      {
+        "date": "2026-12-25",
+        "high": 59,
+        "low": 41,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-26",
+        "high": 67,
+        "low": 39,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-27",
+        "high": 59,
+        "low": 36,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-28",
+        "high": 57,
+        "low": 35,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 1
+      },
+      {
+        "date": "2026-12-29",
+        "high": 59,
+        "low": 36,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 0
+      },
+      {
+        "date": "2026-12-30",
+        "high": 62,
+        "low": 43,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 2
+      },
+      {
+        "date": "2026-12-31",
+        "high": 68,
+        "low": 50,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 0
+      }
+    ]
+  }
+}

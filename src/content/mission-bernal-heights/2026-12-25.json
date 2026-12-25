@@ -1,0 +1,866 @@
+{
+  "clusterSlug": "mission-bernal-heights",
+  "clusterName": "Mission & Bernal Heights",
+  "weekOf": "2026-12-25",
+  "topStories": [
+    {
+      "headline": "SF General Puts New Guardrails on ICE Inside the Hospital",
+      "dek": "Zuckerberg San Francisco General Hospital issued a formal policy this week restricting how immigration agents may conduct themselves with patients — a direct response to doctors' complaints about interference with care.",
+      "body": "Zuckerberg San Francisco General Hospital, which serves as the Mission District's primary trauma and safety-net hospital, adopted new rules governing the behavior of immigration enforcement agents inside the facility, Mission Local reported on December 18. The updated policy directs healthcare workers to ask ICE agents to leave examination rooms, evaluate whether patients in detention custody can safely be returned to that custody, and document any reported abuse or mistreatment. It also sets specific limits on when plainclothes agents may display firearms on hospital grounds.\n\nThe rules came after physicians at the hospital told Mission Local that agents had in some cases refused to leave examination rooms during treatment, blocked patients from contacting family members or attorneys, and pressured doctors to discharge patients before follow-up care was adequate. The new policy instructs staff to notify hospital leadership and file an incident report if agents interfere with care; if a patient's medical needs cannot be met in custody, providers are advised to consider admission.\n\nThe policy change follows a December 1 incident in which ICE agents were spotted inside the hospital after bringing a detainee for treatment — an episode that drew immediate calls from District 9 Supervisor Jackie Fielder for stronger patient protections. The San Francisco Department of Public Health said at the time that agents' presence was limited to the patient in their custody and that staff follow the city's sanctuary ordinance. The new guidelines go further, codifying conduct requirements rather than relying on staff discretion.",
+      "sourceUrl": "https://missionlocal.org/2026/12/sf-general-sets-new-limits-on-ice-agents-in-hospital/",
+      "sourceName": "Mission Local",
+      "tags": [
+        "immigration",
+        "healthcare",
+        "SF General",
+        "ICE",
+        "Mission District"
+      ]
+    },
+    {
+      "headline": "Mission's BART Plazas Get $12M Infusion — but Results Stay Uneven",
+      "dek": "In a December 22 interview, Mayor Lurie acknowledged that the 24th Street plaza has improved while 16th Street still swings between good hours and bad ones, even as $12.25 million in new funding flows in.",
+      "body": "Mayor Daniel Lurie sat for an extended interview with Mission Local published December 22, offering his most direct public assessment yet of conditions at the Mission District's two BART plazas. He said the 24th Street plaza has improved noticeably under the multi-agency push, but that 16th Street remains volatile — with stretches of calm followed by stretches of open drug activity — and that the overnight hours continue to be the city's biggest challenge.\n\nThe interview came roughly six weeks after Lurie and District 9 Supervisor Jackie Fielder announced a $12.25 million funding package for the plazas: $9.25 million from Crankstart, the family foundation of investor Michael Moritz, plus $3 million in state funding secured by Assemblymember Jesse Gabriel. The Crankstart money is designated for more community ambassadors, lighting improvements, and additional surveillance technology at the 16th and 24th Street stations, which together see more than 10,000 visitors a day.\n\nThe city had already been running what it called a 90-day strategy — launched by Lurie in June and extended indefinitely in September after yielding modest but inconsistent results. Additional SFPD officers have been assigned to the plazas for evening operations, and sheriff's deputies are deployed along Mission Street between 16th and 24th streets for a six-month stretch. Residents quoted by Mission Local in earlier coverage said they are cautiously hopeful but want to see sustained improvement, not just periodic crackdowns that push activity onto side streets.",
+      "sourceUrl": "https://missionlocal.org/2026/12/mayor-daniel-lurie-interview-housing-ai-tech/",
+      "sourceName": "Mission Local",
+      "tags": [
+        "public safety",
+        "BART",
+        "Mission District",
+        "Mayor Lurie",
+        "Crankstart"
+      ]
+    },
+    {
+      "headline": "Two Violent Incidents Mark Mission Street Corridor This Week",
+      "dek": "A Christmas Eve stabbing near 14th and Mission and an early-morning double shooting at Mission and Clarion Alley on December 20 left three people hospitalized within five days.",
+      "body": "Two separate violent incidents on Mission Street's northern stretch kept San Francisco police busy in the days leading up to Christmas. On the morning of Saturday, December 20, officers responded to reports of gunfire near Mission Street and Clarion Alley just after 3 a.m. and found two people with non-life-threatening gunshot wounds. Both were transported to local hospitals; no arrests had been made as of that date.\n\nThen on Christmas Eve, December 24, a man was stabbed around 4:45 p.m. near the corner of 14th and Mission streets. He was taken to a hospital with non-life-threatening injuries, according to the San Francisco Police Department. No arrest had been made as of Thursday evening and the investigation remained ongoing. SFPD asked anyone with information on either incident to call 415-575-4444.\n\nThe two incidents occurred within blocks of the 16th Street BART plaza, an area that has been the focus of Lurie administration enforcement efforts for the past 18 months. Neither shooting nor stabbing appeared to be directly linked to the plaza operations, according to publicly available SFPD statements.",
+      "sourceUrl": "https://www.sfchronicle.com/bayarea/article/man-injured-mission-district-stabbing-22597180.php",
+      "sourceName": "San Francisco Chronicle",
+      "tags": [
+        "public safety",
+        "crime",
+        "Mission District",
+        "SFPD"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "New Year's Eve Gran Fiesta de Año Nuevo 2027",
+      "startDate": "2026-12-31",
+      "date": "Thursday, December 31",
+      "time": "10:00 AM – 2:00 AM",
+      "location": "Roccapulco, 3140 Mission Street, San Francisco",
+      "description": "An all-day and overnight Latin celebration ringing in 2027 with music, dancing, and live entertainment at a Mission Street institution. Tickets required.",
+      "sourceUrl": "https://www.eventbrite.com/e/gran-fiesta-de-ano-nuevo-2027-tickets-2004941294383",
+      "sourceName": "Eventbrite / Angelo Promotions"
+    },
+    {
+      "title": "New Year's Eve at Bruno's",
+      "startDate": "2026-12-31",
+      "date": "Thursday, December 31",
+      "time": "Various times",
+      "location": "Bruno's, Mission District, San Francisco",
+      "description": "The Mission's storied Bruno's hosts its annual New Year's Eve party to ring in 2027.",
+      "sourceUrl": "https://www.eventhound.com/san-francisco-ca/best/new-year-things-to-do",
+      "sourceName": "Eventhound"
+    },
+    {
+      "title": "Drink & Draw Art Event & Raffle",
+      "startDate": "2027-01-06",
+      "date": "Wednesday, January 6",
+      "time": "6:30 PM – 9:00 PM",
+      "location": "The Knockout, 3223 Mission Street, San Francisco",
+      "description": "A casual community art night at The Knockout on Mission Street, with drawing, drinks, and a raffle.",
+      "sourceUrl": "https://sf.funcheap.com/region/mission-district/",
+      "sourceName": "Funcheap SF"
+    },
+    {
+      "title": "World Premiere: Vox Lumina Intermedia Opera",
+      "startDate": "2027-01-23",
+      "date": "Saturday, January 23 & Sunday, January 24",
+      "time": "8:00 PM (Sat) / 4:00 PM (Sun)",
+      "location": "Brava Theater, Mission District, San Francisco",
+      "description": "Other Minds presents the world premiere of composer Theresa Wong's Vox Lumina at the Brava Theater in the Mission, with two performances over the weekend of January 23–24.",
+      "sourceUrl": "https://sf.funcheap.com/region/mission-district/",
+      "sourceName": "Funcheap SF"
+    },
+    {
+      "title": "Community Music Center Friends & Family Party 2027",
+      "startDate": "2027-01-26",
+      "date": "Tuesday, January 26",
+      "time": "6:00 PM – 8:00 PM",
+      "location": "CMC Mission Branch, 544 Capp Street, San Francisco",
+      "description": "The Community Music Center's annual Friends & Family celebration at its Mission District home on Capp Street, featuring food, drinks, and live music.",
+      "sourceUrl": "https://sfcmc.org/events/",
+      "sourceName": "San Francisco Community Music Center"
+    }
+  ],
+  "moreNews": [
+    {
+      "headline": "Sycamore Bar Still Closed After Black Friday Police Crash",
+      "body": "The Sycamore, a neighborhood bar and restaurant at 2140 Mission Street that has operated for more than 16 years, remained closed as of early December after an SFPD patrol SUV crashed through its front entrance on the morning of Friday, November 27. The officer was responding to a reported robbery with lights and sirens activated when a civilian vehicle collided with the cruiser, sending it into the bar's facade. No one was injured — the crash occurred before staff arrived. Owners Tim and Liz launched a GoFundMe campaign to cover employee wages and reconstruction costs and said the closure would continue indefinitely while damages are assessed. The incident drew added attention when SFPD confirmed the same vehicle had been involved in a separate Mission District storefront crash in 2023; the department said the car would remain in its fleet.",
+      "sourceUrl": "https://missionlocal.org/2026/11/sycamore-shut-indefinitely-after-police-car-crashes-into-it/",
+      "sourceName": "Mission Local",
+      "tags": [
+        "Mission District",
+        "business",
+        "SFPD"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "S.F. General sets new limits on ICE agents in hospital",
+      "url": "https://missionlocal.org/2026/12/sf-general-sets-new-limits-on-ice-agents-in-hospital/",
+      "publication": "Mission Local"
+    },
+    {
+      "title": "Interview: Mayor Lurie says AI firms can't repeat 2010s tech playbook",
+      "url": "https://missionlocal.org/2026/12/mayor-daniel-lurie-interview-housing-ai-tech/",
+      "publication": "Mission Local"
+    },
+    {
+      "title": "S.F. to get $9.25 million gift to tackle conditions at Mission BART plazas",
+      "url": "https://missionlocal.org/2026/11/san-francisco-mission-bart-plazas-crankstart-gift/",
+      "publication": "Mission Local"
+    },
+    {
+      "title": "$12M planned to bolster safety around Mission District BART plazas",
+      "url": "https://localnewsmatters.org/2026/11/09/san-francisco-mission-district-public-safety-funding/",
+      "publication": "Local News Matters"
+    },
+    {
+      "title": "Man stabbed in S.F.'s Mission District",
+      "url": "https://www.sfchronicle.com/bayarea/article/man-injured-mission-district-stabbing-22597180.php",
+      "publication": "San Francisco Chronicle"
+    },
+    {
+      "title": "2 shot in San Francisco's Mission District early Saturday",
+      "url": "https://www.sfchronicle.com/crime/article/sf-mission-district-shooting-22589192.php",
+      "publication": "San Francisco Chronicle"
+    },
+    {
+      "title": "Sycamore bar shut indefinitely after S.F. police car crashes into it",
+      "url": "https://missionlocal.org/2026/11/sycamore-shut-indefinitely-after-police-car-crashes-into-it/",
+      "publication": "Mission Local"
+    },
+    {
+      "title": "Gran Fiesta de Año Nuevo 2027",
+      "url": "https://www.eventbrite.com/e/gran-fiesta-de-ano-nuevo-2027-tickets-2004941294383",
+      "publication": "Eventbrite"
+    },
+    {
+      "title": "Mission District Events — Funcheap SF",
+      "url": "https://sf.funcheap.com/region/mission-district/",
+      "publication": "Funcheap SF"
+    },
+    {
+      "title": "Friends & Family Party 2027 — Community Music Center",
+      "url": "https://sfcmc.org/events/",
+      "publication": "San Francisco Community Music Center"
+    },
+    {
+      "title": "Best New Year Things To Do in San Francisco",
+      "url": "https://www.eventhound.com/san-francisco-ca/best/new-year-things-to-do",
+      "publication": "Eventhound"
+    }
+  ],
+  "directory": {
+    "restaurants": [
+      {
+        "name": "La Taqueria",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Taqueria",
+        "description": "Michelin-recognized Mission institution since 1973, widely considered one of the best taquerias in the United States.",
+        "address": "2889 Mission St",
+        "phone": "415-285-7117",
+        "website": "https://www.lataqueriasf.net",
+        "neighborhood": "Mission District",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Flour + Water",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian restaurant",
+        "description": "Acclaimed Mission pasta and pizza destination open since 2009, serving a daily-changing menu of handmade regional Italian pasta and Neapolitan pizzas from a wood-fired oven.",
+        "address": "2401 Harrison St",
+        "phone": "415-826-7000",
+        "website": "https://www.flourandwater.com",
+        "neighborhood": "Mission District",
+        "notable": "Landmark",
+        "reservations": "https://resy.com/cities/sf/flour-and-water"
+      },
+      {
+        "name": "Delfina",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Cal-Italian restaurant",
+        "description": "James Beard Award-winning Mission trattoria founded in 1998 by Annie and Craig Stoll, serving Cal-Italian cuisine with a full bar after a landmark renovation reopening in 2022.",
+        "address": "3621 18th St",
+        "phone": "415-552-4055",
+        "website": "https://www.delfinasf.com",
+        "neighborhood": "Mission District",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Foreign Cinema",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "California-Mediterranean restaurant",
+        "description": "Mission landmark since 1999 combining eclectic California-Mediterranean cuisine with outdoor film projections in a courtyard, open for dinner nightly and weekend brunch.",
+        "address": "2534 Mission St",
+        "phone": "415-648-7600",
+        "website": "https://www.foreigncinema.com",
+        "neighborhood": "Mission District",
+        "notable": "Landmark"
+      },
+      {
+        "name": "San Ho Won",
+        "cuisineGroup": "Asian",
+        "type": "Korean charcoal BBQ restaurant",
+        "description": "Upscale, Michelin-recognized Korean charcoal BBQ restaurant from chef Corey Lee and Jeong-In Hwang, offering both à la carte and a set house menu.",
+        "address": "2170 Bryant St",
+        "phone": "415-868-4479",
+        "website": "https://www.sanhowon.com",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "Lolinda",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Argentine steakhouse",
+        "description": "Lively Argentine-inspired steakhouse on Mission Street with a rooftop bar, known as one of the area's top happy hour and special occasion destinations.",
+        "address": "2518 Mission St",
+        "phone": "415-550-6970",
+        "website": "https://www.lolindasf.com",
+        "neighborhood": "Mission District",
+        "notable": "",
+        "reservations": "https://www.opentable.com/restref/client/?restref=135919"
+      },
+      {
+        "name": "Farmhouse Kitchen Thai Cuisine",
+        "cuisineGroup": "Asian",
+        "type": "Modern Thai restaurant",
+        "description": "Colorful, destination Thai restaurant in the Mission serving modern Thai dishes inspired by family recipes from northern Thailand.",
+        "address": "710 Florida St",
+        "phone": "415-814-2920",
+        "website": "https://www.farmhousekitchenthai.com",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "Loló",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Mexican restaurant",
+        "description": "Fun, vibrant Mexican restaurant on Valencia Street with inventive cocktails and an indoor-outdoor patio popular for dates and group dinners.",
+        "address": "974 Valencia St",
+        "phone": "415-643-5656",
+        "website": "https://www.lolosf.com",
+        "neighborhood": "Mission District",
+        "notable": "",
+        "reservations": "https://resy.com/cities/sf/lolo"
+      },
+      {
+        "name": "Bottega SF",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian restaurant and bar",
+        "description": "Locally owned Italian restaurant and bar on Valencia Street, consistently rated among the Mission's best and noted for its pasta and lively atmosphere.",
+        "address": "522 Valencia St",
+        "phone": "415-553-9985",
+        "website": "https://www.bottegasf.com",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "El Farolito",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Taqueria",
+        "description": "Beloved late-night Mission taqueria open until nearly 3 a.m. and celebrated for generously loaded burritos and tacos.",
+        "address": "2779 Mission St",
+        "phone": "415-824-7877",
+        "website": "https://www.elfarolitosf.com",
+        "neighborhood": "Mission District",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Itria",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian restaurant",
+        "description": "Dimly lit, refined Italian spot near 24th St. Mission BART from a veteran of the Mission dining scene, serving handmade pasta in a rustic-chic setting.",
+        "address": "3266 24th St",
+        "phone": "415-814-2920",
+        "website": "https://www.itriasf.com",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "Ernest",
+        "cuisineGroup": "Seafood & American",
+        "type": "American seafood restaurant",
+        "description": "One of San Francisco's most praised contemporary dining destinations, serving inventive American and seafood dishes in a relaxed Mission setting.",
+        "address": "1890 Bryant St",
+        "phone": "415-530-6434",
+        "website": "https://www.ernestsf.com",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "True Laurel",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Craft cocktail bar with food",
+        "description": "Acclaimed cocktail bar and restaurant on Alabama Street from the Lazy Bear team, serving creative drinks alongside an adventurous seasonal food menu.",
+        "address": "753 Alabama St",
+        "phone": "415-341-0020",
+        "website": "https://www.truelaurelsf.com",
+        "neighborhood": "Mission District",
+        "notable": "",
+        "reservations": "https://www.exploretock.com/truelaurelsf"
+      },
+      {
+        "name": "Arcana",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Wine bar",
+        "description": "Popular wine bar in the Mission District with an excellent rotating selection of natural wines and small bites in a cozy setting.",
+        "address": "904 Valencia St",
+        "phone": "415-529-5021",
+        "website": "https://www.arcanasf.com",
+        "neighborhood": "Mission District",
+        "notable": "",
+        "reservations": "https://resy.com/cities/san-francisco-ca/venues/arcana"
+      },
+      {
+        "name": "Taqueria Cancún",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Taqueria",
+        "description": "Classic Mission taqueria celebrated for super burritos and consistently fresh, no-frills Mexican food.",
+        "address": "2288 Mission St",
+        "phone": "415-252-9560",
+        "website": "https://www.taqueriacancunsf.com",
+        "neighborhood": "Mission District",
+        "notable": "Landmark"
+      },
+      {
+        "name": "El Buen Comer",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Mexican home-cooking restaurant",
+        "description": "Michelin-mentioned Mission-Bernal neighborhood gem serving authentic Mexico City home cooking including moles, guisados, and seasonal specials from a La Cocina alumna.",
+        "address": "3435 Mission St",
+        "phone": "415-817-1542",
+        "website": "https://www.elbuencomersf.com",
+        "neighborhood": "Outer Mission / Bernal Heights",
+        "notable": ""
+      },
+      {
+        "name": "3rd Cousin",
+        "cuisineGroup": "Seafood & American",
+        "type": "American fusion restaurant",
+        "description": "Locally owned Bernal Heights restaurant offering refined American dishes in a space that works equally well for weeknight dinners and special occasions.",
+        "address": "3rd Cousin, Bernal Heights",
+        "phone": "",
+        "website": "https://www.3rdcousinsf.com",
+        "neighborhood": "Bernal Heights",
+        "notable": "",
+        "reservations": "https://www.opentable.com/booking/restref/availability?correlationId=3fde86ad-c3de-4b78-b204-6aadc022148b&restRef=114886&otSource=Restaurant+website"
+      },
+      {
+        "name": "The Front Porch",
+        "cuisineGroup": "Seafood & American",
+        "type": "Southern American restaurant",
+        "description": "Bernal Heights neighborhood favorite serving Southern-influenced comfort food including fried chicken and burgers in a welcoming, casual setting.",
+        "address": "65 29th St",
+        "phone": "415-695-7800",
+        "website": "https://www.thefrontporchsf.com",
+        "neighborhood": "Bernal Heights",
+        "notable": "",
+        "reservations": "https://www.yelp.com/reservations/the-front-porch-san-francisco"
+      },
+      {
+        "name": "United Dumplings",
+        "cuisineGroup": "Asian",
+        "type": "Dumpling restaurant",
+        "description": "Women-owned Bernal Heights spot earning strong praise for its soup dumplings and potstickers, with an outdoor seating area.",
+        "address": "3407 22nd St",
+        "phone": "415-829-8998",
+        "website": "https://www.uniteddumplingssf.com",
+        "neighborhood": "Bernal Heights",
+        "notable": ""
+      },
+      {
+        "name": "Cocina Mamá Cholita",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Mexican restaurant",
+        "description": "Highly rated Bernal Heights newcomer serving Mexican cuisine for lunch and dinner with an outstanding 4.8-star rating on Yelp.",
+        "address": "3321 Mission St",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Bernal Heights",
+        "notable": "New"
+      },
+      {
+        "name": "Shokudou",
+        "cuisineGroup": "Asian",
+        "type": "Japanese restaurant and sushi bar",
+        "description": "Hidden gem in Bernal Heights serving beautiful sushi and Japanese dishes in a serene, locally owned setting.",
+        "address": "1326 Cortland Ave",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Bernal Heights",
+        "notable": ""
+      },
+      {
+        "name": "Seafood Station",
+        "cuisineGroup": "Seafood & American",
+        "type": "Seafood boil restaurant",
+        "description": "Family-owned Bernal Heights seafood boil spot drawing strong reviews for fresh, well-seasoned boils served in a casual atmosphere.",
+        "address": "3359 Mission St",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Bernal Heights",
+        "notable": ""
+      },
+      {
+        "name": "Souvla",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Greek fast-casual restaurant",
+        "description": "Fast-casual Greek restaurant on Valencia Street serving rotisserie meats, salads, and frozen yogurt from a counter-service format.",
+        "address": "517 Valencia St",
+        "phone": "415-400-5458",
+        "website": "https://www.souvla.com",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "The Morris",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Modern American restaurant and wine bar",
+        "description": "Intimate dinner spot on Mariposa Street with a serious natural wine list and creative modern American small plates in a warm, candlelit room.",
+        "address": "2501 Mariposa St",
+        "phone": "415-612-8480",
+        "website": "https://www.themorris.com",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "Blue Plate",
+        "cuisineGroup": "Seafood & American",
+        "type": "American comfort food restaurant",
+        "description": "Long-running Bernal Heights neighborhood restaurant serving consistent American comfort classics like meatloaf and fried chicken in a casual setting.",
+        "address": "3218 Mission St",
+        "phone": "415-282-6777",
+        "website": "https://www.blueplatesf.com",
+        "neighborhood": "Bernal Heights",
+        "notable": "Landmark",
+        "reservations": "https://www.exploretock.com/blue-plate-san-francisco"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Noe's Nest Bed and Breakfast",
+        "type": "Victorian B&B",
+        "description": "Ornately decorated Victorian B&B in the Mission-Noe Valley border area, offering colorful rooms, a Mediterranean garden with fountains, and a daily buffet breakfast.",
+        "address": "1257 Guerrero St",
+        "phone": "415-821-0751",
+        "website": "https://www.noesnest.com",
+        "neighborhood": "Mission District",
+        "notable": "Landmark"
+      },
+      {
+        "name": "1906 Mission",
+        "type": "Boutique hotel",
+        "description": "Intimate 30-room boutique hotel in a post-earthquake building renovated in 2014, offering self-check-in, shared kitchen, a garden patio, and easy BART access.",
+        "address": "1906 Mission St",
+        "phone": "415-783-9914",
+        "website": "https://www.1906mission.com",
+        "neighborhood": "Mission District",
+        "notable": ""
+      }
+    ],
+    "shops": [
+      {
+        "name": "Dog Eared Books",
+        "shopGroup": "Books & Literature",
+        "type": "Independent bookstore",
+        "description": "Female-owned Mission District institution since 1992, carrying an eclectic mix of new and used books, cards, games, and magazines at 900 Valencia Street.",
+        "address": "900 Valencia St",
+        "phone": "415-282-1901",
+        "website": "https://www.dogearedbooks.com",
+        "neighborhood": "Mission District",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Adobe Books & Arts Cooperative",
+        "shopGroup": "Books & Literature",
+        "type": "Cooperative used bookstore and gallery",
+        "description": "Volunteer-run nonprofit book cooperative and gallery on 24th Street, a Mission cultural institution since 1989 now operating as a community-owned arts space.",
+        "address": "3130 24th St",
+        "phone": "415-864-3936",
+        "website": "https://www.adobebooks.com",
+        "neighborhood": "Mission District",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Medicine for Nightmares",
+        "shopGroup": "Books & Literature",
+        "type": "Independent bookstore",
+        "description": "Community-focused independent bookstore on 24th Street known for a thoughtfully curated selection and regular author events.",
+        "address": "3036 24th St",
+        "phone": "",
+        "website": "https://www.medicine4nightmares.com",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "La Mejor Bakery",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Mexican bakery",
+        "description": "San Francisco legacy business since 1993 baking traditional pan dulce and Mexican pastries from a family-owned shop at 3329 24th Street.",
+        "address": "3329 24th St",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Mission District",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Silver Sprocket",
+        "shopGroup": "Books & Literature",
+        "type": "Comic book store and publisher",
+        "description": "Independent comics shop and small press publisher on Valencia Street specializing in alternative and underground comics and zines.",
+        "address": "1018 Valencia St",
+        "phone": "",
+        "website": "https://www.silversprocket.net",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "Mission: Comics & Art",
+        "shopGroup": "Books & Literature",
+        "type": "Comic book store",
+        "description": "Independent comic book store on Mission Street serving the neighborhood's comic and art enthusiasts with new releases and back issues.",
+        "address": "2250 Mission St",
+        "phone": "415-695-1545",
+        "website": "https://www.missioncomics.com",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "Bolerium Books",
+        "shopGroup": "Books & Literature",
+        "type": "Specialty used and rare bookstore",
+        "description": "Mission District specialist in rare and scholarly books focused on labor movements, civil rights, LGBTQ history, and social justice literature.",
+        "address": "2141 Mission St, Suite 300",
+        "phone": "415-255-6400",
+        "website": "https://www.bolerium.com",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "Avedano's Holly Park Market",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Artisan butcher and market",
+        "description": "Neighborhood butcher shop and deli in Bernal Heights praised for its steak sandwiches and quality local meats, open until 6 p.m.",
+        "address": "235 Cortland Ave",
+        "phone": "415-285-6328",
+        "website": "https://www.avedanos.com",
+        "neighborhood": "Bernal Heights",
+        "notable": ""
+      },
+      {
+        "name": "Mitchell's Ice Cream",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Ice cream shop",
+        "description": "Family-owned Bernal Heights institution since 1953, celebrated for its extraordinary range of flavors including Filipino-inspired tropical varieties.",
+        "address": "688 San Jose Ave",
+        "phone": "415-648-2300",
+        "website": "https://www.mitchellsicecream.com",
+        "neighborhood": "Bernal Heights",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Fort Point Beer – Valencia",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Craft beer taproom",
+        "description": "Taproom and bottle shop from San Francisco's Fort Point Beer Company on Valencia Street, pouring a rotating selection of Bay Area craft beers.",
+        "address": "742 Valencia St",
+        "phone": "415-796-9412",
+        "website": "https://www.fortpointbeer.com",
+        "neighborhood": "Mission District",
+        "notable": ""
+      }
+    ],
+    "artEntertainment": [
+      {
+        "name": "The Chapel",
+        "venueGroup": "Music Venues",
+        "type": "Music venue and bar",
+        "description": "Historic 1914 chapel converted into one of San Francisco's most beloved mid-sized music venues on Valencia Street, hosting a diverse national and local acts calendar.",
+        "address": "777 Valencia St",
+        "phone": "415-551-5157",
+        "website": "https://www.thechapelsf.com",
+        "neighborhood": "Mission District",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Brava Theater Center",
+        "venueGroup": "Theater & Comedy",
+        "type": "Performing arts theater",
+        "description": "Mission District theater founded in 1986 and dedicated to presenting work by women, LGBTQ artists, and artists of color, with a packed calendar of performances through fall 2026.",
+        "address": "2781 24th St",
+        "phone": "415-641-7657",
+        "website": "https://www.brava.org",
+        "neighborhood": "Mission District",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Creativity Explored",
+        "venueGroup": "Art Galleries",
+        "type": "Art gallery and nonprofit studio",
+        "description": "Longstanding nonprofit Mission District gallery and studio supporting artists with developmental disabilities, open Thursday–Saturday with ongoing exhibitions through 2026.",
+        "address": "3245 16th St",
+        "phone": "415-863-2108",
+        "website": "https://www.creativityexplored.org",
+        "neighborhood": "Mission District",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Dance Mission Theater",
+        "venueGroup": "Theater & Comedy",
+        "type": "Dance theater and school",
+        "description": "Feminist and multicultural dance theater in the Mission operating since 1998, hosting around 1,500 students weekly across approximately 50 classes and regular performances.",
+        "address": "3316 24th St",
+        "phone": "415-826-4441",
+        "website": "https://www.dancemission.com",
+        "neighborhood": "Mission District",
+        "notable": "Landmark"
+      },
+      {
+        "name": "500 Capp Street Foundation",
+        "venueGroup": "Museums & Cultural",
+        "type": "Art house museum",
+        "description": "The preserved Mission District home and artwork of late conceptual artist David Ireland, open for small-group tours as a singular experience in conceptual art.",
+        "address": "500 Capp St",
+        "phone": "415-872-9240",
+        "website": "https://www.500cappstreet.org",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "Voss Gallery",
+        "venueGroup": "Art Galleries",
+        "type": "Contemporary art gallery",
+        "description": "Mission District gallery founded in 2019 featuring a dynamic exhibition program of emerging and mid-career artists.",
+        "address": "2232 Mission St",
+        "phone": "",
+        "website": "https://www.vossgallery.com",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "Brick & Mortar Music Hall",
+        "venueGroup": "Music Venues",
+        "type": "Small music venue",
+        "description": "Intimate Mission Street music hall presenting an eclectic calendar of funk, soul, jazz, rock, and hip-hop in an open, standing-room space.",
+        "address": "1710 Mission St",
+        "phone": "415-800-8782",
+        "website": "https://www.brickandmortarsf.com",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "Adobe Books Backroom Gallery",
+        "venueGroup": "Art Galleries",
+        "type": "Backroom art gallery",
+        "description": "Community gallery embedded in the Adobe Books cooperative, operating since 2001 as an important venue for emerging Bay Area artists.",
+        "address": "3130 24th St",
+        "phone": "415-864-3936",
+        "website": "https://www.adobebooks.com/gallery",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "El Rio",
+        "venueGroup": "Music Venues",
+        "type": "LGBTQ+ bar and music venue",
+        "description": "LGBTQ+ community bar and live music venue on Mission Street since 1978, committed to supporting local artists and social change.",
+        "address": "3158 Mission St",
+        "phone": "415-282-3325",
+        "website": "https://www.elriosf.com",
+        "neighborhood": "Mission District",
+        "notable": "Landmark"
+      }
+    ],
+    "gymsRecreation": [
+      {
+        "name": "Fit Bernal Fit",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Neighborhood gym",
+        "description": "Welcoming Bernal Heights flagship gym on Cortland Avenue offering open-gym weightlifting, cardio equipment, personal training, and small-group conditioning.",
+        "address": "701 Cortland Ave",
+        "phone": "",
+        "website": "https://www.fitbernalfit.com",
+        "neighborhood": "Bernal Heights",
+        "notable": ""
+      },
+      {
+        "name": "City CrossFit",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "CrossFit gym",
+        "description": "Bernal Heights CrossFit gym focused on functional fitness through scalable daily workouts, accommodating beginners and experienced athletes alike.",
+        "address": "2 Brook St",
+        "phone": "",
+        "website": "https://www.citycrossfit.com",
+        "neighborhood": "Bernal Heights",
+        "notable": ""
+      },
+      {
+        "name": "Mission YMCA",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service YMCA",
+        "description": "Community YMCA serving the Mission District and Bernal Heights with gym facilities, fitness classes, and youth programs.",
+        "address": "4080 Mission St",
+        "phone": "415-586-9622",
+        "website": "https://www.ymcasf.org",
+        "neighborhood": "Bernal Heights",
+        "notable": ""
+      },
+      {
+        "name": "Live Fit Gym – Mission",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Family-owned gym",
+        "description": "Well-equipped family-owned Mission District gym with a positive, community-minded atmosphere and certified personal trainers, open until 11 p.m.",
+        "address": "1001 Guerrero St",
+        "phone": "415-437-3292",
+        "website": "https://www.livefitgym.com",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "Fog City CF",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "CrossFit gym",
+        "description": "Newly renovated CrossFit-style gym at 1649 Valencia Street with 3,600 square feet of open training space, 26-foot ceilings, and premium Rogue equipment.",
+        "address": "1649 Valencia St",
+        "phone": "",
+        "website": "https://www.fogcitycf.com",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "Mission Yoga",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Yoga studio",
+        "description": "Community-oriented Mission District yoga studio praised for its friendly, neighborhood atmosphere and knowledgeable teachers.",
+        "address": "3876 17th St",
+        "phone": "415-503-1788",
+        "website": "https://www.missionyogasf.com",
+        "neighborhood": "Mission District",
+        "notable": ""
+      },
+      {
+        "name": "Synced Pilates",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Pilates studio",
+        "description": "Calm, focused reformer and mat Pilates studio on Mission Street offering small-group classes and private sessions in a quiet, welcoming environment.",
+        "address": "3180 Mission St",
+        "phone": "",
+        "website": "https://www.syncedpilates.com",
+        "neighborhood": "Outer Mission",
+        "notable": ""
+      },
+      {
+        "name": "Sunporch Yoga",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Yoga studio",
+        "description": "Light-filled Bernal Heights yoga studio on Cortland Avenue offering yoga and Pilates in private and semi-private sessions in a calm, supportive environment.",
+        "address": "908 Cortland Ave",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Bernal Heights",
+        "notable": ""
+      },
+      {
+        "name": "Bernal Heights Recreation Center",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "Public recreation center",
+        "description": "City-operated recreation center with an indoor gymnasium and outdoor basketball courts, open to the public for pickup games and community sports.",
+        "address": "500 Moultrie St",
+        "phone": "415-695-5007",
+        "website": "https://sfrecpark.org",
+        "neighborhood": "Bernal Heights",
+        "notable": ""
+      },
+      {
+        "name": "FTK Martial Arts Studio",
+        "venueGroup": "Martial Arts",
+        "type": "Martial arts and movement studio",
+        "description": "Minority women-owned community studio on Cortland Avenue offering Shaolin Kenpo Karate for youth alongside adult yoga, Pilates, and Qigong classes.",
+        "address": "402 Cortland Ave",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Bernal Heights",
+        "notable": ""
+      }
+    ]
+  },
+  "weather": {
+    "issuedOn": "2026-12-25",
+    "source": "National Weather Service",
+    "days": [
+      {
+        "date": "2026-12-25",
+        "high": 59,
+        "low": 50,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 5
+      },
+      {
+        "date": "2026-12-26",
+        "high": 61,
+        "low": 43,
+        "summary": "Rain",
+        "condition": "rain",
+        "precip": 100
+      },
+      {
+        "date": "2026-12-27",
+        "high": 56,
+        "low": 45,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 1
+      },
+      {
+        "date": "2026-12-28",
+        "high": 59,
+        "low": 46,
+        "summary": "Light Rain",
+        "condition": "rain",
+        "precip": 92
+      },
+      {
+        "date": "2026-12-29",
+        "high": 59,
+        "low": 49,
+        "summary": "Light Rain then Showers And Thunderstorms",
+        "condition": "storm",
+        "precip": 100
+      },
+      {
+        "date": "2026-12-30",
+        "high": 61,
+        "low": 49,
+        "summary": "Light Rain",
+        "condition": "rain",
+        "precip": 97
+      },
+      {
+        "date": "2026-12-31",
+        "high": 59,
+        "low": 46,
+        "summary": "Light Rain",
+        "condition": "rain",
+        "precip": 96
+      }
+    ]
+  }
+}

@@ -1,0 +1,764 @@
+{
+  "clusterSlug": "presidio-richmond",
+  "clusterName": "Presidio & Richmond",
+  "weekOf": "2026-12-25",
+  "topStories": [
+    {
+      "headline": "King Tides Shut Fort Point and Presidio Coastal Roads Through Christmas",
+      "dek": "El Niño-amplified flooding has closed Fort Point National Historic Site, Marine Drive, and Long Avenue through December 26, with a National Weather Service coastal flood warning in effect.",
+      "body": "Fort Point National Historic Site and the Presidio's northern coastal roads — Marine Drive and Long Avenue — are closed from December 22 through December 26 after the Golden Gate National Recreation Area warned that this year's king tides, the highest of the season, are expected to bring moderate to extreme flooding along the Presidio shoreline.\n\nThe closure is compounded by El Niño conditions that have already pushed bay water levels roughly a foot above normal tide predictions. The National Park Service said 25-foot waves and strong rip currents will affect swimming, surfing, and tide-pooling areas, and urged the public to avoid flooded roads and parking lots and to follow posted safety signs.\n\nA National Weather Service coastal flood warning runs from noon Wednesday, December 23, through 3 p.m. Saturday, December 26, with the highest tide of the stretch expected Saturday afternoon. The closure affects one of San Francisco's most popular waterfront landmarks and comes during the busy holiday travel week, though the Golden Gate Bridge itself and the broader Presidio remain open.\n\nSeparately, Long Avenue — the tree-lined road cyclists use to reach the bridge span — has been closed since December 14 for a eucalyptus-removal project. Visitors planning holiday walks or rides to Fort Point should check the GGNRA alerts page before heading out.",
+      "sourceUrl": "https://www.kqed.org/news/12115376/san-franciscos-fort-point-and-presidios-coastal-roads-to-close-for-king-tides",
+      "sourceName": "KQED",
+      "tags": [
+        "Presidio",
+        "Fort Point",
+        "king tides",
+        "NPS",
+        "weather"
+      ]
+    },
+    {
+      "headline": "Presidio Trust Names New CEO After Nationwide Search",
+      "dek": "Adam Van de Water, currently executive director of the Transbay Joint Powers Authority, will take the helm of the federal agency that stewards the Presidio national park site starting in late February.",
+      "body": "The Presidio Trust Board of Directors announced on December 17 that Adam Van de Water has been selected as the independent federal agency's next chief executive officer, following a national search that drew 40 candidates. Van de Water, 53, currently leads the Transbay Joint Powers Authority, which manages the Salesforce Transit Center and its rooftop park in downtown San Francisco.\n\nHe will succeed Jean Fraser, who has served as CEO for a decade and is retiring. Van de Water is expected to start in late February 2027 and plans to move to the Presidio when he does. Presidio Trust Board Chair Lynne Benioff cited his more than 25 years managing complex public projects and assets in announcing the selection.\n\nThe appointment lands at a consequential moment for the park. The Presidio is one of the competing sites for President Trump's proposed U.S. Space Academy — a presidential commission was due to submit its location recommendations to the White House on December 26. California's proposal envisions the Presidio as the academy's flagship campus, with NASA's Ames Research Center providing specialized facilities and UC campuses offering advanced study; the state has projected an inaugural class in fall 2028. Final site selection, however, requires presidential approval and congressional authorization.\n\nInterim leadership at the Transbay Joint Powers Authority will fall to Kathleen Kelly, effective January 29, 2027, as that agency conducts its own nationwide search for permanent leadership.",
+      "sourceUrl": "https://presidio.gov/about/press/adam-van-de-water-selected-as-the-presidio-trusts-next-chief-executive-officer",
+      "sourceName": "Presidio Trust",
+      "tags": [
+        "Presidio",
+        "Presidio Trust",
+        "leadership",
+        "Space Academy"
+      ]
+    },
+    {
+      "headline": "Geary Boulevard Construction Resumes After Holiday Break, Bringing Lasting Street Changes to the Richmond",
+      "dek": "The $48 million SFMTA project along Geary Boulevard is pausing for the holidays and picking back up the week of December 28, with bus stop moves and roadwork between 27th and 32nd avenues continuing into early 2028.",
+      "body": "Residents and Muni riders along Geary Boulevard should know that the SFMTA's Geary Boulevard Improvement Project is active between 27th and 32nd avenues, with no work scheduled December 25 through January 3 out of respect for the holiday moratorium near busy commercial blocks. Construction picks back up the week of December 28 and runs through January 8, with traffic signal work, drainage work, and bus pad installation at multiple intersections.\n\nThe $48 million project is on track for completion in early 2028. When finished, it will add bus bulbouts, repave the roadway, upgrade traffic signals, plant about 50 new trees, and paint the existing transit lanes red — changes that District 1 Supervisor Connie Chan highlighted in a December 17 column in the Richmond Review. Chan also noted that the San Francisco Public Utilities Commission completed two years of sewer and water main upgrades beneath Geary ahead of schedule last month, and that crews installed roughly 1.5 miles of fiber-optic conduit to support future transit-signal improvements for the 38-Geary line.\n\nDuring active construction weeks, the inbound 38 Geary stop at 32nd Avenue is temporarily relocated to 30th Avenue, and the inbound stop at 28th Avenue is shifted toward 29th Avenue. Drivers should expect lane modifications and brief vibrations during sidewalk and roadway excavation. Riders and merchants with questions can email ImproveGeary@SFMTA.com or call 415-646-2300.",
+      "sourceUrl": "https://www.sfmta.com/projects/geary-boulevard-improvement-project",
+      "sourceName": "SFMTA",
+      "tags": [
+        "Geary Boulevard",
+        "Inner Richmond",
+        "Outer Richmond",
+        "SFMTA",
+        "construction",
+        "38 Geary"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Panto in the Presidio: Alice in Wonderland — Final Weekend",
+      "startDate": "2026-12-25",
+      "date": "Through Sunday, December 27",
+      "time": "Various times",
+      "location": "Presidio Theatre, Presidio of San Francisco",
+      "description": "The Presidio Theatre's holiday panto runs through December 27, sending Alice into a topsy-turvy San Francisco Wonderland with pop songs, colorful characters, and audience participation. Check the Presidio Theatre website for specific show times and tickets.",
+      "sourceUrl": "https://presidio.gov/about/press/celebrate-the-holidays-at-the-presidio-of-san-francisco-2",
+      "sourceName": "Presidio Trust"
+    },
+    {
+      "title": "Fort Point History Talks — Daily at Fort Point National Historic Site",
+      "startDate": "2026-12-26",
+      "date": "Saturday, December 26 and Sunday, December 27",
+      "time": "11:30 AM",
+      "location": "Fort Point National Historic Site, Presidio (note: check closure status through Dec. 26 before visiting)",
+      "description": "NPS park rangers give 15-minute history talks at Fort Point's entrance daily at 11:30 a.m. The site is closed through December 26 due to king tides; visitors should confirm reopening before planning a trip.",
+      "sourceUrl": "https://www.parksconservancy.org/parks/presidio-san-francisco",
+      "sourceName": "Golden Gate National Parks Conservancy"
+    },
+    {
+      "title": "250 Years on the Presidio — Ranger Talk at Presidio Tunnel Tops",
+      "startDate": "2026-12-27",
+      "date": "Sunday, December 27",
+      "time": "11:00 AM",
+      "location": "Presidio Tunnel Tops, Presidio of San Francisco",
+      "description": "An NPS park ranger presents a one-hour talk exploring the Presidio's 250-year history at the Campfire Circle at Presidio Tunnel Tops. Free and open to all.",
+      "sourceUrl": "https://www.parksconservancy.org/parks/presidio-san-francisco",
+      "sourceName": "Golden Gate National Parks Conservancy"
+    },
+    {
+      "title": "One Richmond Neighborhood Cleanup",
+      "startDate": "2027-01-07",
+      "date": "Thursday, January 7",
+      "time": "3:30 PM",
+      "location": "802 Clement Street, Inner Richmond",
+      "description": "One Richmond hosts its monthly First Thursday cleanup along Clement Street. Supplies are provided — all are welcome to lend a hand and help keep the neighborhood vibrant.",
+      "sourceUrl": "https://richmondsf.org/event/one-richmond-cleanup/2027-01-07/",
+      "sourceName": "One Richmond"
+    },
+    {
+      "title": "Legion of Honor Free First Tuesday",
+      "startDate": "2027-01-05",
+      "date": "Tuesday, January 5",
+      "time": "9:30 AM",
+      "location": "Legion of Honor, Lincoln Park, Richmond District",
+      "description": "The Legion of Honor museum offers free admission on the first Tuesday of each month. The January 5 free day is a good opportunity to visit the museum's current exhibitions without charge.",
+      "sourceUrl": "https://projectsf.com/san-francisco-events-january-2027/",
+      "sourceName": "ProjectSF"
+    },
+    {
+      "title": "Richmond District Lunar New Year Good Luck Parade & Night Market 2027",
+      "startDate": "2027-01-23",
+      "date": "Saturday, January 23",
+      "time": "3:00 PM",
+      "location": "Balboa Street, 34th to 40th Avenue, Outer Richmond",
+      "description": "The Richmond District's annual Lunar New Year celebration returns to Balboa Street from 3 to 8 p.m., welcoming the Year of the Sheep with a parade, night market, performances, food, and local businesses across six blocks.",
+      "sourceUrl": "https://richmondsf.org/event/lunar-new-year-2027/",
+      "sourceName": "One Richmond"
+    }
+  ],
+  "moreNews": [
+    {
+      "headline": "New Plant and Art Shop Opens on Clement Street at Third Avenue",
+      "body": "A store called Public Land — described as a plant, art, and homegoods shop — opened at the corner of Clement Street and Third Avenue in the Inner Richmond, the Richmond Review reported December 20. The opening adds to a wave of new independent businesses on Clement Street this year, which has also seen the arrival of Rose Pizzeria, a gluten-free Italian spot called Clementina, a Japanese matcha and Filipino-inspired coffee café called Kissaten Hi-Fi, and a neighborhood kitchen-goods shop called Kitchen Commons in the former Spanish Table space.",
+      "sourceUrl": "https://richmondsunsetnews.com/2026/12/20/everything-nice-city-and-nature-meet-at-public-land/",
+      "sourceName": "Richmond Review/Sunset Beacon",
+      "tags": [
+        "Inner Richmond",
+        "Clement Street",
+        "small business",
+        "retail"
+      ]
+    },
+    {
+      "headline": "Planning Commission Approves Formula Retail on Geary Boulevard Commercial Strip",
+      "body": "San Francisco's Planning Commission approved a formula retail business in the Geary Boulevard Neighborhood Commercial Zoning District — the stretch running between Masonic and 28th avenues — earlier this month, Mission Local reported December 23. The approval is notable because formula retail (chain businesses) requires conditional-use authorization in neighborhood commercial zones. The specific business approved was not named in the report.",
+      "sourceUrl": "https://missionlocal.org/2026/12/richmond-buzz-geary-improvements-have-started-and-a-georgian-restaurant-will-open-soon/",
+      "sourceName": "Mission Local",
+      "tags": [
+        "Inner Richmond",
+        "Geary Boulevard",
+        "Planning Commission",
+        "retail"
+      ]
+    },
+    {
+      "headline": "Georgian Restaurant Coming to the Richmond District in January",
+      "body": "A Georgian restaurant is preparing to open in the Richmond District next month, according to Mission Local's December 23 Richmond Buzz column. No name or exact address was given in the available report, but the opening would add another international dining option to a neighborhood that has seen significant restaurant activity throughout 2026.",
+      "sourceUrl": "https://missionlocal.org/2026/12/richmond-buzz-geary-improvements-have-started-and-a-georgian-restaurant-will-open-soon/",
+      "sourceName": "Mission Local",
+      "tags": [
+        "Richmond District",
+        "restaurants",
+        "food"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "San Francisco's Fort Point and Presidio's Coastal Roads to Close for King Tides",
+      "url": "https://www.kqed.org/news/12115376/san-franciscos-fort-point-and-presidios-coastal-roads-to-close-for-king-tides",
+      "publication": "KQED"
+    },
+    {
+      "title": "S.F. waterfront landmark to close ahead of king tides",
+      "url": "https://www.sfchronicle.com/bayarea/article/king-tide-fort-point-closure-22592283.php",
+      "publication": "San Francisco Chronicle"
+    },
+    {
+      "title": "Fort Point National Historic Site — Closure Notice",
+      "url": "https://presidio.gov/explore/attractions/fort-point-national-historic-site",
+      "publication": "Presidio Trust / NPS"
+    },
+    {
+      "title": "Adam Van de Water Selected as the Presidio Trust's Next CEO",
+      "url": "https://presidio.gov/about/press/adam-van-de-water-selected-as-the-presidio-trusts-next-chief-executive-officer",
+      "publication": "Presidio Trust"
+    },
+    {
+      "title": "Presidio Trust names longtime Bay Area civic development exec as new CEO",
+      "url": "https://www.sfchronicle.com/sf/article/presidio-trust-new-ceo-22586372.php",
+      "publication": "San Francisco Chronicle"
+    },
+    {
+      "title": "Interim executive director named for SF Salesforce Transit Center and Park",
+      "url": "https://localnewsmatters.org/2026/12/20/interim-executive-director-named-for-sf-salesforce-transit-center-and-park/",
+      "publication": "Local News Matters"
+    },
+    {
+      "title": "California pitches San Francisco's Presidio for U.S. Space Academy",
+      "url": "https://www.sfchronicle.com/bayarea/article/presidio-space-academy-uc-22541717.php",
+      "publication": "San Francisco Chronicle"
+    },
+    {
+      "title": "Geary Boulevard Improvement Project",
+      "url": "https://www.sfmta.com/projects/geary-boulevard-improvement-project",
+      "publication": "SFMTA"
+    },
+    {
+      "title": "Geary Blvd Improvement Project Construction Forecast: 12-28-26 to 1-8-27",
+      "url": "https://www.sfmta.com/project-updates/geary-blvd-improvement-project-construction-forecast-12-28-26-1-8-27",
+      "publication": "SFMTA"
+    },
+    {
+      "title": "City Hall: Connie Chan",
+      "url": "https://richmondsunsetnews.com/2026/12/17/city-hall-connie-chan-70/",
+      "publication": "Richmond Review/Sunset Beacon"
+    },
+    {
+      "title": "Everything Nice: City and Nature Meet at Public Land",
+      "url": "https://richmondsunsetnews.com/2026/12/20/everything-nice-city-and-nature-meet-at-public-land/",
+      "publication": "Richmond Review/Sunset Beacon"
+    },
+    {
+      "title": "Richmond Buzz: Geary improvements have started, and a Georgian restaurant will open soon",
+      "url": "https://missionlocal.org/2026/12/richmond-buzz-geary-improvements-have-started-and-a-georgian-restaurant-will-open-soon/",
+      "publication": "Mission Local"
+    },
+    {
+      "title": "Celebrate the Holidays at the Presidio of San Francisco",
+      "url": "https://presidio.gov/about/press/celebrate-the-holidays-at-the-presidio-of-san-francisco-2",
+      "publication": "Presidio Trust"
+    },
+    {
+      "title": "Presidio of San Francisco — Events Calendar",
+      "url": "https://www.parksconservancy.org/parks/presidio-san-francisco",
+      "publication": "Golden Gate National Parks Conservancy"
+    },
+    {
+      "title": "Richmond District Lunar New Year Good Luck Parade & Night Market 2027",
+      "url": "https://richmondsf.org/event/lunar-new-year-2027/",
+      "publication": "One Richmond"
+    },
+    {
+      "title": "One Richmond Cleanup — January 7, 2027",
+      "url": "https://richmondsf.org/event/one-richmond-cleanup/2027-01-07/",
+      "publication": "One Richmond"
+    },
+    {
+      "title": "San Francisco Events in January 2027",
+      "url": "https://projectsf.com/san-francisco-events-january-2027/",
+      "publication": "ProjectSF"
+    }
+  ],
+  "directory": {
+    "restaurants": [
+      {
+        "name": "Burma Superstar",
+        "cuisineGroup": "Asian",
+        "type": "Burmese restaurant",
+        "description": "The original 1992 Inner Richmond location that popularized Burmese cuisine in San Francisco, famous for its tea leaf salad and perpetual lines.",
+        "address": "309 Clement St",
+        "phone": "(415) 387-2147",
+        "website": "https://www.burmasuperstar.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "Landmark",
+        "reservations": "https://www.sevenrooms.com/waitlist/burmasuperstar"
+      },
+      {
+        "name": "Mandalay Restaurant",
+        "cuisineGroup": "Asian",
+        "type": "Burmese restaurant",
+        "description": "San Francisco's oldest running Burmese restaurant, open since 1984 and named a James Beard America's Classic in 2024.",
+        "address": "4348 California St",
+        "phone": "(415) 386-3896",
+        "website": "https://www.mandalaysf.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Dalida",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Eastern Mediterranean restaurant",
+        "description": "Upscale Eastern Mediterranean dining in the Presidio's Main Post, with a porch overlooking the parade lawn stretching toward Alcatraz.",
+        "address": "101 Montgomery St, Ste 100",
+        "phone": "(415) 237-1999",
+        "website": "https://www.dalidasf.com",
+        "neighborhood": "Presidio",
+        "notable": ""
+      },
+      {
+        "name": "Kitchen Istanbul",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Turkish restaurant and wine bar",
+        "description": "A beloved Inner Richmond Turkish restaurant celebrated by sommeliers for its impeccable natural wine list and Eastern Mediterranean cooking.",
+        "address": "349 Clement St",
+        "phone": "(415) 753-9479",
+        "website": "https://www.kitchenistanbulsf.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/kitchen-istanbul-reservations-san-francisco?restref=17095&ot_source=Restaurant+website"
+      },
+      {
+        "name": "Lokma",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "California-Turkish restaurant",
+        "description": "Cozy Outer Richmond spot serving a modern California-Turkish menu of shared plates in a brick-walled dining room with excellent brunch on weekends.",
+        "address": "1801 Clement St",
+        "phone": "(415) 702-6263",
+        "website": "https://www.lokmasf.com",
+        "neighborhood": "Outer Richmond",
+        "notable": "",
+        "reservations": "https://www.opentable.com/booking/experiences-availability?experienceId=250956&restref=1010332&rid=1010332"
+      },
+      {
+        "name": "Aziza",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Moroccan restaurant",
+        "description": "Acclaimed Moroccan restaurant on Geary Boulevard serving inventive contemporary Moroccan cuisine in an elegant, warmly lit setting.",
+        "address": "5800 Geary Blvd",
+        "phone": "(415) 682-4196",
+        "website": "https://www.azizasf.com",
+        "neighborhood": "Outer Richmond",
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/r/aziza-san-francisco?avt=eyJ2IjoyLCJtIjowLCJwIjowLCJzIjowLCJuIjowfQ&p=2&sd=2026-02-05T19%3A00%3A00"
+      },
+      {
+        "name": "Bella Trattoria",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Southern Italian trattoria",
+        "description": "Long-running Inner Richmond Italian restaurant specializing in cucina napolitana, with housemade pastas and a loyal neighborhood following since 1996.",
+        "address": "3854 Geary Blvd",
+        "phone": "(415) 221-0305",
+        "website": "https://www.bellatrattoriasf.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/r/bella-trattoria-italiana-san-francisco?avt=eyJ2IjoyLCJtIjowLCJwIjowLCJzIjowLCJuIjowfQ&p=2&sd=2026-03-11T19%3A00%3A00"
+      },
+      {
+        "name": "Fiorella",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Wood-fired pizza restaurant",
+        "description": "Neighborhood Italian wine bar and pizzeria known for blistered wood-fired pies and a lively Outer Richmond dining room.",
+        "address": "2339 Clement St",
+        "phone": "(415) 340-3049",
+        "website": "https://www.fiorella-sf.com",
+        "neighborhood": "Outer Richmond",
+        "notable": "",
+        "reservations": "https://www.opentable.com/private-dining/restaurant/1035556/spaces/3d606cae-6fa4-4164-980e-8301f94dc950?correlationId=5262077e-075f-419f-9dcb-86fc66aebb72"
+      },
+      {
+        "name": "Rose Pizzeria",
+        "cuisineGroup": "Pizza & Sandwiches",
+        "type": "Cal-Ital pizzeria",
+        "description": "Berkeley's nationally acclaimed pizzeria opened its first San Francisco outpost at the east end of Clement Street in April 2026, serving Neapolitan and Roman-style pies daily.",
+        "address": "1 Clement St",
+        "phone": "",
+        "website": "https://www.rosepizzeria.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "New"
+      },
+      {
+        "name": "Pizzetta 211",
+        "cuisineGroup": "Pizza & Sandwiches",
+        "type": "Artisan pizza restaurant",
+        "description": "Small, much-loved Outer Richmond pizzeria serving a short rotating menu of thin-crust seasonal pies in an intimate space with outdoor parklet seating.",
+        "address": "211 23rd Ave",
+        "phone": "(415) 379-9880",
+        "website": "https://www.pizzetta211.com",
+        "neighborhood": "Outer Richmond",
+        "notable": "Landmark"
+      },
+      {
+        "name": "B Star",
+        "cuisineGroup": "Asian",
+        "type": "Burmese fusion restaurant",
+        "description": "Burma Superstar's sister restaurant offering a more eclectic, fusion-forward Burmese menu in a slightly more relaxed setting on Clement Street.",
+        "address": "127 Clement St",
+        "phone": "(415) 933-9900",
+        "website": "https://www.bstarbar.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "",
+        "reservations": "https://www.opentable.com/b-star-bar"
+      },
+      {
+        "name": "Mamahuhu",
+        "cuisineGroup": "Asian",
+        "type": "Chinese-American fast casual",
+        "description": "Bright and popular Clement Street spot serving approachable, flavor-forward Chinese-American dishes including mapo tofu and mala cucumbers.",
+        "address": "401 Clement St",
+        "phone": "(415) 742-5805",
+        "website": "https://www.mamahuhu.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Hokkaido Sashimi Marketplace",
+        "cuisineGroup": "Seafood & American",
+        "type": "Japanese sashimi and sushi counter",
+        "description": "Inner Richmond counter serving fresh sashimi and to-go sushi rolls, a popular stop before a picnic in Golden Gate Park.",
+        "address": "429 Clement St",
+        "phone": "(415) 379-8380",
+        "website": "https://www.hokkaidosashimimarketplace.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Hard Knox Cafe",
+        "cuisineGroup": "Seafood & American",
+        "type": "Southern comfort food diner",
+        "description": "Casual Outer Richmond diner serving Southern staples—fried chicken, cornbread muffins, and daily brunch until 3 p.m.—at honest prices.",
+        "address": "2448 Clement St",
+        "phone": "(415) 404-5765",
+        "website": "https://www.hardknoxcafe.com",
+        "neighborhood": "Outer Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Kissaten Hi-Fi",
+        "cuisineGroup": "Coffee & Cafés",
+        "type": "Japanese-style kissaten café",
+        "description": "New Inner Richmond café rooted in the Japanese kissaten tradition, serving single-cultivar matcha and Filipino-inspired coffee in a slow, intentional setting.",
+        "address": "189 Sixth Ave",
+        "phone": "",
+        "website": "https://www.kissatenhifi.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "New"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Inn at the Presidio",
+        "type": "Historic boutique inn",
+        "description": "The first hotel to open inside the Presidio national park site, housed in a beautifully restored 1903 Georgian Revival building with bay-view suites, complimentary breakfast, and evening wine receptions.",
+        "address": "42 Moraga Ave",
+        "phone": "(415) 800-7356",
+        "website": "https://www.innatthepresidio.com",
+        "neighborhood": "Presidio",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Lodge at the Presidio",
+        "type": "Boutique hotel",
+        "description": "Historic barracks building converted into a contemporary 42-room hotel on the Presidio's Main Post, offering free breakfast, forest and bay views, and a shuttle downtown.",
+        "address": "105 Montgomery St",
+        "phone": "(415) 561-1234",
+        "website": "https://www.lodgeatthepresidio.com",
+        "neighborhood": "Presidio",
+        "notable": ""
+      },
+      {
+        "name": "Geary Parkway Motel",
+        "type": "Motel",
+        "description": "Renovated 20-room motel on Geary Boulevard offering free to-go breakfast and on-site parking within walking distance of Golden Gate Park.",
+        "address": "4750 Geary Blvd",
+        "phone": "(415) 752-4406",
+        "website": "https://www.gearyparkwaymotel.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      }
+    ],
+    "shops": [
+      {
+        "name": "Green Apple Books",
+        "shopGroup": "Books & Literature",
+        "type": "Independent bookstore",
+        "description": "Iconic Richmond District bookstore founded in 1967, stocking new and used titles across 8,000 square feet at the corner of Clement and Sixth Avenue.",
+        "address": "506 Clement St",
+        "phone": "(415) 387-2272",
+        "website": "https://www.greenapplebooks.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Park Life",
+        "shopGroup": "Art Supplies & Hobby",
+        "type": "Design store and art gallery",
+        "description": "Inner Richmond design store and rotating gallery selling art books, locally made goods, prints, apparel, and limited-edition artist collaborations.",
+        "address": "220 Clement St",
+        "phone": "(415) 386-7275",
+        "website": "https://www.parklifestore.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Foggy Notion",
+        "shopGroup": "Home & Gifts",
+        "type": "Gift and home décor boutique",
+        "description": "Inviting Clement Street boutique selling handcrafted ceramics, stationery, and locally made gifts with a warm, artisan-focused curation.",
+        "address": "124 Clement St",
+        "phone": "(415) 933-6750",
+        "website": "https://www.foggynotionsf.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Gaslight & Shadows Antiques",
+        "shopGroup": "Home & Gifts",
+        "type": "Antique shop",
+        "description": "Outer Richmond antique shop on Clement Street with a passionately curated selection of vintage objects and collectibles.",
+        "address": "2459 Clement St",
+        "phone": "(415) 387-0633",
+        "website": "https://www.gaslightandshadows.com",
+        "neighborhood": "Outer Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Nijiya Market",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Japanese grocery market",
+        "description": "Well-stocked Japanese supermarket carrying fresh sushi-grade fish, Japanese pantry staples, and prepared foods popular with the neighborhood's Japanese community.",
+        "address": "1737 Post St",
+        "phone": "(415) 563-5901",
+        "website": "https://www.nijiya.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "New May Wah Supermarket",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Asian grocery supermarket",
+        "description": "Large Asian grocery destination on Clement Street with an extensive range of Chinese, Southeast Asian, and other imported pantry items.",
+        "address": "719 Clement St",
+        "phone": "(415) 221-9826",
+        "website": "https://www.newmaywah.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Jane Consignment",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Consignment clothing boutique",
+        "description": "Outer Richmond consignment shop on Clement Street carrying quality pre-owned women's clothing and accessories.",
+        "address": "2483 Clement St",
+        "phone": "(415) 750-0878",
+        "website": "https://www.janeconsignment.com",
+        "neighborhood": "Outer Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Love Street Vintage",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Vintage clothing boutique",
+        "description": "Curated vintage clothing boutique on Clement Street carrying a wide selection of women's vintage apparel and accessories.",
+        "address": "2468 Clement St",
+        "phone": "(415) 752-1200",
+        "website": "https://www.lovestreetvintageclothing.com",
+        "neighborhood": "Outer Richmond",
+        "notable": ""
+      }
+    ],
+    "artEntertainment": [
+      {
+        "name": "Walt Disney Family Museum",
+        "venueGroup": "Museums & Cultural",
+        "type": "Biographical art and history museum",
+        "description": "Forty-thousand-square-foot museum in the Presidio dedicated to the life and legacy of Walt Disney, with ten interactive galleries, Disney film screenings, and a new exhibition opening October 23 tracing artist Eyvind Earle's career.",
+        "address": "104 Montgomery St",
+        "phone": "(415) 345-6800",
+        "website": "https://www.waltdisney.org",
+        "neighborhood": "Presidio",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Legion of Honor",
+        "venueGroup": "Museums & Cultural",
+        "type": "Fine arts museum",
+        "description": "Beaux-Arts museum in Lincoln Park founded in 1924, housing 6,000 years of European art, over 70 Rodin sculptures, and one of the largest prints-and-drawings collections in the country.",
+        "address": "100 34th Ave",
+        "phone": "(415) 750-3600",
+        "website": "https://legionofhonor.famsf.org",
+        "neighborhood": "Sea Cliff / Lincoln Park",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Park Life Gallery",
+        "venueGroup": "Art Galleries",
+        "type": "Contemporary art gallery and design store",
+        "description": "Inner Richmond gallery space behind the Park Life store mounting rotating exhibitions of local and national artists, with about ten shows per year.",
+        "address": "220 Clement St",
+        "phone": "(415) 386-7275",
+        "website": "https://www.parklifestore.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Avenue 12 Gallery",
+        "venueGroup": "Art Galleries",
+        "type": "Contemporary art gallery",
+        "description": "Small Inner Richmond gallery active in the Bay Area arts community, exhibiting local artists and Bay Area subject matter.",
+        "address": "1175 12th Ave",
+        "phone": "(415) 564-1200",
+        "website": "https://www.avenue12gallery.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Andy Goldsworthy Sculpture Trail",
+        "venueGroup": "Art Galleries",
+        "type": "Outdoor site-specific sculpture collection",
+        "description": "Four permanent works by British sculptor Andy Goldsworthy installed across the Presidio—Wood Line, Spire, Earth Wall, and Tree Fall—all freely accessible on foot.",
+        "address": "Presidio of San Francisco",
+        "phone": "(415) 561-4323",
+        "website": "https://presidio.gov",
+        "neighborhood": "Presidio",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Presidio Officers' Club",
+        "venueGroup": "Museums & Cultural",
+        "type": "History museum and cultural center",
+        "description": "One of the oldest buildings in San Francisco, the adobe-walled Officers' Club on the Presidio's Main Post houses free museum galleries exploring the site's 250-year history.",
+        "address": "50 Moraga Ave",
+        "phone": "(415) 561-4400",
+        "website": "https://presidio.gov/explore/attractions/presidio-officers-club",
+        "neighborhood": "Presidio",
+        "notable": "Landmark"
+      }
+    ],
+    "gymsRecreation": [
+      {
+        "name": "Richmond District YMCA",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service community gym",
+        "description": "Full-service YMCA branch in the Inner Richmond offering cardio equipment, weight rooms, yoga classes, and youth programs for the neighborhood.",
+        "address": "360 18th Ave",
+        "phone": "(415) 666-9622",
+        "website": "https://www.ymcasf.org/location/richmond-district-ymca",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Presidio Community YMCA",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Community gym and aquatics center",
+        "description": "YMCA branch inside the Presidio offering fitness classes, youth programs, and access to the Letterman Aquatics Center pool.",
+        "address": "63 Funston Ave",
+        "phone": "(415) 447-9622",
+        "website": "https://www.ymcasf.org/location/presidio-community-ymca",
+        "neighborhood": "Presidio",
+        "notable": ""
+      },
+      {
+        "name": "Folk Yoga Richmond",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Community yoga studio",
+        "description": "Intimate yoga studio at 182 Sixth Avenue offering vinyasa flow, power flow, prenatal yoga, and $15 community classes as part of San Francisco's largest locally owned yoga network.",
+        "address": "182 6th Ave",
+        "phone": "(415) 742-5880",
+        "website": "https://www.folksf.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Hot Yoga Plus",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Hot yoga and pilates studio",
+        "description": "Outer Richmond studio on Geary Boulevard specializing in Bikram 26&2 yoga and Inferno Hot Pilates in a heated environment.",
+        "address": "5644 Geary Blvd",
+        "phone": "(415) 831-8889",
+        "website": "https://www.hotyogaplus.com",
+        "neighborhood": "Outer Richmond",
+        "notable": ""
+      },
+      {
+        "name": "The Yoga Shala SF – Balboa Street",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Heated vinyasa yoga studio",
+        "description": "Richmond-area heated vinyasa yoga studio on Balboa Street, created for practitioners to thrive through consistent, community-oriented practice.",
+        "address": "2010 Balboa St",
+        "phone": "(415) 800-8464",
+        "website": "https://www.theyogashalasf.com",
+        "neighborhood": "Outer Richmond",
+        "notable": ""
+      },
+      {
+        "name": "F45 Training",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "High-intensity functional training gym",
+        "description": "Franchise functional fitness studio on Geary Boulevard offering fast-paced group circuit workouts with attentive form coaching.",
+        "address": "2675 Geary Blvd",
+        "phone": "(415) 813-5545",
+        "website": "https://f45training.com/sanfranciscorichmond",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Live Fit Gym – Inner Richmond",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Independent gym with group fitness",
+        "description": "Community gym at Arguello Boulevard offering strength training, power flow yoga, and fitness classes led by instructors including a licensed doctor of physical therapy.",
+        "address": "403 Arguello Blvd",
+        "phone": "(415) 702-7003",
+        "website": "https://www.livefitgym.com",
+        "neighborhood": "Inner Richmond",
+        "notable": ""
+      },
+      {
+        "name": "Presidio Golf Course",
+        "venueGroup": "Sports & Courts",
+        "type": "Public golf course",
+        "description": "Consistently ranked among the nation's top public courses, this 18-hole championship layout winds through eucalyptus and Monterey pine in the Presidio national park.",
+        "address": "300 Finley Rd",
+        "phone": "(415) 561-4661",
+        "website": "https://www.presidiogolf.com",
+        "neighborhood": "Presidio",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Golden Gate Park",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "Urban park",
+        "description": "More than 1,000 acres of meadows, trails, sports courts, and cultural institutions bordering the Richmond neighborhoods, used daily for running, cycling, tennis, and lawn sports.",
+        "address": "501 Stanyan St",
+        "phone": "(415) 831-2700",
+        "website": "https://www.sfrecpark.org/parks-open-spaces/golden-gate-park",
+        "neighborhood": "Inner Richmond",
+        "notable": "Landmark"
+      }
+    ]
+  },
+  "weather": {
+    "issuedOn": "2026-12-25",
+    "source": "National Weather Service",
+    "days": [
+      {
+        "date": "2026-12-25",
+        "high": 58,
+        "low": 51,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 5
+      },
+      {
+        "date": "2026-12-26",
+        "high": 61,
+        "low": 46,
+        "summary": "Rain",
+        "condition": "rain",
+        "precip": 100
+      },
+      {
+        "date": "2026-12-27",
+        "high": 56,
+        "low": 48,
+        "summary": "Sunny",
+        "condition": "sunny",
+        "precip": 1
+      },
+      {
+        "date": "2026-12-28",
+        "high": 59,
+        "low": 50,
+        "summary": "Light Rain",
+        "condition": "rain",
+        "precip": 92
+      },
+      {
+        "date": "2026-12-29",
+        "high": 59,
+        "low": 52,
+        "summary": "Rain then Showers And Thunderstorms",
+        "condition": "storm",
+        "precip": 100
+      },
+      {
+        "date": "2026-12-30",
+        "high": 60,
+        "low": 52,
+        "summary": "Light Rain",
+        "condition": "rain",
+        "precip": 97
+      },
+      {
+        "date": "2026-12-31",
+        "high": 59,
+        "low": null,
+        "summary": "Light Rain",
+        "condition": "rain",
+        "precip": 96
+      }
+    ]
+  }
+}

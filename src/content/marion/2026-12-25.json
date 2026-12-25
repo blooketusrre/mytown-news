@@ -1,0 +1,808 @@
+{
+  "clusterSlug": "marion",
+  "clusterName": "Marion",
+  "weekOf": "2026-12-25",
+  "topStories": [
+    {
+      "headline": "Marion City Schools Chief Named Ohio's 2026 Superintendent of the Year",
+      "dek": "Education Insider put Superintendent Brian Murphy on the cover of its December digital edition, citing momentum across the district he once attended as a student.",
+      "body": "Brian Murphy, who graduated from Marion Harding High School before returning in 2024 to lead the district he grew up in, has been named Ohio's 2026 Superintendent of the Year by Education Insider magazine. The December digital edition features Murphy under the headline \"From Harding Graduate to Superintendent: Building Momentum in Marion,\" according to Marion County Now.\n\nThe recognition goes beyond standardized-test results. The Marion Star reported that Murphy's plans include a school-based health center intended to give students easier access to health and wellness services on school grounds. The announcement was also framed publicly as a tribute to the more than 800 Marion City Schools employees — teachers, instructional aides, bus drivers, cooks and custodians — whose day-to-day work supports the district's gains.\n\nThe award was announced the week of December 16. Murphy's 2024 appointment brought a Harding alumnus back to run the same district he once attended as a student — a detail the magazine highlighted in its profile.",
+      "sourceUrl": "https://newsforce247.com/marions-own-brian-murphy-is-ohios-2026-superintendent-of-the-year/",
+      "sourceName": "NewsForce247 / Marion County Now",
+      "tags": [
+        "education",
+        "Marion City Schools",
+        "awards"
+      ]
+    },
+    {
+      "headline": "Council's Dec. 28 Agenda: 2027 Budget Vote, New Fire Vehicle, and a Mark Street Rezoning",
+      "dek": "Marion City Council meets Monday with a packed docket — including final action on the disputed $67.99 million spending plan — while the city remains under a state-declared fiscal emergency.",
+      "body": "Marion City Council holds its final regular meeting of the year on Monday, December 28, with an agenda that includes a vote on the city's $67.99 million proposed 2027 budget, an ordinance authorizing a new Ford F-550 Horton Type emergency medical vehicle for the Marion Fire Department, and a rezoning of a Mark Street lot from single-family high-density (R-1C) to multi-family (R-3). The agenda was posted to the city website on December 22.\n\nThe budget vote carries unresolved baggage from earlier in the month. At the December 7 committee sessions, Finance Chairman Aaron Rollins acknowledged that council was advancing the spending plan without verified reports of actual 2026 city expenditures. Budget and Finance Director Chelsea Troiano confirmed at the same session that an initial budget handout had mislabeled 2027 columns as 2026. Marion has been operating under a state-declared fiscal emergency throughout this process.\n\nAlso on the docket: an ordinance eliminating parking minimums in the city's C-4 commercial zone, which received unanimous support from both the City Planning Commission and the Zoning and Annexation Committee at prior meetings, and an ordinance committing fire levy funds to new fire station construction and apparatus upgrades. The meeting begins at 6:30 p.m. at City Hall, 233 West Center Street.",
+      "sourceUrl": "https://www.marionohio.us/AgendaCenter/City-Council-7",
+      "sourceName": "City of Marion — Agenda Center",
+      "tags": [
+        "city council",
+        "budget",
+        "fiscal emergency",
+        "zoning",
+        "fire department"
+      ]
+    },
+    {
+      "headline": "7 Brew Drive-Through Coffee Opens on Marion-Mt. Gilead Road",
+      "dek": "The national drive-through chain launched its Marion location on December 16, bringing a new quick-service coffee spot to the city's north-side corridor.",
+      "body": "7 Brew, a drive-through coffee franchise, opened a location on Marion-Mt. Gilead Road on December 16, 2026, according to Marion County Now. The opening adds a nationally recognized quick-service coffee option to that commercial corridor north of downtown.\n\n7 Brew's menu centers on espresso drinks, energy drinks and teas. The chain has expanded rapidly across the Midwest in recent years. The Marion location joins a pattern of continuing commercial development along the Mt. Gilead Road corridor.",
+      "sourceUrl": "https://marioncountynow.com/news/277772-7-brew-to-open-on-marion-mt-gilead-rd-december-16/",
+      "sourceName": "Marion County Now",
+      "tags": [
+        "business",
+        "food and drink",
+        "new opening"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Marion City Council Regular Meeting",
+      "startDate": "2026-12-28",
+      "date": "Monday, December 28",
+      "time": "6:30 PM",
+      "location": "City Hall, 233 W. Center Street, Marion",
+      "description": "Council votes on the 2027 budget, a new fire department EMS vehicle, a Mark Street rezoning, and an ordinance removing parking minimums in the C-4 commercial zone. Agenda posted December 22.",
+      "sourceUrl": "https://www.marionohio.us/AgendaCenter/City-Council-7",
+      "sourceName": "City of Marion — Agenda Center"
+    },
+    {
+      "title": "Howl at the Moon Dueling Pianos — Palace Theatre",
+      "startDate": "2027-01-08",
+      "date": "Friday–Saturday, January 8–9",
+      "time": "7:30 PM both nights",
+      "location": "Marion Palace Theatre, 276 W. Center Street, Marion",
+      "description": "The Howl at the Moon dueling-pianos show plays two nights at the historic Palace. Tickets through the box office at 740-383-2101 or marionpalace.org.",
+      "sourceUrl": "https://www.artsinohio.com/venue/408-marion-palace-theatre",
+      "sourceName": "Arts in Ohio / Marion Palace Theatre"
+    },
+    {
+      "title": "Marion Prairies and Designing a Native Garden — Public Library",
+      "startDate": "2027-01-09",
+      "date": "Saturday, January 9",
+      "time": "1:30 PM",
+      "location": "Marion Public Library, 445 E. Church Street, Marion",
+      "description": "James Anderson of Marion County Parks and Alison Mayer of North Central Ohio Pollinator Pathways lead a free program on local prairies and how residents can design gardens that support native wildlife.",
+      "sourceUrl": "https://marion-main-oh.whofi.com/",
+      "sourceName": "Marion Public Library Event Calendar"
+    },
+    {
+      "title": "31st Annual Marion County Motorcycle Swap Meet",
+      "startDate": "2027-01-10",
+      "date": "Sunday, January 10",
+      "time": "9:00 AM–2:00 PM",
+      "location": "Marion County Fairgrounds, 220 E. Fairground Street, Marion",
+      "description": "The long-running motorcycle parts and accessories swap meet, formerly held in Delaware, Ohio, returns to the heated facilities at the Marion County Fairgrounds for another year.",
+      "sourceUrl": "https://bubbastricitycycle.com/events/category/motorcycle-swap-meets/list/",
+      "sourceName": "Bubba's Tri-City Cycle Events"
+    },
+    {
+      "title": "Stampede Bullriding — Marion County Fairgrounds",
+      "startDate": "2027-01-15",
+      "date": "Friday, January 15",
+      "time": "7:00 PM",
+      "location": "Marion County Fairgrounds, Marion",
+      "description": "Professional bull riding comes to the Marion County Fairgrounds for a one-night event.",
+      "sourceUrl": "https://allevents.in/marion/entertainment",
+      "sourceName": "AllEvents.in Marion"
+    },
+    {
+      "title": "Steel Magnolias — Palace Theatre",
+      "startDate": "2027-01-23",
+      "date": "Saturday–Sunday, January 23–24",
+      "time": "7:30 PM Saturday / 2:00 PM Sunday",
+      "location": "Marion Palace Theatre, 276 W. Center Street, Marion",
+      "description": "The classic stage play Steel Magnolias runs for two performances at the Palace. Tickets and information at marionpalace.org or 740-383-2101.",
+      "sourceUrl": "https://www.artsinohio.com/venue/408-marion-palace-theatre",
+      "sourceName": "Arts in Ohio / Marion Palace Theatre"
+    },
+    {
+      "title": "Bennie and the Jets: The Elton John Experience — Palace Theatre",
+      "startDate": "2027-01-30",
+      "date": "Saturday, January 30",
+      "time": "7:30 PM",
+      "location": "Marion Palace Theatre, 276 W. Center Street, Marion",
+      "description": "Pianist and vocalist Greg Ransom leads this tribute show recreating the music and theatrical style of Elton John. Tickets are $30–$40 through the Palace box office, by phone at 740-383-2101, or at marionpalace.org. Sponsored by Marion Technical College.",
+      "sourceUrl": "https://wktn.com/news/bennie-the-jets-brings-the-music-and-magic-of-elton-john-to-the-marion-palace-theatre/",
+      "sourceName": "WKTN / Marion Palace Theatre"
+    }
+  ],
+  "moreNews": [
+    {
+      "headline": "City Hall and Sanitation Scaled Back for Christmas and New Year's Weeks",
+      "body": "City Hall is closed December 25 and January 1, the city announced on December 17. Sanitation collection will not run on either of those Fridays. City Hall also closes early on December 31 at 2:00 p.m., with the last trash pickup at 1:00 p.m. The Marion Senior Center is closed December 24, 25, 31 and January 1; senior transportation is suspended on those days except for dialysis appointments on December 24 and December 31.",
+      "sourceUrl": "https://www.marionohio.us/m/newsflash?cat=1",
+      "sourceName": "City of Marion News Release, December 17, 2026",
+      "tags": [
+        "city services",
+        "holiday schedule"
+      ]
+    },
+    {
+      "headline": "Ohio Magazine Names Marion a 2026 Best Hometown",
+      "body": "Ohio Magazine selected Marion as one of five Best Hometowns for 2026-27, alongside Loveland, Marietta, Massillon and Tiffin. The magazine cited downtown redevelopment, industrial heritage and the city's presidential history — particularly the Warren G. Harding sites — as central to the selection. Editors evaluated nominees across six categories including community spirit, education, entertainment and culture and heritage. Marion is featured in the Nov./Dec. 2026 print issue and will appear again in the July/Aug. 2027 issue.",
+      "sourceUrl": "https://www.ohiomagazine.com/ohio-life/article/ohio-magazine-best-hometowns-2026-27",
+      "sourceName": "Ohio Magazine",
+      "tags": [
+        "awards",
+        "community",
+        "downtown"
+      ]
+    },
+    {
+      "headline": "Council Created Special Committee in November to Investigate Financial Software Overrides",
+      "body": "At its November 23, 2026 regular meeting, Marion City Council approved Resolution 2026-028, creating a special investigative committee to examine general-ledger overrides within the city's financial management software. The resolution makes the committee's work contingent on the Ohio Auditor of State declining to conduct a requested forensic audit or to examine the override capability directly. The action is part of the broader financial transparency dispute that has followed the city into its December 28 budget vote.",
+      "sourceUrl": "https://www.marionohio.us/AgendaCenter/ViewFile/Agenda/_11232026-326",
+      "sourceName": "City of Marion — Council Agenda, November 23, 2026",
+      "tags": [
+        "city council",
+        "fiscal emergency",
+        "audit"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Marion's Own Brian Murphy Is Ohio's 2026 Superintendent of the Year",
+      "url": "https://newsforce247.com/marions-own-brian-murphy-is-ohios-2026-superintendent-of-the-year/",
+      "publication": "NewsForce247 / Marion County Now"
+    },
+    {
+      "title": "Marion City Council Agenda — December 28, 2026",
+      "url": "https://www.marionohio.us/AgendaCenter/City-Council-7",
+      "publication": "City of Marion — Agenda Center"
+    },
+    {
+      "title": "Marion City Council Agenda — November 23, 2026",
+      "url": "https://www.marionohio.us/AgendaCenter/ViewFile/Agenda/_11232026-326",
+      "publication": "City of Marion — Agenda Center"
+    },
+    {
+      "title": "Marion City Council Committee 12/7/26 Report: City Hall Admits Council Is Blind on 2027 Budget",
+      "url": "https://news.marionwatch.com/2026/12/08/marion-city-council-committee-12-7-26-report-city-hall-admits-council-is-blind-on-2027-budget-amid-unposted-new-world-payroll-and-stalled-audits/19/47/marion-news/admin/",
+      "publication": "MarionWatch.com"
+    },
+    {
+      "title": "7 Brew to Open on Marion-Mt Gilead Rd. December 16",
+      "url": "https://marioncountynow.com/news/277772-7-brew-to-open-on-marion-mt-gilead-rd-december-16/",
+      "publication": "Marion County Now"
+    },
+    {
+      "title": "City of Marion Christmas Closures and Modifications, December 17, 2026",
+      "url": "https://www.marionohio.us/m/newsflash?cat=1",
+      "publication": "City of Marion News Flash"
+    },
+    {
+      "title": "Ohio Magazine's Best Hometowns 2026-27",
+      "url": "https://www.ohiomagazine.com/ohio-life/article/ohio-magazine-best-hometowns-2026-27",
+      "publication": "Ohio Magazine"
+    },
+    {
+      "title": "Marion Public Library Event Calendar",
+      "url": "https://marion-main-oh.whofi.com/",
+      "publication": "Marion Public Library"
+    },
+    {
+      "title": "31st Annual Marion County Motorcycle Swap Meet",
+      "url": "https://bubbastricitycycle.com/events/category/motorcycle-swap-meets/list/",
+      "publication": "Bubba's Tri-City Cycle Events"
+    },
+    {
+      "title": "Marion Palace Theatre Upcoming Events",
+      "url": "https://www.artsinohio.com/venue/408-marion-palace-theatre",
+      "publication": "Arts in Ohio"
+    },
+    {
+      "title": "Bennie and The Jets Brings the Music and Magic of Elton John to the Marion Palace Theatre",
+      "url": "https://wktn.com/news/bennie-the-jets-brings-the-music-and-magic-of-elton-john-to-the-marion-palace-theatre/",
+      "publication": "WKTN"
+    },
+    {
+      "title": "Stampede Bullriding and Upcoming Entertainment Events in Marion",
+      "url": "https://allevents.in/marion/entertainment",
+      "publication": "AllEvents.in Marion"
+    }
+  ],
+  "directory": {
+    "restaurants": [
+      {
+        "name": "AttaBoys Comfort Cuisine",
+        "cuisineGroup": "Seafood & American",
+        "type": "Southern soul food restaurant",
+        "description": "Downtown Marion comfort-food destination known for Southern fried chicken, seafood gumbo, and filet mignon, located across from the Marion Palace Theatre.",
+        "address": "289 W Center St, Marion, OH 43302",
+        "phone": "(740) 914-4914",
+        "website": "https://attaboys.goto-restaurants.com",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Sansotta's Fresh Italian",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Casual Italian restaurant",
+        "description": "Build-your-own-bowl Italian spot near the Harding Memorial, serving fresh pasta, pizza, salads, and catering with a pet-friendly patio.",
+        "address": "1292 Delaware Ave, Marion, OH 43302",
+        "phone": "(740) 751-6596",
+        "website": "https://www.sansottasitalian.com",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Bucci's Italian Scratch Kitchen",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Scratch Italian restaurant & event venue",
+        "description": "Housed in the historic 1928 CD&M Interurban Station on Center Street, serving freshly made pastas, signature pizzas, and chef-driven specials with a popular brunch series.",
+        "address": "320 W Center St, Marion, OH 43302",
+        "phone": "(740) 751-4724",
+        "website": "https://www.buccisitalian.com",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Eat Greek – Marion",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Family-run Greek restaurant",
+        "description": "Locally owned family restaurant bringing authentic gyros, falafel, Greek-style fries, and baklava to Marion from scratch-made recipes.",
+        "address": "151 Edgefield Blvd, Marion, OH 43302",
+        "phone": "(740) 751-4767",
+        "website": "https://www.eatgreekohio.com",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Lazeez Grill",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Fast-casual Mediterranean restaurant",
+        "description": "Downtown Marion build-your-own bowl and pita wrap spot featuring hummus, falafel, gyro, and baklava with bar-like seating and outdoor option.",
+        "address": "121 E Church St, Marion, OH 43302",
+        "phone": "(614) 943-1383",
+        "website": "https://www.lazeezgrillohio.com",
+        "neighborhood": "Marion",
+        "notable": "New"
+      },
+      {
+        "name": "Baires Deli",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Argentinian-Italian lunch deli",
+        "description": "Downtown deli and café on S. Main Street specializing in Argentinian and Italian dishes, open weekdays for breakfast and lunch with Friday dinner service.",
+        "address": "131 S Main St, Marion, OH 43302",
+        "phone": "(740) 383-3999",
+        "website": "https://www.facebook.com/BariesRestaurant",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Carlyle's Restaurant",
+        "cuisineGroup": "Seafood & American",
+        "type": "American comfort food lunch spot",
+        "description": "Small weekday lunch destination known for specialty sandwiches, daily home-cooked specials, and made-from-scratch pies.",
+        "address": "1116 Mt Vernon Ave, Marion, OH 43302",
+        "phone": "(740) 386-6333",
+        "website": "https://carlyles.food94.com",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Iron Chef Steakhouse",
+        "cuisineGroup": "Asian",
+        "type": "Japanese hibachi steakhouse & sushi bar",
+        "description": "Traditional hibachi restaurant offering tableside teppanyaki, a full sushi menu, and a full-service bar on Mt. Vernon Avenue.",
+        "address": "1418 Mt Vernon Ave, Marion, OH 43302",
+        "phone": "(740) 223-3777",
+        "website": "https://www.facebook.com/IronChefMarion",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Shovel City Drinkery",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Upscale cocktail and bourbon bar",
+        "description": "Historic Hughs & Cleary building on N. Main Street pours over 350 whiskies (280+ bourbons), craft cocktails, and hosts rotating food trucks and live jazz and blues.",
+        "address": "181 N Main St, Marion, OH 43302",
+        "phone": "",
+        "website": "https://www.shovelcitydrinkery.com",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "G & R Tavern",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Neighborhood tavern",
+        "description": "Cash-only Waldo institution established in 1962, famous for its fried bologna sandwich, homemade pies, pizza, and salads in a classic sports-bar setting.",
+        "address": "103 N Marion St, Waldo, OH 43356",
+        "phone": "(740) 726-9685",
+        "website": "https://www.gandrtavern.com",
+        "neighborhood": "Waldo",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Waldo Sports Bar & Grill",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Sports bar and grill",
+        "description": "Neighborhood sports bar in Waldo serving classic bar food and drinks, open daily with late-night hours.",
+        "address": "306 S Marion St, Waldo, OH 43356",
+        "phone": "(740) 726-4016",
+        "website": "",
+        "neighborhood": "Waldo",
+        "notable": ""
+      },
+      {
+        "name": "House of Hunan",
+        "cuisineGroup": "Asian",
+        "type": "Chinese restaurant",
+        "description": "Long-running Chinese restaurant on Marion Waldo Road offering Hunan and Cantonese dishes for lunch and dinner.",
+        "address": "1583 Marion Waldo Rd, Marion, OH 43302",
+        "phone": "(740) 387-0032",
+        "website": "",
+        "neighborhood": "Marion",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Taco Central Bar",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Taco bar and cantina",
+        "description": "New downtown Marion taco joint praised for its wings and dips, with a bar and late-evening hours.",
+        "address": "Marion, OH 43302",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Marion",
+        "notable": "New"
+      },
+      {
+        "name": "Steve's Dakota Grill",
+        "cuisineGroup": "Seafood & American",
+        "type": "American steakhouse and grill",
+        "description": "Full-service American steakhouse and grill in Marion offering steak, seafood, and hearty comfort entrees.",
+        "address": "Marion, OH 43302",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Tackett's Southern Bar-B-Que",
+        "cuisineGroup": "Seafood & American",
+        "type": "Southern barbecue restaurant",
+        "description": "Marion barbecue spot serving slow-smoked Southern BBQ dishes.",
+        "address": "Marion, OH 43302",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Marion",
+        "notable": ""
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Holiday Inn Express & Suites Marion by IHG",
+        "type": "Chain hotel with pool",
+        "description": "Recently remodeled mid-scale hotel near the Marion County Fairgrounds with an indoor pool and hot tub, a short drive from the Harding Home.",
+        "address": "1842 Marion Mount Gilead Rd, Marion, OH 43302",
+        "phone": "",
+        "website": "https://www.ihg.com",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Country Inn & Suites by Radisson, Marion, OH",
+        "type": "Chain hotel with pool",
+        "description": "Consistently well-reviewed hotel offering an indoor pool, 24-hour business center, and free breakfast near the south side of Marion.",
+        "address": "2091 Marion Mount Gilead Rd, Marion, OH 43302",
+        "phone": "",
+        "website": "https://www.radissonhotels.com",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Wingate by Wyndham Marion",
+        "type": "Chain hotel with pool",
+        "description": "Comfortable hotel with an indoor pool, 24-hour gym, and free WiFi on James Way near major Marion employers.",
+        "address": "227 James Way, Marion, OH 43302",
+        "phone": "",
+        "website": "https://www.wyndhamhotels.com/wingate",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Comfort Inn Marion",
+        "type": "Chain hotel with pool",
+        "description": "Well-rated mid-scale hotel with indoor pool and hot tub, free breakfast, and convenient freeway access.",
+        "address": "256 James Way, Marion, OH 43302",
+        "phone": "",
+        "website": "https://www.choicehotels.com",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Baymont by Wyndham Marion, OH",
+        "type": "Chain hotel",
+        "description": "Budget-friendly hotel with free breakfast included, convenient for travelers passing through on US-30.",
+        "address": "Marion, OH 43302",
+        "phone": "",
+        "website": "https://www.wyndhamhotels.com/baymont",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "My Place Hotel–Marion, OH",
+        "type": "Extended-stay hotel",
+        "description": "Highly rated extended-stay hotel with kitchenettes in every room, popular for both short and long-term stays.",
+        "address": "Marion, OH 43302",
+        "phone": "",
+        "website": "https://www.myplacehotels.com",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "The Haven on Vine Bed & Breakfast and Retreat Center",
+        "type": "Historic bed and breakfast",
+        "description": "An 1842 Victorian home that served as an Underground Railroad station, offering three themed guest rooms with homemade breakfast, walking distance from downtown and the Harding Home.",
+        "address": "202 S Vine St, Marion, OH 43302",
+        "phone": "(740) 223-8260",
+        "website": "https://www.thehavenonvine.com",
+        "neighborhood": "Marion",
+        "notable": "Landmark"
+      }
+    ],
+    "shops": [
+      {
+        "name": "Spruce and Sparrow",
+        "shopGroup": "Home & Gifts",
+        "type": "Downtown boutique",
+        "description": "Woman-owned downtown Marion boutique carrying curated clothing, jewelry, home décor, candles, and books — opened in 2022 as part of the downtown revitalization.",
+        "address": "194 W Center St, Marion, OH 43302",
+        "phone": "(740) 566-5898",
+        "website": "https://www.spruceandsparrowmarion.com",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Elena Renee",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Gourmet food and kitchenware shop",
+        "description": "Sister store to Spruce and Sparrow on S. Main Street, specializing in gourmet food items, mixes, and functional kitchenware.",
+        "address": "130 S Main St, Marion, OH 43302",
+        "phone": "(740) 566-5898",
+        "website": "https://www.spruceandsparrowmarion.com/elena-renee",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Shirk's Homemade Candies",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Family candy shop",
+        "description": "Third-generation confectionery in business since 1932, hand-dipping chocolates and making candies from a converted Prospect Street residence.",
+        "address": "1235 S Prospect St, Marion, OH 43302",
+        "phone": "(740) 387-8177",
+        "website": "https://www.shirkscandies.com",
+        "neighborhood": "Marion",
+        "notable": "Landmark"
+      },
+      {
+        "name": "The Way We Were Antiques",
+        "shopGroup": "Home & Gifts",
+        "type": "Antique shop",
+        "description": "Well-regarded Marion antique destination carrying historical photographs, quilts, and a broad range of collectibles.",
+        "address": "Marion, OH 43302",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Rothman Art and Antiques",
+        "shopGroup": "Home & Gifts",
+        "type": "Art and antiques gallery shop",
+        "description": "Marion shop combining antiques and original art, listed among the top shopping destinations in the area on TripAdvisor.",
+        "address": "Marion, OH 43302",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Birchouse Workshop",
+        "shopGroup": "Art Supplies & Hobby",
+        "type": "Arts and education workshop",
+        "description": "Arts, culture, and recreation workshop space located in Prospect, supporting community arts and education programming.",
+        "address": "705 E Water St, Prospect, OH 43342",
+        "phone": "(740) 785-0204",
+        "website": "",
+        "neighborhood": "Prospect",
+        "notable": ""
+      },
+      {
+        "name": "Ashley HomeStore",
+        "shopGroup": "Home & Gifts",
+        "type": "Home furnishings and mattress store",
+        "description": "Quality family-owned home furnishings and decorator store offering brand-name furniture and mattresses on Marion Mount Gilead Road.",
+        "address": "2074 Marion Mount Gilead Rd, Marion, OH 43302",
+        "phone": "(740) 386-2333",
+        "website": "https://www.ashleyfurniture.com",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Ollie's Bargain Outlet",
+        "shopGroup": "Other",
+        "type": "Discount retail store",
+        "description": "Budget-friendly closeout retailer offering name-brand merchandise at up to 70% off in Marion.",
+        "address": "Marion, OH 43302",
+        "phone": "",
+        "website": "https://www.ollies.us",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Willy + Wade Supply",
+        "shopGroup": "Home & Gifts",
+        "type": "Specialty gift shop",
+        "description": "Marion specialty and gift shop noted among the top shopping destinations in the area.",
+        "address": "Marion, OH 43302",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Kohl's",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Department store",
+        "description": "Full-service national department store offering apparel, home goods, and accessories for the whole family.",
+        "address": "400 McMahan Blvd, Marion, OH 43302",
+        "phone": "(740) 389-6782",
+        "website": "https://www.kohls.com",
+        "neighborhood": "Marion",
+        "notable": ""
+      }
+    ],
+    "artEntertainment": [
+      {
+        "name": "Marion Palace Theatre",
+        "venueGroup": "Theater & Comedy",
+        "type": "Historic performing arts center",
+        "description": "Built in 1928 by architect John Eberson in Spanish Revival style, this National Register landmark presents live theater, concerts, family performances, and cinema with 1,436 seats and upcoming October shows.",
+        "address": "276 W Center St, Marion, OH 43302",
+        "phone": "(740) 383-2101",
+        "website": "https://www.marionpalace.org",
+        "neighborhood": "Marion",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Marion Art Center (The MAC)",
+        "venueGroup": "Theater & Comedy",
+        "type": "Community arts center and gallery",
+        "description": "Non-profit arts center in Marion's historic building presenting gallery exhibitions, theater productions, workshops, and concerts — current show is 'Color, Form, and Place' through October 30.",
+        "address": "Marion, OH",
+        "phone": "",
+        "website": "https://www.marionartcenter.org",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Harding Presidential Sites",
+        "venueGroup": "Museums & Cultural",
+        "type": "Presidential library, museum, and historic home",
+        "description": "Comprises the Warren G. Harding Presidential Library & Museum, the restored Harding Home, and the Press House at 380 Mt. Vernon Ave., plus the Harding Memorial a mile away — open Wednesday–Sunday.",
+        "address": "380 Mt Vernon Ave, Marion, OH 43302",
+        "phone": "(800) 600-6894",
+        "website": "https://www.hardingpresidentialsites.org",
+        "neighborhood": "Marion",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Wyandot Popcorn Museum at Heritage Hall",
+        "venueGroup": "Museums & Cultural",
+        "type": "Specialty museum",
+        "description": "World's largest collection of antique popcorn wagons — including a Paul Newman-owned cart from Central Park — housed inside the former Marion Post Office alongside Marion County Historical Society exhibits; open Wednesday–Sunday 1–4 PM through October.",
+        "address": "169 E Church St, Marion, OH 43302",
+        "phone": "(740) 387-4255",
+        "website": "https://www.marionhistory.com",
+        "neighborhood": "Marion",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Marion Public Library",
+        "venueGroup": "Museums & Cultural",
+        "type": "Public library",
+        "description": "Marion County's public library at 445 E. Church St. offering books, digital resources, programs, and community events, open Monday–Wednesday until 7 PM and Thursday–Saturday until 5 PM or 3 PM.",
+        "address": "445 E Church St, Marion, OH 43302",
+        "phone": "(740) 387-0992",
+        "website": "https://www.marionlibrary.org",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Bluefusion Fun Center",
+        "venueGroup": "Theater & Comedy",
+        "type": "Family entertainment center",
+        "description": "Marion's family fun destination featuring bowling, arcade games, laser tag, and Poppy's Sports Pub & Grille inside.",
+        "address": "Marion, OH 43302",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Buckeye Telephone Museum",
+        "venueGroup": "Museums & Cultural",
+        "type": "Specialty museum",
+        "description": "Niche museum in Marion preserving the history of telephone technology, ranked among the top attractions in the area.",
+        "address": "Marion, OH 43302",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Cider House Farms",
+        "venueGroup": "Museums & Cultural",
+        "type": "Farm market and seasonal attraction",
+        "description": "Marion-area farm market and agritourism destination, ranked as the top shopping/attraction in the area on TripAdvisor.",
+        "address": "Marion County, OH",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Marion",
+        "notable": ""
+      }
+    ],
+    "gymsRecreation": [
+      {
+        "name": "Marion Family YMCA",
+        "venueGroup": "Pools & Aquatics",
+        "type": "Full-service YMCA",
+        "description": "Full-service community YMCA on Barks Road East offering a wellness center with 24/7 member access, group fitness, pickleball, aquatic classes, and childcare — building open Mon–Thu 5 AM–9 PM, Fri 5 AM–7 PM, Sat 8 AM–4 PM.",
+        "address": "645 Barks Rd E, Marion, OH 43302",
+        "phone": "(740) 725-9622",
+        "website": "https://www.marionymca.com",
+        "neighborhood": "Marion",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Marion Fitness Club",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service gym",
+        "description": "Well-reviewed independent gym on Harding Highway East offering extensive weights, cardio equipment, group fitness classes, and personal training, open from 4:30 AM weekdays.",
+        "address": "1295 Harding Hwy E, Marion, OH 43302",
+        "phone": "(740) 382-8257",
+        "website": "",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Planet Fitness",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "National gym chain",
+        "description": "Judgment-Free Zone gym with 24-hour weekday access, selectorized equipment, free weights, cardio machines, massage chairs, and tanning at a low monthly rate.",
+        "address": "1292 Mt Vernon Ave, Marion, OH 43302",
+        "phone": "(740) 361-8298",
+        "website": "https://www.planetfitness.com/gyms/marion-oh",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Narrow Road CrossFit",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "CrossFit gym (box)",
+        "description": "Marion CrossFit affiliate on Marion Bucyrus Road known for a welcoming community and coached group fitness classes, open weekday mornings and evenings.",
+        "address": "2009 Marion Bucyrus Rd, Marion, OH 43302",
+        "phone": "(740) 225-5407",
+        "website": "https://www.narrowroadcrossfit.com",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Phase 6 Strength and Performance",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Strength and performance training facility",
+        "description": "Marion's premier training facility for women's fitness, men's fitness, and athlete performance training on S. Prospect Street.",
+        "address": "1001 S Prospect St Suite 103, Marion, OH 43302",
+        "phone": "",
+        "website": "https://www.phase6strengthandperformance.net",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Downtown Athletic Club",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Downtown fitness center",
+        "description": "Fitness center located in downtown Marion, listed consistently among the top gyms in the area.",
+        "address": "Marion, OH 43302",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "OSU Marion Campus Recreation",
+        "venueGroup": "Sports & Courts",
+        "type": "Campus recreation center",
+        "description": "The Ohio State University at Marion's Alber Student Center recreation program offers basketball, pickleball, volleyball, futsal, indoor lacrosse, and fitness classes for students and the community.",
+        "address": "1465 Mount Vernon Ave, Marion, OH 43302",
+        "phone": "",
+        "website": "https://osumarion.osu.edu/current-students/student-life/recreation",
+        "neighborhood": "Marion",
+        "notable": ""
+      },
+      {
+        "name": "Hickory Grove Lake RV Park & Campground",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "RV park and campground",
+        "description": "Marion County campground and RV park offering lakeside outdoor recreation and camping.",
+        "address": "Marion County, OH",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Marion",
+        "notable": ""
+      }
+    ]
+  },
+  "weather": {
+    "issuedOn": "2026-12-25",
+    "source": "National Weather Service",
+    "days": [
+      {
+        "date": "2026-12-25",
+        "high": 32,
+        "low": 29,
+        "summary": "Slight Chance Light Snow then Mostly Sunny",
+        "condition": "sunny",
+        "precip": 19
+      },
+      {
+        "date": "2026-12-26",
+        "high": 43,
+        "low": 33,
+        "summary": "Partly Sunny",
+        "condition": "partly",
+        "precip": 1
+      },
+      {
+        "date": "2026-12-27",
+        "high": 38,
+        "low": 28,
+        "summary": "Rain And Snow",
+        "condition": "rain",
+        "precip": 85
+      },
+      {
+        "date": "2026-12-28",
+        "high": 38,
+        "low": 28,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 1
+      },
+      {
+        "date": "2026-12-29",
+        "high": 36,
+        "low": 26,
+        "summary": "Mostly Cloudy",
+        "condition": "cloudy",
+        "precip": 7
+      },
+      {
+        "date": "2026-12-30",
+        "high": 35,
+        "low": 26,
+        "summary": "Mostly Sunny",
+        "condition": "sunny",
+        "precip": 3
+      },
+      {
+        "date": "2026-12-31",
+        "high": 37,
+        "low": 28,
+        "summary": "Partly Sunny",
+        "condition": "partly",
+        "precip": 6
+      }
+    ]
+  }
+}
