@@ -1,0 +1,836 @@
+{
+  "clusterSlug": "west-portal-lakeside",
+  "clusterName": "West Portal & Lakeside",
+  "weekOf": "2027-01-01",
+  "topStories": [
+    {
+      "headline": "City Attorney Demands Stronger Court Oversight of Parkmerced as Violations Double",
+      "dek": "San Francisco's top lawyer filed a motion arguing the court-appointed receiver has failed 8,000 residents still living with mold, broken elevators, and fire hazards.",
+      "body": "On December 17, 2026, City Attorney David Chiu filed a motion in San Francisco Superior Court asking a judge to strengthen the receivership overseeing Parkmerced, the city's largest apartment complex, after conditions for residents worsened rather than improved under existing management.\n\nThe motion argues that the court-appointed receiver, Douglas Wilson Companies, has spent a significant portion of its $70 million maintenance fund renovating vacant units rather than addressing the urgent health and safety needs of people who currently live there. Since a traditional receivership was put in place in March 2025 following Maximus Real Estate Partners' default on a $1.5 billion loan, the number of open Notices of Violation at the property has grown from 59 to 106 — nearly all of them tied to serious habitability concerns.\n\nThe City's filing asks the court to convert the arrangement into a health-and-safety receivership, which would require all outstanding code violations to be resolved within six months and would direct the receiver to prioritize repairs in occupied units over work on vacant apartments. Residents of the roughly 3,200-unit complex, which sits along 19th Avenue adjacent to San Francisco State University, have reported recurring elevator failures, widespread water intrusion, mold damage, and loss of heat.\n\nDistrict 7 Supervisor Myrna Melgar, whose district includes Parkmerced, said her office has continued to receive complaints about conditions even under the current receiver. The Parkmerced Tenant Association welcomed the City Attorney's intervention. The case is proceeding in San Francisco Superior Court as Wells Fargo Bank v. Parkmerced Owner LLC, Case No. CGC-25-622263.",
+      "sourceUrl": "https://www.sf.gov/news-city-attorney-seeks-stronger-receivership-to-address-unsafe-conditions-at-parkmerced",
+      "sourceName": "San Francisco City Attorney's Office",
+      "tags": [
+        "Parkmerced",
+        "housing",
+        "receivership",
+        "tenant rights"
+      ]
+    },
+    {
+      "headline": "SFMTA Extends Deadline to January 18 for West Portal Station Plaza Redesign",
+      "dek": "Two design options for the horseshoe-shaped forecourt outside West Portal Station remain open for public comment, with in-person staff hours at the branch library on January 11.",
+      "body": "The San Francisco Municipal Transportation Agency has extended its public comment period for the West Portal Horseshoe Improvement Project to Monday, January 18, 2027, giving neighborhood residents more time to weigh in on two competing proposals to remake the crescent-shaped roadway directly in front of West Portal Station.\n\nBoth design alternatives would raise portions of the horseshoe area to sidewalk level, add railings along the track edge, and install enhanced paving. Design Option A incorporates a decorative arc of bricks near the station entrance intended to echo the building's existing masonry. Design Option B takes a different approach to the geometry of the raised surface. The agency has confirmed that neither option would remove parking, impose new traffic restrictions, or add transit-only lanes — a reassurance likely to matter to merchants along West Portal Avenue.\n\nThe project is backed in part by Proposition D ride-hail tax funds and has been nominated by the SF County Transportation Authority for One Bay Area Grant federal funding; the Metropolitan Transportation Commission is expected to make final grant selections in early 2027. West Portal Station serves as the surface hub for the K Ingleside and M Ocean View Muni Metro lines and is the primary transit gateway for Forest Hill, St. Francis Wood, and Miraloma Park residents.\n\nFor those who want to engage in person, SFMTA staff will hold drop-in office hours at the West Portal Branch Library, 190 Lenox Way, on Monday, January 11, from 11 a.m. to 1 p.m. Residents can view the proposals, speak with project staff, and complete the feedback survey on site. The online survey is also available at sfmta.com.",
+      "sourceUrl": "https://www.sfmta.com/project-updates/share-your-feedback-proposed-safety-and-beautification-improvements-west-portal-station-monday-january-18",
+      "sourceName": "San Francisco Municipal Transportation Agency",
+      "tags": [
+        "West Portal",
+        "SFMTA",
+        "transit",
+        "public comment",
+        "infrastructure"
+      ]
+    },
+    {
+      "headline": "SFSU Wins $3.2 Million State Grant to Fund Paid Civic Service for Undergraduates",
+      "dek": "A California Volunteers award announced in December will embed SFSU students in community organizations through 2029, compensating them while helping reduce student debt.",
+      "body": "San Francisco State University received a $3,168,750 grant from California Volunteers, an office within the Governor's administration, to extend its participation in the statewide CaliforniansForAll College Corps program through 2029. The award was included in SFSU's December 2026 new grant announcement from the Office of Research and Sponsored Programs.\n\nThe grant is administered by Jennifer Gasang, Executive Director of SFSU's Institute for Civic and Community Engagement. It supports the placement of undergraduates — with an emphasis on students from diverse and under-resourced backgrounds — into paid community service roles at nonprofits and public agencies. By compensating participants, the program is designed to make civic engagement financially accessible and to reduce the student debt that graduates carry out of college.\n\nSFSU is one of dozens of California State University campuses in the College Corps network. For a university of approximately 21,000 students whose campus abuts Parkmerced, Lakeshore, and the Stonestown neighborhood, the grant has tangible implications for nearby residents: College Corps participants are typically placed with organizations serving communities close to campus.\n\nThe spring 2027 semester at SFSU is set to begin in late January. Open University registration, which lets members of the public enroll in credit courses on a space-available basis, opens January 11.",
+      "sourceUrl": "https://www.sfsu.edu/news-events/news/new-grant-awards-december-2026",
+      "sourceName": "San Francisco State University",
+      "tags": [
+        "SFSU",
+        "education",
+        "grants",
+        "civic service",
+        "Lakeshore"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Teen Gardening Activity ��� Merced Branch Library",
+      "startDate": "2027-01-02",
+      "date": "Saturday, January 2",
+      "time": "11:00 AM",
+      "location": "Merced Branch Library, San Francisco",
+      "description": "A hands-on gardening session for teens at the Merced Branch Library, part of SFPL's winter programming. Check sfpl.org for any registration requirements.",
+      "sourceUrl": "https://sfpl.org/events",
+      "sourceName": "San Francisco Public Library"
+    },
+    {
+      "title": "Tech Help Drop-In — West Portal Branch Library",
+      "startDate": "2027-01-02",
+      "date": "Saturday, January 2",
+      "time": "12:00 PM",
+      "location": "West Portal Branch Library, 190 Lenox Way",
+      "description": "SFPL staff offer one-on-one technology assistance for library patrons at the West Portal branch. No appointment needed; drop in during posted hours.",
+      "sourceUrl": "https://sfpl.org/events",
+      "sourceName": "San Francisco Public Library"
+    },
+    {
+      "title": "Miraloma Neighborhood Cleanup",
+      "startDate": "2027-01-05",
+      "date": "Tuesday, January 5",
+      "time": "10:00 AM",
+      "location": "Mollie Stone's Market area, Miraloma Park",
+      "description": "A volunteer cleanup event in Miraloma Park, meeting near the Mollie Stone's Market on Portola Drive. Bring gloves and wear sturdy shoes.",
+      "sourceUrl": "https://oazis.app/en/whats-on/san-francisco/january-2027",
+      "sourceName": "Oazis San Francisco Events"
+    },
+    {
+      "title": "SFSU Wrestling vs. Minnesota Moorhead",
+      "startDate": "2027-01-08",
+      "date": "Friday, January 8",
+      "time": "6:00 PM",
+      "location": "San Francisco Federal Credit Union Gymnasium, SFSU, 1600 Holloway Ave",
+      "description": "San Francisco State University hosts Minnesota Moorhead for a home wrestling dual meet on the Lakeshore campus.",
+      "sourceUrl": "https://www.sfsu.edu/about",
+      "sourceName": "San Francisco State University"
+    },
+    {
+      "title": "Cozy Winter Family Music Circle",
+      "startDate": "2027-01-10",
+      "date": "Sunday, January 10",
+      "time": "2:00 PM",
+      "location": "West Portal Branch Library, 190 Lenox Way",
+      "description": "Families gather to sing and play along to children's songs, folk tunes, and winter favorites in a welcoming group setting at the West Portal branch.",
+      "sourceUrl": "https://sfpl.org/events",
+      "sourceName": "San Francisco Public Library"
+    },
+    {
+      "title": "SFMTA Office Hours: West Portal Horseshoe Project",
+      "startDate": "2027-01-11",
+      "date": "Monday, January 11",
+      "time": "11:00 AM",
+      "location": "West Portal Branch Library, 190 Lenox Way",
+      "description": "SFMTA project staff will walk residents through two design alternatives for the plaza outside West Portal Station and collect survey responses. The public comment deadline is January 18.",
+      "sourceUrl": "https://www.sfmta.com/calendar/west-portal-horseshoe-improvement-project-office-hours",
+      "sourceName": "San Francisco Municipal Transportation Agency"
+    }
+  ],
+  "moreNews": [
+    {
+      "headline": "SFSU Open University Registration for Spring 2027 Opens January 11",
+      "body": "San Francisco State University has posted its spring 2027 class schedule online and set January 11 as the opening date for Open University enrollment. Open University allows members of the public — not just matriculated SFSU students — to register for credit courses on a space-available basis. The spring semester begins in late January. Details are at sfsu.edu.",
+      "sourceUrl": "https://cpage.sfsu.edu/news",
+      "sourceName": "San Francisco State University",
+      "tags": [
+        "SFSU",
+        "education"
+      ]
+    },
+    {
+      "headline": "West Portal and Merced Libraries Reopen January 2 After Holiday Closure",
+      "body": "All San Francisco Public Library branches, including West Portal (190 Lenox Way) and Merced, closed at 5 p.m. on December 31 and remained closed on New Year's Day, January 1. Both branches reopened on Saturday, January 2, 2027, resuming regular programming. Hours vary by branch and are posted at sfpl.org.",
+      "sourceUrl": "https://sfpl.org/locations/merced",
+      "sourceName": "San Francisco Public Library",
+      "tags": [
+        "library",
+        "West Portal",
+        "Lakeshore"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "City Attorney seeks stronger receivership to address unsafe conditions at Parkmerced",
+      "url": "https://www.sf.gov/news-city-attorney-seeks-stronger-receivership-to-address-unsafe-conditions-at-parkmerced",
+      "publication": "San Francisco City Attorney's Office"
+    },
+    {
+      "title": "Parkmerced residents still face mold and fire hazards. S.F. wants the courts to step in",
+      "url": "https://www.sfchronicle.com/sf/article/parkmerced-apartment-complex-san-francisco-22584065.php",
+      "publication": "San Francisco Chronicle"
+    },
+    {
+      "title": "Share your feedback on proposed safety and beautification improvements at West Portal Station by Monday, January 18",
+      "url": "https://www.sfmta.com/project-updates/share-your-feedback-proposed-safety-and-beautification-improvements-west-portal-station-monday-january-18",
+      "publication": "San Francisco Municipal Transportation Agency"
+    },
+    {
+      "title": "West Portal Horseshoe Improvement Project — Office Hours",
+      "url": "https://www.sfmta.com/calendar/west-portal-horseshoe-improvement-project-office-hours",
+      "publication": "San Francisco Municipal Transportation Agency"
+    },
+    {
+      "title": "New Grant Awards: December 2026",
+      "url": "https://www.sfsu.edu/news-events/news/new-grant-awards-december-2026",
+      "publication": "San Francisco State University"
+    },
+    {
+      "title": "News and Events — SFSU",
+      "url": "https://www.sfsu.edu/news-events",
+      "publication": "San Francisco State University"
+    },
+    {
+      "title": "About SFSU — Upcoming Events",
+      "url": "https://www.sfsu.edu/about",
+      "publication": "San Francisco State University"
+    },
+    {
+      "title": "Open University Spring 2027 Registration Starts Jan. 11",
+      "url": "https://cpage.sfsu.edu/news",
+      "publication": "San Francisco State University"
+    },
+    {
+      "title": "Upcoming Events — San Francisco Public Library",
+      "url": "https://sfpl.org/events",
+      "publication": "San Francisco Public Library"
+    },
+    {
+      "title": "Merced Branch Library",
+      "url": "https://sfpl.org/locations/merced",
+      "publication": "San Francisco Public Library"
+    },
+    {
+      "title": "What's on in San Francisco in January 2027",
+      "url": "https://oazis.app/en/whats-on/san-francisco/january-2027",
+      "publication": "Oazis San Francisco Events"
+    }
+  ],
+  "directory": {
+    "restaurants": [
+      {
+        "name": "Khao Tiew",
+        "cuisineGroup": "Asian",
+        "type": "Modern Thai restaurant",
+        "description": "Buzzy West Portal Thai spot drawing nightly crowds with tom yum hotpot, duck curry, and Kaya toast rooted in family tradition.",
+        "address": "272 Claremont Blvd, San Francisco, CA 94127",
+        "phone": "(415) 996-1919",
+        "website": "https://khao-tiew.online",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "Tur",
+        "cuisineGroup": "Asian",
+        "type": "Thai brunch restaurant",
+        "description": "From the owners of Khao Tiew, this daytime-only Thai brunch spot took over the former Squat & Gobble corner, serving seven kinds of jook, honeycomb French toast, and confit duck.",
+        "address": "1 W Portal Ave, San Francisco, CA 94127",
+        "phone": "(415) 569-1919",
+        "website": "https://www.instagram.com/tur__sf/",
+        "neighborhood": "West Portal",
+        "notable": "New"
+      },
+      {
+        "name": "Elena's Mexican Restaurant",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Upscale Mexican restaurant",
+        "description": "From the family behind Original Joe's, Elena's serves California-inspired Mexican-American dishes — spicy margaritas, sizzling fajitas — under candlelight and live trees.",
+        "address": "255 W Portal Ave, San Francisco, CA 94127",
+        "phone": "(415) 622-4440",
+        "website": "https://www.elenasmexican.com",
+        "neighborhood": "West Portal",
+        "notable": "",
+        "reservations": "https://www.opentable.com/r/elenas-reservations-san-francisco?restref=1213384&ot_source=Restaurant+website"
+      },
+      {
+        "name": "Binu Bonu",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Italian wine bar and bottle shop",
+        "description": "From the original owners of La Ciccia, this intimate West Portal wine bar pours around 100 sustainable Italian wines by the glass or bottle alongside Sardinian cicchetti.",
+        "address": "230 W Portal Ave, San Francisco, CA 94127",
+        "phone": "(415) 742-4322",
+        "website": "https://binubonu.com",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "Hardware Coffee",
+        "cuisineGroup": "Coffee & Cafés",
+        "type": "All-day café with beer, wine, and florist",
+        "description": "Opened May 2026 in the historic Papenhausen Hardware space, this all-day café serves premium coffee, food, beer, and wine with a full-service florist and event space.",
+        "address": "32 W Portal Ave, San Francisco, CA 94127",
+        "phone": "(415) 742-4255",
+        "website": "https://hardwarecoffee.co/pages/west-portal",
+        "neighborhood": "West Portal",
+        "notable": "New"
+      },
+      {
+        "name": "George's Donuts & Merriment",
+        "cuisineGroup": "Bakeries & Desserts",
+        "type": "Artisan donut café",
+        "description": "European-inspired café in a soaring Art Deco space on West Portal Avenue, turning out Valrhona-glazed crullers and avocado toast from a pastry chef with Michelin-starred kitchen experience.",
+        "address": "163 W Portal Ave, San Francisco, CA 94127",
+        "phone": "(415) 571-8021",
+        "website": "https://www.georgessf.com",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "Bursa",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Turkish Mediterranean restaurant",
+        "description": "West Portal's go-to for falafel, kebabs, and a tight Mediterranean menu with an affordable wine list; a neighborhood staple since 2003.",
+        "address": "60 W Portal Ave, San Francisco, CA 94127",
+        "phone": "(415) 564-4006",
+        "website": "https://bursasf.com",
+        "neighborhood": "West Portal",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Little Original Joe's",
+        "cuisineGroup": "Pizza & Sandwiches",
+        "type": "Italian-American market and pizzeria",
+        "description": "A hybrid Italian market and casual restaurant from the Original Joe's family, beloved for its thin-crust pizza, rotisserie chicken, and neighborhood warmth.",
+        "address": "393 W Portal Ave, San Francisco, CA 94127",
+        "phone": "(415) 759-1155",
+        "website": "https://www.littleoriginaljoes.com",
+        "neighborhood": "West Portal",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Trattoria da Vittorio",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian trattoria",
+        "description": "Warm neighborhood Italian with solid pasta, a welcoming dining room, and reliable lunch and dinner service on West Portal Avenue.",
+        "address": "257 W Portal Ave, San Francisco, CA 94127",
+        "phone": "(415) 665-6300",
+        "website": "https://www.trattoriadavittoriosf.com",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "Lion West Portal",
+        "cuisineGroup": "Asian",
+        "type": "Modern Japanese and vegan sushi restaurant",
+        "description": "Sleek dinner-only spot on West Portal Avenue offering seasonal and vegan-friendly Japanese sushi and small plates in a contemporary setting.",
+        "address": "301 W Portal Ave, San Francisco, CA 94127",
+        "phone": "",
+        "website": "https://lionwestportal.com",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "Snow Bliss Cafe",
+        "cuisineGroup": "Asian",
+        "type": "Korean-Chinese café",
+        "description": "Family-owned West Portal gem known for generously portioned bingsu shaved ice, beef chow fun, and late-night kitchen hours.",
+        "address": "360 W Portal Ave, San Francisco, CA 94127",
+        "phone": "",
+        "website": "",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "Franco's Latin Table",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Peruvian restaurant",
+        "description": "Neighborhood Peruvian spot in West Portal serving solid ceviche, lomo saltado, and other Latin staples in large portions.",
+        "address": "310 W Portal Ave, San Francisco, CA 94127",
+        "phone": "",
+        "website": "",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "Spiazzo Ristorante",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian restaurant",
+        "description": "Long-running Italian restaurant on West Portal Avenue serving pasta, pizza, and classic Italian dishes for lunch and dinner.",
+        "address": "200 W Portal Ave, San Francisco, CA 94127",
+        "phone": "(415) 564-2888",
+        "website": "",
+        "neighborhood": "West Portal",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Submarine Center",
+        "cuisineGroup": "Pizza & Sandwiches",
+        "type": "Sandwich shop",
+        "description": "West Portal's beloved deli counter serving generously loaded hot-pressed subs — pastrami, Italiano, and the Atomic — for over four decades.",
+        "address": "820 Ulloa St, San Francisco, CA 94127",
+        "phone": "(415) 661-2577",
+        "website": "",
+        "neighborhood": "West Portal",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Ballast Coffee",
+        "cuisineGroup": "Coffee & Cafés",
+        "type": "Neighborhood coffee shop",
+        "description": "Easygoing West Portal café with great coffee, tasty treats, and a garden patio for relaxed sipping.",
+        "address": "329 W Portal Ave, San Francisco, CA 94127",
+        "phone": "",
+        "website": "https://www.ballastcoffee.com",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "Noe Valley Bakery — West Portal",
+        "cuisineGroup": "Bakeries & Desserts",
+        "type": "Neighborhood bakery",
+        "description": "West Portal outpost of the beloved Noe Valley Bakery, offering excellent pastries, croissants, and coffee daily.",
+        "address": "225 W Portal Ave, San Francisco, CA 94127",
+        "phone": "",
+        "website": "https://www.noevalleybakery.com",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "Philosopher's Club",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Neighborhood dive bar",
+        "description": "West Portal dive bar operating under the same name since 1960, run by twin brothers Josh and Justin Fritsch, with a jukebox, sports TVs, and deep community ties.",
+        "address": "824 Ulloa St, San Francisco, CA 94127",
+        "phone": "",
+        "website": "",
+        "neighborhood": "West Portal",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Kizuki Ramen & Izakaya",
+        "cuisineGroup": "Asian",
+        "type": "Japanese ramen restaurant",
+        "description": "Popular Stonestown Galleria ramen spot with a bamboo-inspired interior and a menu of rich tonkotsu and other Japanese ramen styles.",
+        "address": "3251 20th Ave (Stonestown Galleria), San Francisco, CA 94132",
+        "phone": "",
+        "website": "https://kizuki.com",
+        "neighborhood": "Stonestown",
+        "notable": ""
+      },
+      {
+        "name": "Supreme Dumplings",
+        "cuisineGroup": "Asian",
+        "type": "Dumpling restaurant",
+        "description": "Stonestown Galleria food court standout with a devoted following for its handmade soup dumplings and other Northern Chinese dim sum.",
+        "address": "3251 20th Ave (Stonestown Galleria), San Francisco, CA 94132",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Stonestown",
+        "notable": ""
+      },
+      {
+        "name": "Le Soleil",
+        "cuisineGroup": "Asian",
+        "type": "Vietnamese restaurant",
+        "description": "Locally and family-owned Vietnamese restaurant in Stonestown Galleria with an elegant modern setting and dishes such as crispy lattice rolls and house pho.",
+        "address": "3251 20th Ave (Stonestown Galleria), San Francisco, CA 94132",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Stonestown",
+        "notable": ""
+      },
+      {
+        "name": "Marugame Udon",
+        "cuisineGroup": "Asian",
+        "type": "Japanese udon restaurant",
+        "description": "Fast-casual Stonestown Galleria udon shop where diners choose fresh-cooked noodles and top them with tempura and other sides.",
+        "address": "3251 20th Ave (Stonestown Galleria), San Francisco, CA 94132",
+        "phone": "",
+        "website": "https://marugameudon.com",
+        "neighborhood": "Stonestown",
+        "notable": ""
+      },
+      {
+        "name": "Mumu Hot Pot",
+        "cuisineGroup": "Asian",
+        "type": "Chinese hot pot restaurant",
+        "description": "Casual Parkmerced neighborhood hot pot spot with individual personal pots, quality meats, and a clean, welcoming dining room.",
+        "address": "470 Serrano Dr, San Francisco, CA 94132",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Parkmerced",
+        "notable": ""
+      },
+      {
+        "name": "85°C Bakery Café",
+        "cuisineGroup": "Bakeries & Desserts",
+        "type": "Taiwanese bakery café",
+        "description": "Stonestown outpost of the Taiwanese chain known for its sea salt coffee, fresh-baked breads, and pastries around the clock.",
+        "address": "3251 20th Ave (Stonestown Galleria), San Francisco, CA 94132",
+        "phone": "",
+        "website": "https://85cbakerycafe.com",
+        "neighborhood": "Stonestown",
+        "notable": ""
+      }
+    ],
+    "hotels": [],
+    "shops": [
+      {
+        "name": "Bookshop West Portal",
+        "shopGroup": "Books & Literature",
+        "type": "Independent bookstore",
+        "description": "Locally owned general-interest bookstore open since 2006, hosting author events, community gatherings, and book clubs on West Portal Avenue.",
+        "address": "80 W Portal Ave, San Francisco, CA 94127",
+        "phone": "(415) 564-8080",
+        "website": "https://bookshopwestportal.com",
+        "neighborhood": "West Portal",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Shaws San Francisco",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Candy store and ice cream shop",
+        "description": "West Portal institution founded in 1931 and recently revived under new ownership, selling gourmet chocolates, homemade fudge, old-fashioned candy, and Mitchell's Ice Cream.",
+        "address": "122 W Portal Ave, San Francisco, CA 94127",
+        "phone": "(415) 683-5626",
+        "website": "",
+        "neighborhood": "West Portal",
+        "notable": "Landmark"
+      },
+      {
+        "name": "The Music Store",
+        "shopGroup": "Art Supplies & Hobby",
+        "type": "Musical instruments and accessories shop",
+        "description": "Independent music shop on West Portal Avenue carrying instruments, accessories, and sheet music for local musicians.",
+        "address": "66 W Portal Ave, San Francisco, CA 94127",
+        "phone": "",
+        "website": "",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "Siren Boutique",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Women's clothing boutique",
+        "description": "West Portal boutique offering curated women's fashion and personalized shopping experiences.",
+        "address": "160 W Portal Ave, San Francisco, CA 94127",
+        "phone": "",
+        "website": "",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "Curiosities",
+        "shopGroup": "Home & Gifts",
+        "type": "Gift and curiosity shop",
+        "description": "Rotating collection of new and interesting objects, gifts, and novelties on West Portal Avenue.",
+        "address": "350 W Portal Ave, San Francisco, CA 94127",
+        "phone": "",
+        "website": "",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "Simply Bella",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Women's clothing boutique",
+        "description": "Personalized-service women's clothing boutique on West Portal Avenue, known for knowledgeable styling help.",
+        "address": "234 W Portal Ave, San Francisco, CA 94127",
+        "phone": "",
+        "website": "",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "GG's Boutique & Gift Shop",
+        "shopGroup": "Home & Gifts",
+        "type": "Boutique and gift shop",
+        "description": "Packed West Portal boutique offering clothing and gifts with a wide-ranging, eclectic selection.",
+        "address": "125 W Portal Ave, San Francisco, CA 94127",
+        "phone": "",
+        "website": "",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "Stonestown Galleria",
+        "shopGroup": "Other",
+        "type": "Indoor shopping mall",
+        "description": "Active enclosed mall near SF State anchored by Target, Trader Joe's, and Whole Foods, with the most Asia-Pacific-oriented food and retail mix of any SF mall.",
+        "address": "3251 20th Ave, San Francisco, CA 94132",
+        "phone": "(415) 564-8848",
+        "website": "https://www.stonestowngalleria.com",
+        "neighborhood": "Stonestown",
+        "notable": ""
+      },
+      {
+        "name": "Trader Joe's — Stonestown",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Specialty grocery store",
+        "description": "Popular Stonestown Galleria Trader Joe's, one of two premium grocery anchors that drive frequent visits to the mall.",
+        "address": "3251 20th Ave (Stonestown Galleria), San Francisco, CA 94132",
+        "phone": "",
+        "website": "https://www.traderjoes.com",
+        "neighborhood": "Stonestown",
+        "notable": ""
+      },
+      {
+        "name": "Whole Foods Market — Stonestown",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Natural and organic grocery store",
+        "description": "Stonestown Galleria Whole Foods, co-anchoring the mall's grocery wing alongside Trader Joe's.",
+        "address": "3251 20th Ave (Stonestown Galleria), San Francisco, CA 94132",
+        "phone": "",
+        "website": "https://www.wholefoodsmarket.com",
+        "neighborhood": "Stonestown",
+        "notable": ""
+      },
+      {
+        "name": "Daiso — Stonestown",
+        "shopGroup": "Home & Gifts",
+        "type": "Japanese variety store",
+        "description": "Stonestown branch of the Japanese discount variety retailer, offering a wide range of household goods, stationery, and novelties.",
+        "address": "3251 20th Ave (Stonestown Galleria), San Francisco, CA 94132",
+        "phone": "",
+        "website": "https://www.daisojapan.com",
+        "neighborhood": "Stonestown",
+        "notable": ""
+      },
+      {
+        "name": "West Portal Gallery",
+        "shopGroup": "Art Supplies & Hobby",
+        "type": "Art gallery and retail",
+        "description": "West Portal Avenue gallery space showcasing local and regional visual art, included on the SF Chamber of Commerce September 2026 Merchant Walk.",
+        "address": "320 W Portal Ave, San Francisco, CA 94127",
+        "phone": "",
+        "website": "",
+        "neighborhood": "West Portal",
+        "notable": ""
+      }
+    ],
+    "artEntertainment": [
+      {
+        "name": "Regal Stonestown Galleria ScreenX, 4DX & RPX",
+        "venueGroup": "Cinema",
+        "type": "12-screen multiplex cinema",
+        "description": "Modern 12-screen Regal multiplex opened 2021 inside Stonestown Galleria, featuring recliner seating, ScreenX, 4DX, and RPX premium formats.",
+        "address": "3251 20th Ave, San Francisco, CA 94132",
+        "phone": "(844) 462-7342",
+        "website": "https://www.regmovies.com/theatres/regal-stonestown-galleria-1464",
+        "neighborhood": "Stonestown",
+        "notable": ""
+      },
+      {
+        "name": "Stern Grove Festival",
+        "venueGroup": "Music Venues",
+        "type": "Outdoor concert amphitheater",
+        "description": "Natural eucalyptus-lined amphitheater hosting the long-running free summer concert series featuring the SF Symphony, major artists, and community performances.",
+        "address": "19th Ave & Sloat Blvd, San Francisco, CA 94132",
+        "phone": "",
+        "website": "https://www.sterngrove.org",
+        "neighborhood": "Lakeshore",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Forest Hill Association Clubhouse",
+        "venueGroup": "Museums & Cultural",
+        "type": "Historic neighborhood clubhouse and event venue",
+        "description": "Lovingly maintained historic clubhouse with garden terrace in the quiet Forest Hill neighborhood, available for community events and private gatherings.",
+        "address": "381 Magellan Ave, San Francisco, CA 94116",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Forest Hill",
+        "notable": "Landmark"
+      },
+      {
+        "name": "West Portal Gallery",
+        "venueGroup": "Art Galleries",
+        "type": "Community art gallery",
+        "description": "West Portal Avenue gallery space featuring rotating exhibitions of local visual art, visited on the September 2026 SF Chamber Merchant Walk.",
+        "address": "320 W Portal Ave, San Francisco, CA 94127",
+        "phone": "",
+        "website": "",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "Round 1 Arcade",
+        "venueGroup": "Theater & Comedy",
+        "type": "Bowling and arcade entertainment center",
+        "description": "Large multi-level entertainment venue inside Stonestown Galleria offering bowling, arcade games, karaoke, and billiards.",
+        "address": "3251 20th Ave (Stonestown Galleria), San Francisco, CA 94132",
+        "phone": "",
+        "website": "https://www.round1usa.com",
+        "neighborhood": "Stonestown",
+        "notable": ""
+      },
+      {
+        "name": "Immersive Gamebox — Stonestown",
+        "venueGroup": "Theater & Comedy",
+        "type": "Immersive gaming venue",
+        "description": "Technology-driven group entertainment venue inside Stonestown Galleria featuring fully immersive room-scale game experiences.",
+        "address": "3251 20th Ave (Stonestown Galleria), San Francisco, CA 94132",
+        "phone": "",
+        "website": "https://www.immersivegamebox.com",
+        "neighborhood": "Stonestown",
+        "notable": ""
+      },
+      {
+        "name": "Miraloma Tiled Steps",
+        "venueGroup": "Museums & Cultural",
+        "type": "Public mosaic art installation",
+        "description": "Community-created mosaic tile stairway on the slopes of Mount Davidson in Miraloma Park, a neighborhood landmark and outdoor art attraction.",
+        "address": "Juanita Way at Molimo Dr, San Francisco, CA 94127",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Miraloma Park",
+        "notable": "Landmark"
+      },
+      {
+        "name": "15th Avenue Steps Park",
+        "venueGroup": "Museums & Cultural",
+        "type": "Mosaic staircase and park",
+        "description": "Scenic mosaic-tiled staircase park on the western slope of Twin Peaks, popular with hikers and visitors seeking neighborhood art and views.",
+        "address": "15th Ave & Moraga St, San Francisco, CA 94122",
+        "phone": "",
+        "website": "",
+        "neighborhood": "Forest Hill",
+        "notable": "Landmark"
+      }
+    ],
+    "gymsRecreation": [
+      {
+        "name": "Stonestown Family YMCA",
+        "venueGroup": "Pools & Aquatics",
+        "type": "Full-service community fitness center with pool",
+        "description": "Comprehensive YMCA facility serving the west side of SF since 1954, recently renovated, with a pool, yoga, Pilates, cycling, Zumba, group fitness, and youth programs.",
+        "address": "333 Eucalyptus Dr, San Francisco, CA 94132",
+        "phone": "(415) 242-7100",
+        "website": "https://www.ymcasf.org/location/stonestown-family-ymca/",
+        "neighborhood": "Stonestown",
+        "notable": "Landmark"
+      },
+      {
+        "name": "West Portal Pilates",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Classical Pilates studio",
+        "description": "Small classical Pilates studio on 14th Avenue offering private lessons, small group reformer and apparatus classes, and beginner series for all ages.",
+        "address": "2811 14th Ave, San Francisco, CA 94127",
+        "phone": "(415) 425-1896",
+        "website": "https://westportalpilates.com",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "Pure Barre — West Portal",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Barre fitness studio",
+        "description": "Boutique barre studio near West Portal offering low-impact, full-body ballet-inspired workouts in multiple class formats.",
+        "address": "185 W Portal Ave, San Francisco, CA 94127",
+        "phone": "",
+        "website": "https://www.purebarre.com",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "City Sports Club — Stonestown",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service gym",
+        "description": "Large multi-amenity gym in the Stonestown area with cardio equipment, free weights, group fitness classes, and access to multiple Bay Area locations.",
+        "address": "260 Stonestown Mall, San Francisco, CA 94132",
+        "phone": "",
+        "website": "https://www.citysportsclub.com",
+        "neighborhood": "Stonestown",
+        "notable": ""
+      },
+      {
+        "name": "Stern Grove Park",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "Public park and natural amphitheater",
+        "description": "Beloved 33-acre park with eucalyptus groves, walking trails, and the natural amphitheater that hosts the annual free Stern Grove Festival concert series.",
+        "address": "19th Ave & Sloat Blvd, San Francisco, CA 94132",
+        "phone": "",
+        "website": "https://www.sfrecpark.org",
+        "neighborhood": "Lakeshore",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Lake Merced",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "Lakeside park and recreation area",
+        "description": "SF's largest freshwater lake offering a 4.5-mile paved loop for running and cycling, plus fishing, rowing, and wildlife watching adjacent to Parkmerced.",
+        "address": "Lake Merced Blvd, San Francisco, CA 94132",
+        "phone": "",
+        "website": "https://www.sfrecpark.org",
+        "neighborhood": "Lakeshore",
+        "notable": "Landmark"
+      },
+      {
+        "name": "West Portal Playground",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "Neighborhood park and playground",
+        "description": "Community park at the heart of West Portal with playground equipment, open green space, and a recreation center.",
+        "address": "W Portal Ave & Lenox Way, San Francisco, CA 94127",
+        "phone": "",
+        "website": "https://www.sfrecpark.org",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "Colhado Brazilian Jiu-Jitsu Academy",
+        "venueGroup": "Martial Arts",
+        "type": "Brazilian jiu-jitsu gym",
+        "description": "West Portal–area BJJ academy led by Black Belt Professor Colhado, offering practical and competition jiu-jitsu classes for all levels.",
+        "address": "735 Ulloa St, San Francisco, CA 94127",
+        "phone": "",
+        "website": "",
+        "neighborhood": "West Portal",
+        "notable": ""
+      },
+      {
+        "name": "Sunset Dunes (Great Highway Park)",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "Coastal linear park",
+        "description": "SF's newest major park — opened April 2025 — converting 77 acres of former Great Highway roadway into separated walking and cycling paths, art installations, and coastal dune habitat along Ocean Beach.",
+        "address": "Great Hwy between Lincoln Way & Sloat Blvd, San Francisco, CA 94122",
+        "phone": "",
+        "website": "https://www.sfrecpark.org",
+        "neighborhood": "Lakeshore",
+        "notable": "New"
+      }
+    ]
+  },
+  "weather": {
+    "issuedOn": "2027-01-01",
+    "source": "National Weather Service",
+    "days": [
+      {
+        "date": "2027-01-01",
+        "high": 53,
+        "low": 43,
+        "summary": "Chance Light Rain",
+        "condition": "rain",
+        "precip": 30
+      },
+      {
+        "date": "2027-01-02",
+        "high": 55,
+        "low": 47,
+        "summary": "Sunny then Slight Chance Light Rain",
+        "condition": "rain",
+        "precip": 19
+      },
+      {
+        "date": "2027-01-03",
+        "high": 58,
+        "low": 46,
+        "summary": "Rain",
+        "condition": "rain",
+        "precip": 100
+      },
+      {
+        "date": "2027-01-04",
+        "high": 58,
+        "low": 50,
+        "summary": "Light Rain Likely",
+        "condition": "rain",
+        "precip": 57
+      },
+      {
+        "date": "2027-01-05",
+        "high": 61,
+        "low": 52,
+        "summary": "Light Rain",
+        "condition": "rain",
+        "precip": 89
+      },
+      {
+        "date": "2027-01-06",
+        "high": 62,
+        "low": 52,
+        "summary": "Light Rain",
+        "condition": "rain",
+        "precip": 86
+      },
+      {
+        "date": "2027-01-07",
+        "high": 62,
+        "low": null,
+        "summary": "Light Rain",
+        "condition": "rain",
+        "precip": 75
+      }
+    ]
+  }
+}

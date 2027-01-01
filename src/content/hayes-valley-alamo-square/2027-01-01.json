@@ -1,0 +1,770 @@
+{
+  "clusterSlug": "hayes-valley-alamo-square",
+  "clusterName": "Hayes Valley & Alamo Square",
+  "weekOf": "2027-01-01",
+  "topStories": [
+    {
+      "headline": "SFMTA Board Locks In Two More Years for the Hayes Street Promenade — With One Tweak",
+      "dek": "Directors voted unanimously on December 1 to extend the weekend car-free closure through late 2028, while trimming five hours from the Saturday schedule.",
+      "body": "The 400 block of Hayes Street will stay closed to private vehicles on Friday evenings and Saturday afternoons for at least two more years after the San Francisco Municipal Transportation Agency's board of directors approved a permit extension on December 1, 2026. The vote was unanimous.\n\nUnder the renewed permit, the Friday closure runs from 4 p.m. to 10 p.m., the same as before. Saturday's closure was narrowed: it now begins at 3 p.m. rather than 10 a.m., trimming five hours from the daytime restriction that had drawn complaints from some merchants and residents. The extension runs through approximately November 2028.\n\nThe agency brought its own Hayes Valley Public Life Study to the hearing, which found the promenade has helped Hayes Street return to pre-pandemic activity levels. Staff also noted that increased foot traffic, lingering time, and the presence of children were likely attributable to the weekend closures, though some transit data gaps were acknowledged. The 6-Hayes/Parnassus trolleybus is rerouted around the closed block during closure hours.\n\nNot everyone welcomed the decision. Hayes Valley Neighborhood Safe, a community organization that has documented permit-compliance concerns for more than two years, argued that the street should reopen and that community programming could move to existing public spaces. The group had filed a formal administrative complaint seeking revocation of the permit in April 2026. After the vote, the organization published a statement on its website contesting both the study's findings and the board's decision.\n\nThe closure began in 2020 as part of the city's COVID-era Shared Spaces program and has been renewed several times since. The Public Life Study's final phase is not expected until mid-2027, meaning a complete assessment of the closure's long-term effects will postdate the renewal decision.",
+      "sourceUrl": "https://newzino.com/story/san-francisco-hayes-street-promenade-to-remain-closed-to-cars-for-two-mor-6f90f8",
+      "sourceName": "Newzino / The Voice of San Francisco",
+      "tags": [
+        "transportation",
+        "Hayes Valley",
+        "SFMTA",
+        "pedestrian"
+      ]
+    },
+    {
+      "headline": "650 Divisadero Affordable Tower Enters 2027 With Permits Still Under City Review",
+      "dek": "The 107-unit project near Alamo Square has city entitlements in hand but is waiting on building-permit sign-off before construction can begin.",
+      "body": "The planned ten-story affordable housing building at 650 Divisadero Street — at the corner of Grove Street, one block from Alamo Square — is moving through San Francisco's permitting process as the new year begins. The project received city entitlements in mid-2026, and building permits were submitted in August 2026 and remain under review.\n\nSponsored by Young Community Developers and Jonathan Rose Companies in partnership with the Mayor's Office of Housing and Community Development, the building would add 107 affordable apartments to the Divisadero corridor. The estimated construction cost is approximately $101 million. Published design renderings show roughly 105,900 square feet of housing and bicycle parking for 72 bikes; the current design does not include ground-floor retail.\n\nA second, separate development is also proposed further north on Divisadero: a market-rate project by Greystar — the country's largest apartment developer — which acquired a former car-wash site and is pursuing demolition and construction permits for an eight-story building with 203 apartments and approximately 1,850 square feet of ground-floor retail. The two projects together represent the most significant wave of new housing proposed along the Divisadero corridor in years.",
+      "sourceUrl": "https://bonniespindler.com/blog/the-car-wash-is-finally-coming-down-the-restaurants-around-it-arent-getting-company",
+      "sourceName": "Bonnie Spindler Real Estate",
+      "tags": [
+        "housing",
+        "affordable housing",
+        "Divisadero",
+        "NoPa",
+        "Alamo Square"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Chris Botti at SFJAZZ Center",
+      "startDate": "2027-01-07",
+      "date": "Thursday, January 7 – Tuesday, January 12",
+      "time": "7:30 PM (some matinees)",
+      "location": "Miner Auditorium, SFJAZZ Center, 201 Franklin St, Hayes Valley",
+      "description": "Grammy-winning trumpet star Chris Botti returns to SFJAZZ Center for a run of eight concerts with his nine-piece band — a New Year's tradition in San Francisco that reliably sells out. Tickets at sfjazz.org.",
+      "sourceUrl": "https://www.hautelivingsf.com/2026/12/18/events-calendar-january-2027/",
+      "sourceName": "Haute Living San Francisco / SFJAZZ"
+    },
+    {
+      "title": "Kurt Rosenwinkel at SFJAZZ Center",
+      "startDate": "2027-01-14",
+      "date": "Thursday, January 14 – Sunday, January 17",
+      "time": "7:30 PM",
+      "location": "Miner Auditorium, SFJAZZ Center, 201 Franklin St, Hayes Valley",
+      "description": "Guitarist Kurt Rosenwinkel brings his contemporary jazz sound to Hayes Valley for a multi-night stand at SFJAZZ's Miner Auditorium. Tickets at sfjazz.org.",
+      "sourceUrl": "https://bigcitylocals.com/neighborhoods/hayes-valley",
+      "sourceName": "Big City Locals / SFJAZZ"
+    },
+    {
+      "title": "Charles Altura & Jeremy Pelt All-Star Band at SFJAZZ Center",
+      "startDate": "2027-01-16",
+      "date": "Saturday, January 16",
+      "time": "7:00 PM",
+      "location": "Miner Auditorium, SFJAZZ Center, 201 Franklin St, Hayes Valley",
+      "description": "Guitarist Charles Altura and trumpeter Jeremy Pelt lead an all-star jazz ensemble for one night at the SFJAZZ Center in Hayes Valley. Tickets at sfjazz.org.",
+      "sourceUrl": "https://sfjazz-center.com/",
+      "sourceName": "SFJAZZ Center"
+    },
+    {
+      "title": "Vijay Iyer Trio at SFJAZZ Center",
+      "startDate": "2027-01-21",
+      "date": "Thursday, January 21",
+      "time": "7:30 PM",
+      "location": "Miner Auditorium, SFJAZZ Center, 201 Franklin St, Hayes Valley",
+      "description": "MacArthur Fellow and pianist Vijay Iyer performs with his trio at the SFJAZZ Center, part of the venue's packed January calendar in Hayes Valley. Tickets at sfjazz.org.",
+      "sourceUrl": "https://bigcitylocals.com/neighborhoods/hayes-valley",
+      "sourceName": "Big City Locals / SFJAZZ"
+    },
+    {
+      "title": "Terence Blanchard at SFJAZZ Center",
+      "startDate": "2027-01-29",
+      "date": "Friday, January 29 – Sunday, January 31",
+      "time": "7:30 PM",
+      "location": "Miner Auditorium, SFJAZZ Center, 201 Franklin St, Hayes Valley",
+      "description": "Five-time Grammy-winning trumpeter and composer Terence Blanchard closes out January at the SFJAZZ Center with a three-night run. Tickets at sfjazz.org.",
+      "sourceUrl": "https://sfjazz-center.com/",
+      "sourceName": "SFJAZZ Center"
+    }
+  ],
+  "moreNews": [
+    {
+      "headline": "Hayes Valley Public Life Study Final Report Due Mid-2027",
+      "body": "The Hayes Valley Public Life Study — commissioned by the SFMTA to assess the impact of the Hayes Street weekend closure on businesses, transit, and pedestrian activity — presented preliminary findings in October 2026 but will not be completed until mid-2027, according to SFMTA. The final report is expected to inform any future policy decisions about the long-term future of the promenade, whose permit was just renewed through November 2028. Residents and merchants on both sides of the closure debate have noted the unusual timing: the board voted on renewal before the study was finished.",
+      "sourceUrl": "https://www.hvsafe.com/hayes-street-closure-doc/",
+      "sourceName": "Hayes Valley Neighborhood Safe / SFMTA",
+      "tags": [
+        "Hayes Valley",
+        "SFMTA",
+        "pedestrian",
+        "transportation"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "San Francisco extends Hayes Street car closure for two more years",
+      "url": "https://newzino.com/story/san-francisco-hayes-street-promenade-to-remain-closed-to-cars-for-two-mor-6f90f8",
+      "publication": "Newzino"
+    },
+    {
+      "title": "Hayes Street closure gets extension following SFMTA vote",
+      "url": "https://www.sfexaminer.com/news/community/sfmta-vote-keeps-hayes-street-car-free-from-gough-to-octavia/article_513384f5-bd44-4d7c-878f-fafe01683420.html",
+      "publication": "San Francisco Examiner"
+    },
+    {
+      "title": "Hayes Street Promenade to remain closed to cars for two more years",
+      "url": "https://thevoicesf.org/hayes-street-promenade-to-remain-closed-to-cars-for-two-more-years/",
+      "publication": "The Voice of San Francisco"
+    },
+    {
+      "title": "Hayes Street Closure documentation",
+      "url": "https://www.hvsafe.com/hayes-street-closure-doc/",
+      "publication": "Hayes Valley Neighborhood Safe"
+    },
+    {
+      "title": "What's Changing on Divisadero Street in NoPa",
+      "url": "https://bonniespindler.com/blog/the-car-wash-is-finally-coming-down-the-restaurants-around-it-arent-getting-company",
+      "publication": "Bonnie Spindler Real Estate"
+    },
+    {
+      "title": "Events Calendar: January 2027",
+      "url": "https://www.hautelivingsf.com/2026/12/18/events-calendar-january-2027/",
+      "publication": "Haute Living San Francisco"
+    },
+    {
+      "title": "Hayes Valley Events This Week",
+      "url": "https://bigcitylocals.com/neighborhoods/hayes-valley",
+      "publication": "Big City Locals"
+    },
+    {
+      "title": "SFJAZZ Center Tickets and Schedule",
+      "url": "https://sfjazz-center.com/",
+      "publication": "SFJAZZ Center"
+    }
+  ],
+  "directory": {
+    "restaurants": [
+      {
+        "name": "Rich Table",
+        "cuisineGroup": "Seafood & American",
+        "type": "New American restaurant",
+        "description": "Husband-and-wife chefs Evan and Sarah Rich serve hyper-seasonal, inventive California cuisine in a lively Hayes Valley dining room — one of SF's toughest reservations since 2012.",
+        "address": "199 Gough St, San Francisco, CA 94102",
+        "phone": "415-355-9085",
+        "website": "https://www.richtablesf.com",
+        "neighborhood": "Hayes Valley",
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/r/rich-table-reservations-san-francisco?restref=97309&ot_source=Restaurant+website"
+      },
+      {
+        "name": "RT Bistro",
+        "cuisineGroup": "Seafood & American",
+        "type": "Casual American bistro",
+        "description": "The more casual, 37-seat sister spot to Rich Table — opened early 2026 next door — featuring the RT Bistro burger, one-layer lasagna, and a crowd-pleasing bistro menu.",
+        "address": "101 Oak St, San Francisco, CA 94102",
+        "phone": "415-355-9085",
+        "website": "https://www.richtablesf.com",
+        "neighborhood": "Hayes Valley",
+        "notable": "New",
+        "reservations": "https://www.opentable.com/r/rich-table-reservations-san-francisco?restref=97309&ot_source=Restaurant+website"
+      },
+      {
+        "name": "RT Rotisserie",
+        "cuisineGroup": "Seafood & American",
+        "type": "Casual rotisserie restaurant",
+        "description": "The Rich Table team's fast-casual offshoot focused on rotisserie chicken and home-style seasonal dishes, open daily in Hayes Valley.",
+        "address": "101 Oak St, San Francisco, CA 94102",
+        "phone": "415-355-9085",
+        "website": "https://www.richtablesf.com",
+        "neighborhood": "Hayes Valley",
+        "notable": "New",
+        "reservations": "https://www.opentable.com/r/rich-table-reservations-san-francisco?restref=97309&ot_source=Restaurant+website"
+      },
+      {
+        "name": "Nightbird",
+        "cuisineGroup": "Seafood & American",
+        "type": "Fine-dining tasting menu restaurant",
+        "description": "Chef Kim Alter's intimate, Michelin-recognized Hayes Valley restaurant offers a seasonal tasting menu behind a carved-owl wooden door on Gough Street.",
+        "address": "330 Gough St, San Francisco, CA 94102",
+        "phone": "415-829-7565",
+        "website": "https://www.nightbirdrestaurant.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "Absinthe Brasserie & Bar",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "French brasserie and cocktail bar",
+        "description": "A Hayes Valley institution since 1998, serving upscale French brasserie fare and craft cocktails in a Belle Époque-inspired room steps from SF's performing arts venues.",
+        "address": "398 Hayes St, San Francisco, CA 94102",
+        "phone": "415-551-1590",
+        "website": "https://www.absinthe.com",
+        "neighborhood": "Hayes Valley",
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/restref/client/?ot_source=Restaurant+website&restref=2542"
+      },
+      {
+        "name": "Zuni Café",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "California-French landmark restaurant",
+        "description": "A San Francisco institution since 1979, Zuni occupies a triangular Market Street building and is legendary for its wood-fired roast chicken and brick-oven cooking.",
+        "address": "1658 Market St, San Francisco, CA 94102",
+        "phone": "415-552-2522",
+        "website": "https://www.zunicafe.com",
+        "neighborhood": "Hayes Valley",
+        "notable": "Landmark",
+        "reservations": "https://www.opentable.com/zuni-cafe-reservations-san-francisco?restref=4485&ot_source=Restaurant+website"
+      },
+      {
+        "name": "Suppenküche",
+        "cuisineGroup": "Other",
+        "type": "German beer hall restaurant",
+        "description": "Hayes Valley's beloved Bavarian Wirthaus since 1993, offering hearty German classics like schnitzel, pretzels, and an exceptional specialty beer list.",
+        "address": "525 Laguna St, San Francisco, CA 94102",
+        "phone": "415-252-9289",
+        "website": "https://www.suppenkuche.com",
+        "neighborhood": "Hayes Valley",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Dumpling Home",
+        "cuisineGroup": "Asian",
+        "type": "Chinese dumpling restaurant",
+        "description": "Michelin Bib Gourmand-recognized Hayes Valley spot serving hand-folded xiao long bao (soup dumplings), pan-fried buns, and other Chinese classics.",
+        "address": "298 Gough St, San Francisco, CA 94102",
+        "phone": "415-503-1666",
+        "website": "https://www.dumplinghomesf.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "Hazie's",
+        "cuisineGroup": "Seafood & American",
+        "type": "Contemporary American restaurant and bar",
+        "description": "A stylish Hayes Valley restaurant praised for its cocktails, happy hour, and modern American dinner menu in a comfortable neighborhood setting.",
+        "address": "299 Ivy St, San Francisco, CA 94102",
+        "phone": "415-814-2920",
+        "website": "https://www.haziessf.com",
+        "neighborhood": "Hayes Valley",
+        "notable": "",
+        "reservations": "https://www.opentable.com/r/hazies-reservations-san-francisco?restref=1253980&ot_source=Restaurant+website"
+      },
+      {
+        "name": "Souvla",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Greek fast-casual restaurant",
+        "description": "The original Hayes Valley location of this beloved Greek fast-casual chain, known for rotisserie meats, big salads, and a sunny backyard patio.",
+        "address": "517 Hayes St, San Francisco, CA 94102",
+        "phone": "415-400-5458",
+        "website": "https://www.souvla.com",
+        "neighborhood": "Hayes Valley",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Chez Maman West",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "French bistro",
+        "description": "A cozy Hayes Valley French bistro serving classics like steak frites, mussels, and crêpes in a lively street-side setting.",
+        "address": "401 Gough St, San Francisco, CA 94102",
+        "phone": "415-771-7771",
+        "website": "https://www.chezmamansf.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "Smuggler's Cove",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Tiki bar",
+        "description": "A three-story Hayes Valley tiki bar with more than 1,300 varieties of rum — the largest selection of any bar in the US — and a 80-cocktail menu of tiki classics and originals.",
+        "address": "650 Gough St, San Francisco, CA 94102",
+        "phone": "415-869-1900",
+        "website": "https://www.smugglerscovesf.com",
+        "neighborhood": "Hayes Valley",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Nopa",
+        "cuisineGroup": "Seafood & American",
+        "type": "New American wood-fired restaurant",
+        "description": "The neighborhood namesake at 560 Divisadero has served organic wood-fired California cuisine with a daily-changing menu since 2006, remaining one of SF's most beloved dining rooms.",
+        "address": "560 Divisadero St, San Francisco, CA 94117",
+        "phone": "415-864-8643",
+        "website": "https://www.nopasf.com",
+        "neighborhood": "NoPa",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Bar Crudo",
+        "cuisineGroup": "Seafood & American",
+        "type": "Oyster and seafood raw bar",
+        "description": "A vibrant NoPa raw bar specializing in creative crudo, fresh oysters, and sustainably sourced seafood, with a popular happy hour running Monday through Saturday.",
+        "address": "655 Divisadero St, San Francisco, CA 94117",
+        "phone": "415-409-0679",
+        "website": "https://www.barcrudo.com",
+        "neighborhood": "NoPa",
+        "notable": "",
+        "reservations": "https://www.opentable.com/r/bar-crudo-divisadero-st-reservations-san-francisco?restref=32794&ot_source=Restaurant+website"
+      },
+      {
+        "name": "Horsefeather",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Cocktail bar and New American restaurant",
+        "description": "A reliably good NoPa cocktail bar and restaurant with inventive drinks, fried chicken, duck fat fries, and a warm Arts-and-Crafts-inspired interior open late nightly.",
+        "address": "528 Divisadero St, San Francisco, CA 94117",
+        "phone": "415-817-1939",
+        "website": "https://www.horsefeather.com",
+        "neighborhood": "NoPa",
+        "notable": ""
+      },
+      {
+        "name": "Brenda's Meat & Three",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "Southern comfort food diner",
+        "description": "New Orleans–born chef Brenda Buenviaje's NoPa diner lets diners choose one meat and three sides from a rotating array of down-home Southern classics, with a legendary breakfast menu.",
+        "address": "919 Divisadero St, San Francisco, CA 94115",
+        "phone": "415-926-8657",
+        "website": "https://www.brendasmeatandthree.com",
+        "neighborhood": "NoPa",
+        "notable": "Landmark",
+        "reservations": "https://resy.com/cities/sf/brendas-meat-and-three?date=2020-10-29&seats=2"
+      },
+      {
+        "name": "Nopalito",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "From-scratch Mexican restaurant",
+        "description": "Chef Gonzalo Guzmán's original Broderick Street location — open since 2009 — serving blue-corn tacos, carnitas, and seasonal Mexican dishes rooted in Veracruz family cooking.",
+        "address": "306 Broderick St, San Francisco, CA 94117",
+        "phone": "415-437-0303",
+        "website": "https://www.nopalitosf.com",
+        "neighborhood": "NoPa",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Altamirano Restaurant & Bar",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Peruvian restaurant and bar",
+        "description": "A spacious NoPa Peruvian restaurant with an exhibition kitchen, a lively bar, and an outdoor courtyard with a fire pit for dining al fresco.",
+        "address": "1031 Divisadero St, San Francisco, CA 94115",
+        "phone": "415-449-0100",
+        "website": "https://www.altamiranosf.com",
+        "neighborhood": "NoPa",
+        "notable": "",
+        "reservations": "https://www.opentable.com/r/altamirano-reservations-san-francisco?restref=1366495&ot_source=Restaurant+website"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Hayes Valley Inn",
+        "type": "Budget inn",
+        "description": "A well-located, affordable 2-star inn on Gough Street in the heart of Hayes Valley, offering easy access to the neighborhood's restaurants, shops, and performing arts venues.",
+        "address": "417 Gough St, San Francisco, CA 94102",
+        "phone": "415-431-9131",
+        "website": "https://www.hayesvalleyinn.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "The Grove Inn",
+        "type": "Victorian inn",
+        "description": "A family-owned Italianate-Victorian style inn in the heart of the Alamo Square Historic District, operating for over four decades and continuing a legacy dating to 1865.",
+        "address": "890 Grove St, San Francisco, CA 94117",
+        "phone": "415-929-0780",
+        "website": "https://www.groveinnsf.com",
+        "neighborhood": "Alamo Square",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Symphony Inn",
+        "type": "Budget motel",
+        "description": "A well-maintained budget motel in Hayes Valley, conveniently located near City Hall and the performing arts district with easy access to neighborhood restaurants.",
+        "address": "233 Franklin St, San Francisco, CA 94102",
+        "phone": "415-626-0275",
+        "website": "https://www.symphonyinn.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "Inn at the Opera",
+        "type": "Boutique hotel",
+        "description": "An intimate boutique hotel ideally located in the Performing Arts District near Hayes Valley, catering to opera, symphony, and ballet patrons.",
+        "address": "333 Fulton St, San Francisco, CA 94102",
+        "phone": "415-863-8400",
+        "website": "https://www.innattheopera.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "Casa Loma Hotel",
+        "type": "Budget hotel",
+        "description": "A European-style budget hotel near Hayes Valley offering affordable accommodation with easy access to public transit and the neighborhood's dining scene.",
+        "address": "610 Fillmore St, San Francisco, CA 94117",
+        "phone": "415-552-7100",
+        "website": "https://www.casalomahotel.com",
+        "neighborhood": "Alamo Square",
+        "notable": ""
+      }
+    ],
+    "shops": [
+      {
+        "name": "MAC (Modern Appealing Clothing)",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Independent fashion boutique",
+        "description": "A long-running Hayes Valley fixture carrying local and independent labels — including Dries Van Noten and Junya Watanabe — curated by owners with encyclopedic knowledge of upscale, quirky fashion.",
+        "address": "387 Grove St, San Francisco, CA 94102",
+        "phone": "415-863-3011",
+        "website": "https://www.macsf.com",
+        "neighborhood": "Hayes Valley",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Métier",
+        "shopGroup": "Home & Gifts",
+        "type": "Fine jewelry boutique",
+        "description": "An intimate Hayes Valley jewelry salon specializing in one-of-a-kind estate and contemporary pieces by artists including Gabriella Kiss, Harwell Godfrey, and Gillian Conroy.",
+        "address": "575 Hayes St, San Francisco, CA 94102",
+        "phone": "415-590-2998",
+        "website": "https://www.metiersf.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "AETHER Apparel",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Technical outerwear shop",
+        "description": "A striking Hayes Valley store built from three stacked shipping containers, carrying the brand's full line of technical outerwear and travel-ready layers.",
+        "address": "489 Hayes St, San Francisco, CA 94102",
+        "phone": "415-829-2219",
+        "website": "https://www.aetherapparel.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "Cotton Sheep",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Japanese apparel and goods boutique",
+        "description": "A family-run Hayes Valley boutique specializing in rare Japanese denim labels like Kapital, jewelry from Masato, crafted bags from Porter, and curated home goods.",
+        "address": "572 Hayes St, San Francisco, CA 94102",
+        "phone": "415-551-9980",
+        "website": "https://www.cottonsheepsf.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "Marine Layer",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Casual clothing boutique",
+        "description": "Hayes Valley outpost of the popular SF-founded brand, offering signature soft knits, sweatshirts, and tees made from cotton-modal blends.",
+        "address": "498 Hayes St, San Francisco, CA 94102",
+        "phone": "415-549-6020",
+        "website": "https://www.marinelayer.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "Peak Design",
+        "shopGroup": "Home & Gifts",
+        "type": "Camera and travel gear flagship store",
+        "description": "The flagship Hayes Valley store for the SF-based Peak Design, selling bags, camera straps, tripods, and everyday carry gear in a beautifully designed retail space.",
+        "address": "521 Hayes St, San Francisco, CA 94102",
+        "phone": "415-738-3737",
+        "website": "https://www.peakdesign.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "The Epicurean Trader",
+        "shopGroup": "Specialty Food & Wine",
+        "type": "Specialty food and wine shop",
+        "description": "A curated Hayes Valley shop stocking artisan provisions, craft beer, wine, and spirits alongside an in-house coffee bar.",
+        "address": "401 Cortland Ave, San Francisco, CA 94110",
+        "phone": "415-648-3224",
+        "website": "https://www.theepicureantrader.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "Fiddlesticks",
+        "shopGroup": "Home & Gifts",
+        "type": "Children's boutique",
+        "description": "A cheerful Hayes Street children's boutique stocked with colorful clothing, toys, and books, blending playful design with durable quality.",
+        "address": "540 Hayes St, San Francisco, CA 94102",
+        "phone": "415-252-9929",
+        "website": "https://www.fiddlesticksf.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "Bulo Shoes",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Independent shoe boutique",
+        "description": "A well-regarded Hayes Street shoe boutique carrying a carefully edited selection of European and independent footwear brands.",
+        "address": "418 Hayes St, San Francisco, CA 94102",
+        "phone": "415-255-4939",
+        "website": "https://www.buloshoes.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "minimal",
+        "shopGroup": "Home & Gifts",
+        "type": "Scandinavian home goods shop",
+        "description": "A carefully curated Hayes Valley shop offering Scandinavian-inspired rugs, furniture, lighting, ceramics, and textiles including a large selection of sustainable Swedish rugs.",
+        "address": "450 Hayes St C-1, San Francisco, CA 94102",
+        "phone": "415-487-9950",
+        "website": "https://www.minimalsf.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "Azil Boutique",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Independent jewelry and accessories boutique",
+        "description": "A charming Hayes Valley boutique known for its distinctive jewelry selection and dainty accessories at accessible price points.",
+        "address": "411 Hayes St, San Francisco, CA 94102",
+        "phone": "415-551-9998",
+        "website": "https://www.azilboutique.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "Todd Snyder",
+        "shopGroup": "Fashion & Clothing",
+        "type": "Men's apparel boutique",
+        "description": "The Hayes Valley outpost of the upscale American menswear brand, offering curated clothing, footwear, in-house tailoring, and private appointments.",
+        "address": "590 Hayes St, San Francisco, CA 94102",
+        "phone": "415-800-1313",
+        "website": "https://www.toddsnyder.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      }
+    ],
+    "artEntertainment": [
+      {
+        "name": "SFJAZZ Center",
+        "venueGroup": "Music Venues",
+        "type": "Jazz and world music concert hall",
+        "description": "The first stand-alone structure in the US built specifically for jazz, SFJAZZ presents more than 100 concerts a year in the Robert N. Miner Auditorium and the 100-seat Joe Henderson Lab at the corner of Franklin and Fell streets.",
+        "address": "201 Franklin St, San Francisco, CA 94102",
+        "phone": "866-920-5299",
+        "website": "https://www.sfjazz.org",
+        "neighborhood": "Hayes Valley",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Orpheum Theatre",
+        "venueGroup": "Theater & Comedy",
+        "type": "Broadway touring theater",
+        "description": "A 2,197-seat San Francisco landmark theater dating to 1926, operated by ATG Entertainment (BroadwaySF), hosting major Broadway touring productions on Market Street.",
+        "address": "1192 Market St, San Francisco, CA 94102",
+        "phone": "888-746-1799",
+        "website": "https://us.atgtickets.com/venues/orpheum-theatre",
+        "neighborhood": "Hayes Valley",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Haight Street Art Center",
+        "venueGroup": "Art Galleries",
+        "type": "Nonprofit poster art gallery and printmaking studio",
+        "description": "Opened in 2017, this nonprofit gallery and printmaking studio at 215 Haight Street celebrates the history and cultural impact of poster art, with free rotating exhibitions open Thursday–Sunday.",
+        "address": "215 Haight St, San Francisco, CA 94102",
+        "phone": "415-900-4106",
+        "website": "https://haightstreetart.org",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "Hayes Valley Art Works",
+        "venueGroup": "Art Galleries",
+        "type": "Community art space and gallery",
+        "description": "A converted shipping-container gallery at Oak and Octavia operated by the Hayes Valley Neighborhood Association, hosting exhibitions, monthly Jazz Jams, weekend workshops, and a community garden.",
+        "address": "295 Oak St, San Francisco, CA 94102",
+        "phone": "",
+        "website": "https://hayesvalleyartworks.org",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "Alamo Square Park",
+        "venueGroup": "Museums & Cultural",
+        "type": "Historic hilltop park",
+        "description": "The iconic hilltop park famous for the \"Painted Ladies\" Victorian row houses along Steiner Street, offering panoramic views of the San Francisco skyline and a beloved gathering space for locals.",
+        "address": "Hayes St & Steiner St, San Francisco, CA 94117",
+        "phone": "",
+        "website": "https://sfrecpark.org",
+        "neighborhood": "Alamo Square",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Madrone Art Bar",
+        "venueGroup": "Music Venues",
+        "type": "Art bar and live music venue",
+        "description": "A distinctive Divisadero bar where local artists display work on the walls, friendly neighborhood clientele mingles amid eclectic décor, and live music fills the room on select nights.",
+        "address": "500 Divisadero St, San Francisco, CA 94117",
+        "phone": "415-241-0202",
+        "website": "https://www.madroneartbar.com",
+        "neighborhood": "NoPa",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Patricia's Green",
+        "venueGroup": "Museums & Cultural",
+        "type": "Public art park",
+        "description": "The social heart of Hayes Valley: a pocket park on Octavia Boulevard featuring rotating Burning Man–inspired sculpture installations and picnic space created after the Central Freeway was removed.",
+        "address": "Octavia Blvd & Hayes St, San Francisco, CA 94102",
+        "phone": "",
+        "website": "https://sfrecpark.org",
+        "neighborhood": "Hayes Valley",
+        "notable": "Landmark"
+      }
+    ],
+    "gymsRecreation": [
+      {
+        "name": "Folk Yoga NoPa",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Community yoga studio",
+        "description": "One of San Francisco's oldest locally-owned yoga studios — operating since 1998 — in a charming Victorian on Divisadero Street, offering hot, power, prenatal, restorative, and yin yoga classes.",
+        "address": "286 Divisadero St, San Francisco, CA 94117",
+        "phone": "415-552-9644",
+        "website": "https://www.folksf.com",
+        "neighborhood": "NoPa",
+        "notable": "Landmark"
+      },
+      {
+        "name": "Live Fit Gym – Hayes Valley",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Boutique personal training gym",
+        "description": "A family-owned, highly rated Hayes Valley gym on Octavia Street offering personalized training, chiropractic, massage, and small-group fitness classes.",
+        "address": "323 Octavia St, San Francisco, CA 94102",
+        "phone": "415-829-4765",
+        "website": "https://www.livefitgym.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "Perform For Life SF",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Fitness and personal training studio",
+        "description": "A top-rated Hayes Valley studio offering group fitness classes, personal training, and performance coaching in a supportive, community-focused environment.",
+        "address": "555 Fulton St, San Francisco, CA 94102",
+        "phone": "415-484-4094",
+        "website": "https://www.performforlifesf.com",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "CorePower Yoga – NoPa",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Hot yoga and sculpt studio",
+        "description": "A modern heated studio on Divisadero Street offering hot yoga, yoga sculpt, power vinyasa, functional strength training, and restorative recovery classes for all levels.",
+        "address": "619 Divisadero St, San Francisco, CA 94117",
+        "phone": "415-913-4949",
+        "website": "https://www.corepoweryoga.com/yoga-studios/ca/san-francisco/nopa",
+        "neighborhood": "NoPa",
+        "notable": ""
+      },
+      {
+        "name": "Club Pilates – NoPa",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Reformer Pilates studio",
+        "description": "A NoPa reformer-based Pilates studio on Fulton Street offering full-body group workout classes designed to increase mobility, balance, and strength.",
+        "address": "1720 Fulton St, San Francisco, CA 94117",
+        "phone": "415-992-6620",
+        "website": "https://www.clubpilates.com",
+        "neighborhood": "NoPa",
+        "notable": ""
+      },
+      {
+        "name": "LuxFit – Hayes Valley",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "Outdoor personal training gym",
+        "description": "A premier outdoor gym on Octavia Street in Hayes Valley offering personal training, small-group outdoor workouts, and open gym memberships.",
+        "address": "432 Octavia St, San Francisco, CA 94102",
+        "phone": "415-799-5891",
+        "website": "https://luxfitsf.com/locations/hayes-valley",
+        "neighborhood": "Hayes Valley",
+        "notable": ""
+      },
+      {
+        "name": "FITNESS SF – Fillmore",
+        "venueGroup": "Gyms & CrossFit",
+        "type": "Full-service gym",
+        "description": "A well-priced, full-service gym in the Western Addition open until midnight on most nights, offering cardio equipment, free weights, and group fitness classes.",
+        "address": "1455 Fillmore St, San Francisco, CA 94115",
+        "phone": "415-440-9390",
+        "website": "https://www.fitnesssf.com",
+        "neighborhood": "NoPa",
+        "notable": ""
+      },
+      {
+        "name": "Panhandle Park",
+        "venueGroup": "Parks & Outdoor Recreation",
+        "type": "Linear park and recreation corridor",
+        "description": "The long, tree-lined Panhandle strip connecting the NoPa neighborhood to Golden Gate Park is a beloved outdoor space for running, cycling, dog-walking, and informal recreation.",
+        "address": "Fell St & Stanyan St, San Francisco, CA 94117",
+        "phone": "",
+        "website": "https://sfrecpark.org",
+        "neighborhood": "NoPa",
+        "notable": "Landmark"
+      }
+    ]
+  },
+  "weather": {
+    "issuedOn": "2027-01-01",
+    "source": "National Weather Service",
+    "days": [
+      {
+        "date": "2027-01-01",
+        "high": 53,
+        "low": 43,
+        "summary": "Chance Light Rain",
+        "condition": "rain",
+        "precip": 30
+      },
+      {
+        "date": "2027-01-02",
+        "high": 55,
+        "low": 46,
+        "summary": "Sunny then Slight Chance Light Rain",
+        "condition": "rain",
+        "precip": 19
+      },
+      {
+        "date": "2027-01-03",
+        "high": 58,
+        "low": 46,
+        "summary": "Rain",
+        "condition": "rain",
+        "precip": 100
+      },
+      {
+        "date": "2027-01-04",
+        "high": 58,
+        "low": 49,
+        "summary": "Light Rain Likely",
+        "condition": "rain",
+        "precip": 56
+      },
+      {
+        "date": "2027-01-05",
+        "high": 61,
+        "low": 52,
+        "summary": "Light Rain",
+        "condition": "rain",
+        "precip": 89
+      },
+      {
+        "date": "2027-01-06",
+        "high": 62,
+        "low": 52,
+        "summary": "Light Rain",
+        "condition": "rain",
+        "precip": 86
+      },
+      {
+        "date": "2027-01-07",
+        "high": 62,
+        "low": null,
+        "summary": "Light Rain Likely",
+        "condition": "rain",
+        "precip": 74
+      }
+    ]
+  }
+}
