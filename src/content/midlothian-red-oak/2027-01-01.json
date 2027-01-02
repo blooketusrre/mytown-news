@@ -487,6 +487,18 @@
         "website": "",
         "neighborhood": "Red Oak",
         "notable": ""
+      },
+      {
+        "name": "Mo' Bettahs Hawaiian Style Food",
+        "cuisineGroup": "Asian",
+        "type": "Hawaiian plate lunch restaurant",
+        "description": "Fast-casual Hawaiian plate lunch spot in Main Street Towne Crossing serving teriyaki chicken, katsu, and island-style sides with a loyalty rewards program.",
+        "address": "201 Nicolette Creek Rd, Ste 131, Midlothian, TX 76065",
+        "phone": "469-552-9032",
+        "website": "https://locations.mobettahs.com/tx/midlothian/e492672/",
+        "reservations": "",
+        "neighborhood": "Midlothian",
+        "notable": "New"
       }
     ],
     "hotels": [
@@ -646,7 +658,7 @@
         "shopGroup": "Specialty Food & Wine",
         "type": "Full-service grocery store",
         "description": "New 59,000-square-foot Tom Thumb supermarket at FM 1387 featuring a full deli, bakery, pharmacy with drive-thru, and an in-store Starbucks.",
-        "address": "FM 1387 & N Walnut Grove Rd, Midlothian, TX 76065",
+        "address": "4221 FM 1387, Midlothian, TX 76065",
         "phone": "",
         "website": "https://www.tomthumb.com",
         "neighborhood": "Midlothian",

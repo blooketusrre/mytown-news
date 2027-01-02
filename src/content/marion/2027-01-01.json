@@ -355,8 +355,8 @@
         "cuisineGroup": "Mexican & Latin American",
         "type": "Taco bar and cantina",
         "description": "New downtown Marion taco joint praised for its wings and dips, with a bar and late-evening hours.",
-        "address": "Marion, OH 43302",
-        "phone": "",
+        "address": "142 N Main St, Marion, OH 43302",
+        "phone": "740-914-4025",
         "website": "",
         "neighborhood": "Marion",
         "notable": "New"
@@ -366,8 +366,8 @@
         "cuisineGroup": "Seafood & American",
         "type": "American steakhouse and grill",
         "description": "Full-service American steakhouse and grill in Marion offering steak, seafood, and hearty comfort entrees.",
-        "address": "Marion, OH 43302",
-        "phone": "",
+        "address": "1677 Marion Mount Gilead Rd Suite 100, Marion, OH 43302",
+        "phone": "740-725-9033",
         "website": "",
         "neighborhood": "Marion",
         "notable": ""
@@ -377,11 +377,23 @@
         "cuisineGroup": "Seafood & American",
         "type": "Southern barbecue restaurant",
         "description": "Marion barbecue spot serving slow-smoked Southern BBQ dishes.",
-        "address": "Marion, OH 43302",
-        "phone": "",
+        "address": "633 Bellefontaine Ave, Marion, OH 43302",
+        "phone": "740-262-3346",
         "website": "",
         "neighborhood": "Marion",
         "notable": ""
+      },
+      {
+        "name": "OX-B's",
+        "cuisineGroup": "Other",
+        "type": "Fast-casual wings & wraps restaurant",
+        "description": "Newark-based fast-casual chain serving wings, wraps, salads and sandwiches, opened its first Marion location in May 2026 as part of the downtown Lydia redevelopment project.",
+        "address": "172 S Main St, Marion, OH 43302",
+        "phone": "614-705-6000",
+        "website": "https://oxbs.com",
+        "reservations": "",
+        "neighborhood": "Downtown Marion",
+        "notable": "New"
       }
     ],
     "hotels": [

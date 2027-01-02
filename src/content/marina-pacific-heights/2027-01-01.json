@@ -433,7 +433,7 @@
         "cuisineGroup": "Asian",
         "type": "Chinese dumpling restaurant",
         "description": "Popular Pacific Heights lunch and dinner spot presenting a creative menu of steamed and pan-fried dumplings in a stylishly designed space.",
-        "address": "2117 Fillmore St, San Francisco, CA 94115",
+        "address": "2114 Fillmore St, San Francisco, CA 94115",
         "phone": "415-896-2888",
         "website": "https://www.dumplingstory.com",
         "neighborhood": "Pacific Heights",
@@ -471,7 +471,44 @@
         "phone": "415-440-1950",
         "website": "https://www.pacificcatch.com",
         "neighborhood": "Marina District",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/restref/client/?rid=117283&restref=117283"
+      },
+      {
+        "name": "Lobalita",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Modern Mexican cantina",
+        "description": "Vibrant modern cantina from the team behind Mamacita and Bar Darling, serving creative Mexican fare in the former Tipsy Pig space on Chestnut Street.",
+        "address": "2231 Chestnut St, San Francisco, CA 94123",
+        "phone": "",
+        "website": "https://www.lobalitasf.com",
+        "reservations": "",
+        "neighborhood": "Marina District",
+        "notable": "New"
+      },
+      {
+        "name": "Norcina",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Italian-inspired restaurant",
+        "description": "Intimate Italian-inspired neighborhood restaurant on Pierce Street from the team behind Frankie's cocktail bar, known for handmade pasta and a focused wine list.",
+        "address": "3251 Pierce St, San Francisco, CA 94123",
+        "phone": "",
+        "website": "https://www.norcinasf.com",
+        "reservations": "",
+        "neighborhood": "Marina District",
+        "notable": "New"
+      },
+      {
+        "name": "Kaiyō Handroll Bar",
+        "cuisineGroup": "Asian",
+        "type": "Japanese handroll bar",
+        "description": "Casual handroll bar on Union Street serving made-to-order temaki and Japanese small plates from the Brick by Brick Hospitality Group.",
+        "address": "1838 Union St, San Francisco, CA 94123",
+        "phone": "",
+        "website": "",
+        "reservations": "",
+        "neighborhood": "Cow Hollow",
+        "notable": "New"
       }
     ],
     "hotels": [

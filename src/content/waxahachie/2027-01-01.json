@@ -374,6 +374,42 @@
         "website": "",
         "neighborhood": "Waxahachie",
         "notable": ""
+      },
+      {
+        "name": "Butter & Grace",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "Breakfast and brunch café",
+        "description": "Family-owned Southern comfort-food café and full bar on the N Hwy 77 retail strip, open since 2020 and known for biscuits, brunch plates, and evening dinner service Wed–Fri.",
+        "address": "1585 N Hwy 77, Waxahachie, TX 75165",
+        "phone": "(214) 980-1679",
+        "website": "https://www.butterandgrace.com",
+        "reservations": "",
+        "neighborhood": "North Waxahachie",
+        "notable": ""
+      },
+      {
+        "name": "Morning Table",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "Independent breakfast and lunch café",
+        "description": "Mexican-American breakfast-and-lunch spot in the Enterprise Pkwy retail center, open since January 2025 and known for vibrant brunch dishes.",
+        "address": "2002 Enterprise Pkwy #140, Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "reservations": "",
+        "neighborhood": "South Waxahachie",
+        "notable": "New"
+      },
+      {
+        "name": "Super Marisquero Seafood Bar",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Mexican seafood bar (mariscos)",
+        "description": "Full-bar Mexican-style mariscos restaurant on Ferris Ave south of the historic square, open since October 2025.",
+        "address": "704 Ferris Ave, Waxahachie, TX 75165",
+        "phone": "",
+        "website": "",
+        "reservations": "",
+        "neighborhood": "Downtown Waxahachie",
+        "notable": "New"
       }
     ],
     "hotels": [
@@ -779,6 +815,28 @@
         "website": "",
         "neighborhood": "Waxahachie",
         "notable": ""
+      },
+      {
+        "name": "Jazzercise Waxahachie",
+        "venueGroup": "Cycling & Rowing",
+        "type": "Dance fitness studio",
+        "description": "Franchised dance-cardio and strength-training studio that opened in February 2026 on Water Street, offering multiple class formats for all fitness levels.",
+        "address": "408 Water St, Waxahachie, TX 75165",
+        "phone": "(214) 797-1472",
+        "website": "https://www.jazzercise.com",
+        "neighborhood": "Downtown Waxahachie",
+        "notable": "New"
+      },
+      {
+        "name": "BODYBAR Pilates Waxahachie",
+        "venueGroup": "Yoga & Pilates",
+        "type": "Reformer Pilates studio",
+        "description": "Franchised reformer Pilates studio that opened March 9, 2026 on N Highway 77, offering group classes for all levels.",
+        "address": "1796 N Highway 77, Waxahachie, TX 75165",
+        "phone": "(469) 843-1282",
+        "website": "https://www.bodybarmethod.com",
+        "neighborhood": "North Waxahachie",
+        "notable": "New"
       }
     ]
   },

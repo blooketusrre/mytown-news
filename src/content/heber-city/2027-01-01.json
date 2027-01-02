@@ -271,11 +271,12 @@
         "cuisineGroup": "Seafood & American",
         "type": "American bar and restaurant",
         "description": "Newly opened Heber City spot with a varied menu spanning bowls to pasta to burgers and pizza, plus a covered outdoor dining area.",
-        "address": "Heber City, UT 84032",
-        "phone": "",
-        "website": "https://www.yelp.com/biz/preemos-restaurant-and-bar-heber-city",
+        "address": "734 W 100 S, Heber City, UT 84032",
+        "phone": "435-777-5103",
+        "website": "https://preemosrestaurant.com/",
         "neighborhood": "Heber City",
-        "notable": "New"
+        "notable": "New",
+        "reservations": "https://www.opentable.com/r/preemos-heber-city"
       },
       {
         "name": "Tacos El Guero #1 – Heber City",
@@ -364,6 +365,18 @@
         "website": "https://www.yelp.com/biz/harvest-midway",
         "neighborhood": "Midway",
         "notable": ""
+      },
+      {
+        "name": "The Olive Press Café",
+        "cuisineGroup": "Coffee & Cafés",
+        "type": "Café and coffee bar",
+        "description": "European-inspired café nestled inside a restored 1800s milking barn alongside The Dainty Pear Co., serving artisan coffee, fresh gelato, and gourmet sandwiches.",
+        "address": "152 W 100 N, Midway, UT 84049",
+        "phone": "435-315-3189",
+        "website": "https://theolivepresscafe.toast.site/",
+        "reservations": "",
+        "neighborhood": "Midway",
+        "notable": "New"
       }
     ],
     "hotels": [

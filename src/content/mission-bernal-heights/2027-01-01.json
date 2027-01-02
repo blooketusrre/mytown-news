@@ -373,12 +373,12 @@
         "cuisineGroup": "Seafood & American",
         "type": "American fusion restaurant",
         "description": "Locally owned Bernal Heights restaurant offering refined American dishes in a space that works equally well for weeknight dinners and special occasions.",
-        "address": "3rd Cousin, Bernal Heights",
+        "address": "919 Cortland Ave",
         "phone": "",
         "website": "https://www.3rdcousinsf.com",
         "neighborhood": "Bernal Heights",
         "notable": "",
-        "reservations": "https://www.opentable.com/booking/restref/availability?correlationId=3fde86ad-c3de-4b78-b204-6aadc022148b&restRef=114886&otSource=Restaurant+website"
+        "reservations": "https://www.opentable.com/r/3rd-cousin-san-francisco"
       },
       {
         "name": "The Front Porch",
@@ -469,6 +469,18 @@
         "neighborhood": "Bernal Heights",
         "notable": "Landmark",
         "reservations": "https://www.exploretock.com/blue-plate-san-francisco"
+      },
+      {
+        "name": "Chicano Nuevo",
+        "cuisineGroup": "Mexican & Latin American",
+        "type": "Northern Mexican tasting menu",
+        "description": "Chef Abraham Núñez's long-anticipated brick-and-mortar brings a Baja-centric six-course tasting menu — built around fish tacos, ceviche, and squid-ink corn — to Mission Street after nearly a decade as a pop-up.",
+        "address": "3355 Mission St",
+        "phone": "",
+        "website": "https://www.chicanonuevo.com",
+        "reservations": "https://www.opentable.com/r/chicano-nuevo-san-francisco",
+        "neighborhood": "Bernal Heights",
+        "notable": "New"
       }
     ],
     "hotels": [
@@ -666,9 +678,9 @@
         "venueGroup": "Art Galleries",
         "type": "Contemporary art gallery",
         "description": "Mission District gallery founded in 2019 featuring a dynamic exhibition program of emerging and mid-career artists.",
-        "address": "2232 Mission St",
-        "phone": "",
-        "website": "https://www.vossgallery.com",
+        "address": "3344 24th St",
+        "phone": "415-234-3691",
+        "website": "https://vossgallery.art",
         "neighborhood": "Mission District",
         "notable": ""
       },

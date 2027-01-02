@@ -472,6 +472,42 @@
         "website": "https://www.rnglounge.com",
         "neighborhood": "Chinatown",
         "notable": "Landmark"
+      },
+      {
+        "name": "Goldenette",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "Retro American diner",
+        "description": "Bright, retro-styled all-day diner from chef Wes Rowe serving breakfast sandwiches, smash burgers, milkshakes, and bread-pudding French toast — named SF Chronicle's best new diner of 2026.",
+        "address": "1601 Polk St",
+        "phone": "415-928-1233",
+        "website": "https://www.goldenettediner.com",
+        "reservations": "",
+        "neighborhood": "Polk Gulch",
+        "notable": "New"
+      },
+      {
+        "name": "Denya Ramen",
+        "cuisineGroup": "Asian",
+        "type": "Hakata-style ramen restaurant",
+        "description": "Compact Polk Gulch ramen shop opened March 2026 specializing in Hakata-style tonkotsu and chicken broths, with toppings served separately so diners can customize each bowl.",
+        "address": "1639 Polk St",
+        "phone": "",
+        "website": "",
+        "reservations": "",
+        "neighborhood": "Polk Gulch",
+        "notable": "New"
+      },
+      {
+        "name": "Handroll Hawker",
+        "cuisineGroup": "Asian",
+        "type": "Australian-style handroll counter",
+        "description": "Bright-pink grab-and-go sushi counter opened September 2026 by Melbourne native Romi Trower, serving nine varieties of uncut cylindrical handrolls daily from 11:30 a.m. to 7:30 p.m.",
+        "address": "2360 Polk St",
+        "phone": "415-697-9170",
+        "website": "https://www.handrollhawker.com",
+        "reservations": "",
+        "neighborhood": "Russian Hill",
+        "notable": "New"
       }
     ],
     "hotels": [

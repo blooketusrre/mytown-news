@@ -286,18 +286,6 @@
         "reservations": "https://www.opentable.com/booking/experiences-availability?experienceId=250956&restref=1010332&rid=1010332"
       },
       {
-        "name": "Aziza",
-        "cuisineGroup": "Mediterranean & Middle Eastern",
-        "type": "Moroccan restaurant",
-        "description": "Acclaimed Moroccan restaurant on Geary Boulevard serving inventive contemporary Moroccan cuisine in an elegant, warmly lit setting.",
-        "address": "5800 Geary Blvd",
-        "phone": "(415) 682-4196",
-        "website": "https://www.azizasf.com",
-        "neighborhood": "Outer Richmond",
-        "notable": "Landmark",
-        "reservations": "https://www.opentable.com/r/aziza-san-francisco?avt=eyJ2IjoyLCJtIjowLCJwIjowLCJzIjowLCJuIjowfQ&p=2&sd=2026-02-05T19%3A00%3A00"
-      },
-      {
         "name": "Bella Trattoria",
         "cuisineGroup": "Italian & Deli",
         "type": "Southern Italian trattoria",
@@ -330,7 +318,8 @@
         "phone": "",
         "website": "https://www.rosepizzeria.com",
         "neighborhood": "Inner Richmond",
-        "notable": "New"
+        "notable": "New",
+        "reservations": "https://resy.com/cities/san-francisco-ca/venues/rose-pizzeria-sf"
       },
       {
         "name": "Pizzetta 211",
@@ -396,6 +385,30 @@
         "address": "189 Sixth Ave",
         "phone": "",
         "website": "https://www.kissatenhifi.com",
+        "neighborhood": "Inner Richmond",
+        "notable": "New"
+      },
+      {
+        "name": "Honeymood",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "Asian-American brunch restaurant",
+        "description": "Vibrant Inner Richmond brunch spot blending American breakfast classics with Korean and Japanese flavors, known for eggs Benedict variations, fried chicken and waffles, and specialty lattes.",
+        "address": "726 Clement St",
+        "phone": "415-213-5710",
+        "website": "https://www.honeymoodsf.com",
+        "reservations": "",
+        "neighborhood": "Inner Richmond",
+        "notable": "New"
+      },
+      {
+        "name": "Clementina",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Gluten-free Italian trattoria",
+        "description": "Fully gluten-free Italian trattoria on Clement Street, opened March 2026 in the former Bettola space, serving housemade pastas and classic Italian dishes in a warm neighborhood setting.",
+        "address": "343 Clement St",
+        "phone": "",
+        "website": "",
+        "reservations": "",
         "neighborhood": "Inner Richmond",
         "notable": "New"
       }

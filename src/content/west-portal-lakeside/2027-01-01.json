@@ -316,7 +316,7 @@
         "cuisineGroup": "Mexican & Latin American",
         "type": "Peruvian restaurant",
         "description": "Neighborhood Peruvian spot in West Portal serving solid ceviche, lomo saltado, and other Latin staples in large portions.",
-        "address": "310 W Portal Ave, San Francisco, CA 94127",
+        "address": "24 W Portal Ave, San Francisco, CA 94127",
         "phone": "",
         "website": "",
         "neighborhood": "West Portal",
@@ -442,6 +442,30 @@
         "website": "https://85cbakerycafe.com",
         "neighborhood": "Stonestown",
         "notable": ""
+      },
+      {
+        "name": "Proposition Chicken",
+        "cuisineGroup": "Seafood & American",
+        "type": "Fast-casual chicken restaurant",
+        "description": "SF-grown fast-casual spot serving fried, rotisserie, and tofu chicken in sandwiches, salads, and plates, with a rare West Portal outdoor patio.",
+        "address": "16 W Portal Ave, San Francisco, CA 94127",
+        "phone": "415-571-8136",
+        "website": "https://www.propositionchicken.com/sf-westportal",
+        "reservations": "",
+        "neighborhood": "West Portal",
+        "notable": "New"
+      },
+      {
+        "name": "Raising Cane's",
+        "cuisineGroup": "Seafood & American",
+        "type": "Fast-food chicken fingers chain",
+        "description": "Louisiana-founded chain known for its chicken fingers, Texas toast, and signature dipping sauce, opened at Stonestown in October 2026.",
+        "address": "3251 20th Ave (Stonestown Galleria), San Francisco, CA 94132",
+        "phone": "",
+        "website": "https://www.raisingcanes.com",
+        "reservations": "",
+        "neighborhood": "Stonestown",
+        "notable": "New"
       }
     ],
     "hotels": [],

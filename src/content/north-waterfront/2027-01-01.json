@@ -456,7 +456,7 @@
         "cuisineGroup": "Asian",
         "type": "Korean fusion brunch restaurant",
         "description": "A hip, locally-owned Korean fusion brunch spot at Fisherman's Wharf known for its seafood pancakes and modern takes on Korean-American brunch dishes.",
-        "address": "300 Jefferson St",
+        "address": "505 Beach St",
         "phone": "415-440-1975",
         "website": "https://surisansf.com",
         "neighborhood": "Fisherman's Wharf",
@@ -507,6 +507,30 @@
         "website": "https://northbeachcantina.com",
         "neighborhood": "North Beach",
         "notable": ""
+      },
+      {
+        "name": "Everett and Jones Barbeque",
+        "cuisineGroup": "Seafood & American",
+        "type": "Barbecue restaurant",
+        "description": "Oakland barbecue institution returning to San Francisco after decades away, serving smoked meats and Southern sides with live music planned at its two-story Fisherman's Wharf location.",
+        "address": "300 Jefferson St",
+        "phone": "",
+        "website": "https://www.eandj-bbq.com",
+        "reservations": "",
+        "neighborhood": "Fisherman's Wharf",
+        "notable": "New"
+      },
+      {
+        "name": "Woods Grotto",
+        "cuisineGroup": "Bars & Wine Bars",
+        "type": "Craft brewery taproom and bar",
+        "description": "The Fisherman's Wharf outpost of beloved SF craft brewery Woods Beer & Wine Co., occupying the former Fishermen's Grotto space with indoor seating, outdoor patio, craft beer, natural wine, and — for the first time in the brand — cocktails.",
+        "address": "2847 Taylor St",
+        "phone": "",
+        "website": "https://woodsbeer.com",
+        "reservations": "",
+        "neighborhood": "Fisherman's Wharf",
+        "notable": "New"
       },
       {
         "name": "Julius' Castle",

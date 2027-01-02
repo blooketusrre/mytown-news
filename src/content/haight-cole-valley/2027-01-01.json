@@ -342,17 +342,6 @@
         "reservations": "https://www.opentable.com/r/cole-valley-tavern-reservations-san-francisco?restref=1377625"
       },
       {
-        "name": "InoVino",
-        "cuisineGroup": "Bars & Wine Bars",
-        "type": "Italian wine bar",
-        "description": "Intimate Cole Valley wine bar with an excellent selection of Italian bottles, solid pastas, and charcuterie-and-cheese boards in a cozy setting.",
-        "address": "108B Carl St",
-        "phone": "415-681-3770",
-        "website": "https://www.inovinosanfrancisco.com",
-        "neighborhood": "Cole Valley",
-        "notable": ""
-      },
-      {
         "name": "Crepes On Cole",
         "cuisineGroup": "Brunch & Breakfast",
         "type": "Crêperie and casual diner",
@@ -445,9 +434,33 @@
         "cuisineGroup": "Coffee & Cafés",
         "type": "Coffee shop",
         "description": "New Cole Valley coffee shop inside the Yardsale outdoor apparel store, drawing queues for iced hojicha lattes with black-sesame cold foam.",
-        "address": "879 Cole St",
+        "address": "925 Cole St",
         "phone": "",
         "website": "https://www.yardsalesf.com",
+        "neighborhood": "Cole Valley",
+        "notable": "New"
+      },
+      {
+        "name": "Pasta Supply Co",
+        "cuisineGroup": "Italian & Deli",
+        "type": "Fresh pasta counter and market",
+        "description": "Chef Anthony Strong's third SF location brings handmade pastas in rotating shapes and sauces, plus take-home pasta and pantry staples, to a compact counter-service space in a former Peet's Coffee.",
+        "address": "919 Cole St",
+        "phone": "",
+        "website": "https://www.pastasupplyco.com",
+        "reservations": "",
+        "neighborhood": "Cole Valley",
+        "notable": "New"
+      },
+      {
+        "name": "Saiko Handroll Bar",
+        "cuisineGroup": "Asian",
+        "type": "Japanese handroll bar",
+        "description": "Intimate temaki spot from Hamano Sushi's chef Jiro Lin, serving premium handrolls filled with unagi, spicy tuna, uni, and scallops with truffle, plus gyoza and karaage, at a 10-seat counter in the former Kamekyo.",
+        "address": "943 Cole St",
+        "phone": "",
+        "website": "",
+        "reservations": "",
         "neighborhood": "Cole Valley",
         "notable": "New"
       }

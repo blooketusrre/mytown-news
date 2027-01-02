@@ -158,7 +158,7 @@
         "cuisineGroup": "Seafood & American",
         "type": "Casual American bistro",
         "description": "The more casual, 37-seat sister spot to Rich Table — opened early 2026 next door — featuring the RT Bistro burger, one-layer lasagna, and a crowd-pleasing bistro menu.",
-        "address": "101 Oak St, San Francisco, CA 94102",
+        "address": "205 Oak St, San Francisco, CA 94102",
         "phone": "415-355-9085",
         "website": "https://www.richtablesf.com",
         "neighborhood": "Hayes Valley",
@@ -347,6 +347,30 @@
         "neighborhood": "NoPa",
         "notable": "",
         "reservations": "https://www.opentable.com/r/altamirano-reservations-san-francisco?restref=1366495&ot_source=Restaurant+website"
+      },
+      {
+        "name": "Sforno",
+        "cuisineGroup": "Pizza & Sandwiches",
+        "type": "Neapolitan pizzeria",
+        "description": "Counter-service Neapolitan wood-oven pizzeria serving pizzas, calzones, and Italian panozzi sandwiches, ideally positioned for a pie on Patricia's Green.",
+        "address": "514 Octavia St, San Francisco, CA 94102",
+        "phone": "",
+        "website": "",
+        "reservations": "",
+        "neighborhood": "Hayes Valley",
+        "notable": "New"
+      },
+      {
+        "name": "Celamis Cafe",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "Algerian all-day café",
+        "description": "All-day Algerian café serving bagels, toasts, savory and sweet msemen wraps, stuffed kesra, pastries, coffee, and tea.",
+        "address": "201 Fell St, San Francisco, CA 94102",
+        "phone": "",
+        "website": "",
+        "reservations": "",
+        "neighborhood": "Hayes Valley",
+        "notable": "New"
       }
     ],
     "hotels": [
@@ -533,6 +557,17 @@
         "website": "https://www.toddsnyder.com",
         "neighborhood": "Hayes Valley",
         "notable": ""
+      },
+      {
+        "name": "Sol Bakery",
+        "shopGroup": "Bakeries & Desserts",
+        "type": "Artisan bakery",
+        "description": "Pop-up turned brick-and-mortar from baker Marisa Williams, known for NYT-praised guava tarts, sourdough croissants, focaccia, and seasonal pastries.",
+        "address": "1696 Hayes St, San Francisco, CA 94117",
+        "phone": "",
+        "website": "https://www.instagram.com/sol___bakery/",
+        "neighborhood": "NoPa",
+        "notable": "New"
       }
     ],
     "artEntertainment": [

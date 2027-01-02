@@ -460,6 +460,18 @@
         "website": "https://www.roliroti.com",
         "neighborhood": "Embarcadero",
         "notable": ""
+      },
+      {
+        "name": "Shinka",
+        "cuisineGroup": "Asian",
+        "type": "Japanese-French fine dining",
+        "description": "Chef Fumio Yonezawa's elegant kaiseki-meets-French tasting menu restaurant inside The Jay Hotel, from the Omakase Restaurant Group.",
+        "address": "333 Battery St",
+        "phone": "415-375-8041",
+        "website": "https://www.shinkasf.com",
+        "reservations": "https://www.opentable.com/r/shinka-san-francisco",
+        "neighborhood": "Financial District",
+        "notable": "New"
       }
     ],
     "hotels": [
@@ -754,17 +766,6 @@
         "website": "https://www.sfmuseum.org",
         "neighborhood": "Financial District",
         "notable": ""
-      },
-      {
-        "name": "Embarcadero Center Cinema",
-        "venueGroup": "Cinema",
-        "type": "Independent and art-house cinema",
-        "description": "Long-running Landmark Theatres cinema in Embarcadero Center 1, screening independent, foreign, and art-house films for Financial District audiences.",
-        "address": "1 Embarcadero Center, Promenade Level",
-        "phone": "415-352-0835",
-        "website": "https://www.landmarktheatres.com",
-        "neighborhood": "Embarcadero",
-        "notable": "Landmark"
       }
     ],
     "gymsRecreation": [

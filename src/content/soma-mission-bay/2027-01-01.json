@@ -368,7 +368,7 @@
         "cuisineGroup": "Asian",
         "type": "Singaporean hawker-style restaurant",
         "description": "A five-year SoMa institution serving authentic Singaporean classics — five-spice Hainanese chicken rice, Char Kway Teow noodles — in an unfussy, minority-owned setting.",
-        "address": "214 Fremont St, San Francisco, CA 94105",
+        "address": "135 4th St (Metreon Food Court), San Francisco, CA 94103",
         "phone": "415-872-9410",
         "website": "https://www.dabaosf.com",
         "neighborhood": "South of Market",
@@ -428,6 +428,30 @@
         "website": "https://www.justforyoucafe.com",
         "neighborhood": "Potrero Hill",
         "notable": ""
+      },
+      {
+        "name": "Wolfsbane",
+        "cuisineGroup": "Other",
+        "type": "Fine-dining tasting menu",
+        "description": "Michelin-starred tasting-menu restaurant from the team behind Lord Stanley, serving a hyper-seasonal multi-course menu in a beautifully redesigned Dogpatch space.",
+        "address": "2495 3rd St, San Francisco, CA 94107",
+        "phone": "",
+        "website": "https://www.wolfsbanesf.com",
+        "reservations": "https://www.opentable.com/r/wolfsbane-san-francisco",
+        "neighborhood": "Dogpatch",
+        "notable": "New"
+      },
+      {
+        "name": "Sutro Hall",
+        "cuisineGroup": "Mediterranean & Middle Eastern",
+        "type": "California-Mediterranean brasserie",
+        "description": "Grand California-Mediterranean brasserie from hospitality veterans Doug Washington and Scott Baird, with pastry by Elisabeth Prueitt of Tartine, set inside the historic Pacific Telephone Building.",
+        "address": "140 New Montgomery St, San Francisco, CA 94105",
+        "phone": "",
+        "website": "https://www.sutrohall.com",
+        "reservations": "https://www.opentable.com/r/sutro-hall-san-francisco",
+        "neighborhood": "SoMa",
+        "notable": "New"
       }
     ],
     "hotels": [

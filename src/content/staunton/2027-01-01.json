@@ -255,9 +255,9 @@
         "cuisineGroup": "Seafood & American",
         "type": "Steakhouse and tavern",
         "description": "Upscale downtown steakhouse led by chef Ryan Zale, offering refined cuts alongside comfort tavern classics in the heart of historic Staunton.",
-        "address": "15 E. Beverley St., Staunton, VA 24401",
-        "phone": "(540) 885-1117",
-        "website": "https://www.chophousestaunton.com",
+        "address": "29 N. Augusta St., Staunton, VA 24401",
+        "phone": "(540) 712-0340",
+        "website": "https://www.choptavern.com/",
         "neighborhood": "Downtown Staunton",
         "notable": ""
       },
@@ -310,11 +310,12 @@
         "cuisineGroup": "Seafood & American",
         "type": "Seafood restaurant",
         "description": "A highly rated downtown seafood spot praised for its clam chowder, hush puppies, fried oysters, and fresh daily catches.",
-        "address": "19 S. New St., Staunton, VA 24401",
-        "phone": "(540) 213-0442",
+        "address": "123 W. Beverley St., Staunton, VA 24401",
+        "phone": "(540) 712-0291",
         "website": "https://www.bluepointseafoodco.com",
         "neighborhood": "Downtown Staunton",
-        "notable": ""
+        "notable": "",
+        "reservations": "https://www.opentable.com/r/blu-point-seafood-co-staunton"
       },
       {
         "name": "The By & By Cafe and Beer Garden",
@@ -348,6 +349,42 @@
         "website": "https://www.wrightsdairyrite.com",
         "neighborhood": "Stuart Addition",
         "notable": "Landmark"
+      },
+      {
+        "name": "The Frenchmen",
+        "cuisineGroup": "Other",
+        "type": "Cajun/Creole & French café",
+        "description": "New Orleans-inspired French-Cajun restaurant inside Staunton's historic train station, serving breakfast, lunch, and dinner with crepes, jambalaya, and Cajun staples.",
+        "address": "36 Middlebrook Ave., Staunton, VA 24401",
+        "phone": "(540) 712-0819",
+        "website": "https://thefrenchmendowntown.com/",
+        "reservations": "https://www.opentable.com/r/thefrenchmen-staunton",
+        "neighborhood": "The Wharf",
+        "notable": "New"
+      },
+      {
+        "name": "Elli Bubble Sweet Tea",
+        "cuisineGroup": "Coffee & Cafés",
+        "type": "Bubble tea café",
+        "description": "Downtown café on East Beverley serving bubble teas, warm drinks, and pastries in a community-focused setting.",
+        "address": "24 E. Beverley St., Staunton, VA 24401",
+        "phone": "",
+        "website": "",
+        "reservations": "",
+        "neighborhood": "Downtown Staunton",
+        "notable": "New"
+      },
+      {
+        "name": "Sama Sama",
+        "cuisineGroup": "Asian",
+        "type": "International street food café",
+        "description": "Café on West Beverley serving elevated international street food made with local ingredients alongside coffee, tea, and small bites.",
+        "address": "101 W. Beverley St., Staunton, VA 24401",
+        "phone": "",
+        "website": "",
+        "reservations": "",
+        "neighborhood": "Downtown Staunton",
+        "notable": "New"
       }
     ],
     "hotels": [

@@ -320,7 +320,7 @@
         "description": "A lively full-bar American restaurant in the former Social Kitchen space at 9th and Irving, drawing early praise for its French dip, meatloaf, and cocktails.",
         "address": "1326 9th Ave, San Francisco, CA 94122",
         "phone": "",
-        "website": "",
+        "website": "https://www.maggieandmacs.com",
         "neighborhood": "Inner Sunset",
         "notable": "New"
       },
@@ -384,8 +384,8 @@
         "cuisineGroup": "Bars & Wine Bars",
         "type": "Craft brewery taproom",
         "description": "Outer Sunset craft brewery sharing space with Maillards Smash Burgers, with a parklet patio and a convivial neighborhood atmosphere.",
-        "address": "3833 Noriega St, San Francisco, CA 94122",
-        "phone": "",
+        "address": "3821 Noriega St, San Francisco, CA 94122",
+        "phone": "510-999-4939",
         "website": "",
         "neighborhood": "Outer Sunset",
         "notable": "New"
@@ -466,6 +466,42 @@
         "website": "",
         "neighborhood": "Parkside",
         "notable": "Landmark"
+      },
+      {
+        "name": "Pàng",
+        "cuisineGroup": "Asian",
+        "type": "Modern Chinese restaurant",
+        "description": "A cross-generational Chinese restaurant serving classic favorites alongside playful modern interpretations like mapo tofu chips-and-dip and popcorn chicken with mala cream sauce.",
+        "address": "1309 9th Ave, San Francisco, CA 94122",
+        "phone": "",
+        "website": "https://pangsf.com",
+        "reservations": "",
+        "neighborhood": "Inner Sunset",
+        "notable": "New"
+      },
+      {
+        "name": "Nippon Curry SF Sunset",
+        "cuisineGroup": "Asian",
+        "type": "Japanese curry restaurant",
+        "description": "Bay Area mini-chain bringing Japanese curry plates — pork or chicken katsu, croquettes, fish — to Irving Street using imported sauce from award-winning Japanese chain Hinoya Curry.",
+        "address": "1824 Irving St, San Francisco, CA 94122",
+        "phone": "415-213-5564",
+        "website": "https://nipponcurry.com/sunset",
+        "reservations": "",
+        "neighborhood": "Inner Sunset",
+        "notable": "New"
+      },
+      {
+        "name": "Black Jet Luncheonette",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "Café and sandwich shop",
+        "description": "Takeout-friendly Outer Sunset offshoot of Black Jet Baking Co., offering in-house baked pastries and rotating sandwiches — including a PB&J, turkey melt, and meatball grinder — with a roomy parklet.",
+        "address": "4033 Judah St, San Francisco, CA 94122",
+        "phone": "",
+        "website": "",
+        "reservations": "",
+        "neighborhood": "Outer Sunset",
+        "notable": "New"
       }
     ],
     "hotels": [

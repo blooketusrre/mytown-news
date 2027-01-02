@@ -320,7 +320,7 @@
         "cuisineGroup": "Brunch & Breakfast",
         "type": "Neighborhood brunch café",
         "description": "Beloved Duboce Triangle breakfast and lunch spot celebrated for its housemade soups, hearty brunch plates, and warm neighborhood atmosphere.",
-        "address": "572 Waller St, San Francisco, CA 94117",
+        "address": "2172 Market St, San Francisco, CA 94114",
         "phone": "415-934-0210",
         "website": "https://www.woodenspoonsf.com",
         "neighborhood": "Duboce Triangle",
@@ -493,6 +493,42 @@
         "website": "https://cafesf.com",
         "neighborhood": "Castro",
         "notable": "Landmark"
+      },
+      {
+        "name": "Ka Kai Northern Thai",
+        "cuisineGroup": "Asian",
+        "type": "Northern Thai restaurant",
+        "description": "Farmhouse Kitchen alums bring specialist northern Thai cooking — larb, sai ua sausage, hang lay curry, and khao soi — to a casual Castro corner room.",
+        "address": "4133 18th St, San Francisco, CA 94114",
+        "phone": "415-660-7912",
+        "website": "https://kakaisf.com",
+        "reservations": "",
+        "neighborhood": "Castro",
+        "notable": "New"
+      },
+      {
+        "name": "Grand Lake Kitchen",
+        "cuisineGroup": "Brunch & Breakfast",
+        "type": "All-day American comfort food café",
+        "description": "Oakland's beloved brunch and comfort-food institution opened its first San Francisco location at 24th and Church, serving brunch, dinner, and a celebrated caviar pie seven days a week.",
+        "address": "1199 Church St, San Francisco, CA 94114",
+        "phone": "",
+        "website": "https://www.grandlakekitchen.com",
+        "reservations": "https://www.opentable.com/r/grand-lake-kitchen-noe-valley-san-francisco",
+        "neighborhood": "Noe Valley",
+        "notable": "New"
+      },
+      {
+        "name": "Perilla",
+        "cuisineGroup": "Asian",
+        "type": "Vietnamese fusion restaurant",
+        "description": "Affordable Vietnamese fusion spot serving phở, vermicelli bowls, and garlic noodles topped with garlic crab or five-spice chicken in a compact Noe Valley dining room.",
+        "address": "4109 24th St, San Francisco, CA 94114",
+        "phone": "415-730-7057",
+        "website": "https://perillarestaurant.com",
+        "reservations": "",
+        "neighborhood": "Noe Valley",
+        "notable": "New"
       }
     ],
     "hotels": [
